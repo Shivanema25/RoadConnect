@@ -1,0 +1,14 @@
+venv/
+venv_afp/
+data/
+results/
+sam_road/
+AFP_GIC/
+__pycache__/
+*.pkl
+*.png
+*.jpg
+*.tif
+*.tar.gz
+*.download
+nohup.out
