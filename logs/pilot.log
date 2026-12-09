@@ -1,0 +1,773 @@
+nohup: ignoring input
+train: 1108 Massachusetts + 1844 SpaceNet tiles; val: 20 Paris tiles
+epoch  1/30  loss 0.7640  Paris IoU 0.476  (36s)  <- saved
+epoch  2/30  loss 0.6012  Paris IoU 0.485  (35s)  <- saved
+epoch  3/30  loss 0.5651  Paris IoU 0.496  (35s)  <- saved
+epoch  4/30  loss 0.5476  Paris IoU 0.465  (35s)
+epoch  5/30  loss 0.5302  Paris IoU 0.479  (36s)
+epoch  6/30  loss 0.5138  Paris IoU 0.519  (36s)  <- saved
+epoch  7/30  loss 0.5065  Paris IoU 0.530  (35s)  <- saved
+epoch  8/30  loss 0.5024  Paris IoU 0.518  (34s)
+epoch  9/30  loss 0.4928  Paris IoU 0.499  (36s)
+epoch 10/30  loss 0.4852  Paris IoU 0.514  (36s)
+epoch 11/30  loss 0.4801  Paris IoU 0.526  (36s)
+epoch 12/30  loss 0.4752  Paris IoU 0.477  (35s)
+epoch 13/30  loss 0.4745  Paris IoU 0.537  (36s)  <- saved
+epoch 14/30  loss 0.4656  Paris IoU 0.523  (36s)
+epoch 15/30  loss 0.4575  Paris IoU 0.536  (36s)
+epoch 16/30  loss 0.4550  Paris IoU 0.544  (35s)  <- saved
+epoch 17/30  loss 0.4524  Paris IoU 0.535  (35s)
+epoch 18/30  loss 0.4394  Paris IoU 0.529  (35s)
+epoch 19/30  loss 0.4339  Paris IoU 0.514  (36s)
+epoch 20/30  loss 0.4326  Paris IoU 0.528  (36s)
+epoch 21/30  loss 0.4257  Paris IoU 0.537  (36s)
+epoch 22/30  loss 0.4241  Paris IoU 0.517  (35s)
+epoch 23/30  loss 0.4183  Paris IoU 0.520  (36s)
+epoch 24/30  loss 0.4135  Paris IoU 0.537  (35s)
+epoch 25/30  loss 0.4116  Paris IoU 0.533  (35s)
+epoch 26/30  loss 0.4058  Paris IoU 0.533  (36s)
+epoch 27/30  loss 0.4048  Paris IoU 0.528  (36s)
+epoch 28/30  loss 0.4057  Paris IoU 0.536  (36s)
+epoch 29/30  loss 0.4067  Paris IoU 0.528  (35s)
+epoch 30/30  loss 0.4014  Paris IoU 0.524  (35s)
+
+Best Paris road IoU 0.544; checkpoint extractors/extB_v2.pth
+###### Matched params ######
+['image_encoder.pos_embed',
+ 'image_encoder.patch_embed.proj.weight',
+ 'image_encoder.patch_embed.proj.bias',
+ 'image_encoder.blocks.0.norm1.weight',
+ 'image_encoder.blocks.0.norm1.bias',
+ 'image_encoder.blocks.0.attn.rel_pos_h',
+ 'image_encoder.blocks.0.attn.rel_pos_w',
+ 'image_encoder.blocks.0.attn.qkv.weight',
+ 'image_encoder.blocks.0.attn.qkv.bias',
+ 'image_encoder.blocks.0.attn.proj.weight',
+ 'image_encoder.blocks.0.attn.proj.bias',
+ 'image_encoder.blocks.0.norm2.weight',
+ 'image_encoder.blocks.0.norm2.bias',
+ 'image_encoder.blocks.0.mlp.lin1.weight',
+ 'image_encoder.blocks.0.mlp.lin1.bias',
+ 'image_encoder.blocks.0.mlp.lin2.weight',
+ 'image_encoder.blocks.0.mlp.lin2.bias',
+ 'image_encoder.blocks.1.norm1.weight',
+ 'image_encoder.blocks.1.norm1.bias',
+ 'image_encoder.blocks.1.attn.rel_pos_h',
+ 'image_encoder.blocks.1.attn.rel_pos_w',
+ 'image_encoder.blocks.1.attn.qkv.weight',
+ 'image_encoder.blocks.1.attn.qkv.bias',
+ 'image_encoder.blocks.1.attn.proj.weight',
+ 'image_encoder.blocks.1.attn.proj.bias',
+ 'image_encoder.blocks.1.norm2.weight',
+ 'image_encoder.blocks.1.norm2.bias',
+ 'image_encoder.blocks.1.mlp.lin1.weight',
+ 'image_encoder.blocks.1.mlp.lin1.bias',
+ 'image_encoder.blocks.1.mlp.lin2.weight',
+ 'image_encoder.blocks.1.mlp.lin2.bias',
+ 'image_encoder.blocks.2.norm1.weight',
+ 'image_encoder.blocks.2.norm1.bias',
+ 'image_encoder.blocks.2.attn.rel_pos_h',
+ 'image_encoder.blocks.2.attn.rel_pos_w',
+ 'image_encoder.blocks.2.attn.qkv.weight',
+ 'image_encoder.blocks.2.attn.qkv.bias',
+ 'image_encoder.blocks.2.attn.proj.weight',
+ 'image_encoder.blocks.2.attn.proj.bias',
+ 'image_encoder.blocks.2.norm2.weight',
+ 'image_encoder.blocks.2.norm2.bias',
+ 'image_encoder.blocks.2.mlp.lin1.weight',
+ 'image_encoder.blocks.2.mlp.lin1.bias',
+ 'image_encoder.blocks.2.mlp.lin2.weight',
+ 'image_encoder.blocks.2.mlp.lin2.bias',
+ 'image_encoder.blocks.3.norm1.weight',
+ 'image_encoder.blocks.3.norm1.bias',
+ 'image_encoder.blocks.3.attn.rel_pos_h',
+ 'image_encoder.blocks.3.attn.rel_pos_w',
+ 'image_encoder.blocks.3.attn.qkv.weight',
+ 'image_encoder.blocks.3.attn.qkv.bias',
+ 'image_encoder.blocks.3.attn.proj.weight',
+ 'image_encoder.blocks.3.attn.proj.bias',
+ 'image_encoder.blocks.3.norm2.weight',
+ 'image_encoder.blocks.3.norm2.bias',
+ 'image_encoder.blocks.3.mlp.lin1.weight',
+ 'image_encoder.blocks.3.mlp.lin1.bias',
+ 'image_encoder.blocks.3.mlp.lin2.weight',
+ 'image_encoder.blocks.3.mlp.lin2.bias',
+ 'image_encoder.blocks.4.norm1.weight',
+ 'image_encoder.blocks.4.norm1.bias',
+ 'image_encoder.blocks.4.attn.rel_pos_h',
+ 'image_encoder.blocks.4.attn.rel_pos_w',
+ 'image_encoder.blocks.4.attn.qkv.weight',
+ 'image_encoder.blocks.4.attn.qkv.bias',
+ 'image_encoder.blocks.4.attn.proj.weight',
+ 'image_encoder.blocks.4.attn.proj.bias',
+ 'image_encoder.blocks.4.norm2.weight',
+ 'image_encoder.blocks.4.norm2.bias',
+ 'image_encoder.blocks.4.mlp.lin1.weight',
+ 'image_encoder.blocks.4.mlp.lin1.bias',
+ 'image_encoder.blocks.4.mlp.lin2.weight',
+ 'image_encoder.blocks.4.mlp.lin2.bias',
+ 'image_encoder.blocks.5.norm1.weight',
+ 'image_encoder.blocks.5.norm1.bias',
+ 'image_encoder.blocks.5.attn.rel_pos_h',
+ 'image_encoder.blocks.5.attn.rel_pos_w',
+ 'image_encoder.blocks.5.attn.qkv.weight',
+ 'image_encoder.blocks.5.attn.qkv.bias',
+ 'image_encoder.blocks.5.attn.proj.weight',
+ 'image_encoder.blocks.5.attn.proj.bias',
+ 'image_encoder.blocks.5.norm2.weight',
+ 'image_encoder.blocks.5.norm2.bias',
+ 'image_encoder.blocks.5.mlp.lin1.weight',
+ 'image_encoder.blocks.5.mlp.lin1.bias',
+ 'image_encoder.blocks.5.mlp.lin2.weight',
+ 'image_encoder.blocks.5.mlp.lin2.bias',
+ 'image_encoder.blocks.6.norm1.weight',
+ 'image_encoder.blocks.6.norm1.bias',
+ 'image_encoder.blocks.6.attn.rel_pos_h',
+ 'image_encoder.blocks.6.attn.rel_pos_w',
+ 'image_encoder.blocks.6.attn.qkv.weight',
+ 'image_encoder.blocks.6.attn.qkv.bias',
+ 'image_encoder.blocks.6.attn.proj.weight',
+ 'image_encoder.blocks.6.attn.proj.bias',
+ 'image_encoder.blocks.6.norm2.weight',
+ 'image_encoder.blocks.6.norm2.bias',
+ 'image_encoder.blocks.6.mlp.lin1.weight',
+ 'image_encoder.blocks.6.mlp.lin1.bias',
+ 'image_encoder.blocks.6.mlp.lin2.weight',
+ 'image_encoder.blocks.6.mlp.lin2.bias',
+ 'image_encoder.blocks.7.norm1.weight',
+ 'image_encoder.blocks.7.norm1.bias',
+ 'image_encoder.blocks.7.attn.rel_pos_h',
+ 'image_encoder.blocks.7.attn.rel_pos_w',
+ 'image_encoder.blocks.7.attn.qkv.weight',
+ 'image_encoder.blocks.7.attn.qkv.bias',
+ 'image_encoder.blocks.7.attn.proj.weight',
+ 'image_encoder.blocks.7.attn.proj.bias',
+ 'image_encoder.blocks.7.norm2.weight',
+ 'image_encoder.blocks.7.norm2.bias',
+ 'image_encoder.blocks.7.mlp.lin1.weight',
+ 'image_encoder.blocks.7.mlp.lin1.bias',
+ 'image_encoder.blocks.7.mlp.lin2.weight',
+ 'image_encoder.blocks.7.mlp.lin2.bias',
+ 'image_encoder.blocks.8.norm1.weight',
+ 'image_encoder.blocks.8.norm1.bias',
+ 'image_encoder.blocks.8.attn.rel_pos_h',
+ 'image_encoder.blocks.8.attn.rel_pos_w',
+ 'image_encoder.blocks.8.attn.qkv.weight',
+ 'image_encoder.blocks.8.attn.qkv.bias',
+ 'image_encoder.blocks.8.attn.proj.weight',
+ 'image_encoder.blocks.8.attn.proj.bias',
+ 'image_encoder.blocks.8.norm2.weight',
+ 'image_encoder.blocks.8.norm2.bias',
+ 'image_encoder.blocks.8.mlp.lin1.weight',
+ 'image_encoder.blocks.8.mlp.lin1.bias',
+ 'image_encoder.blocks.8.mlp.lin2.weight',
+ 'image_encoder.blocks.8.mlp.lin2.bias',
+ 'image_encoder.blocks.9.norm1.weight',
+ 'image_encoder.blocks.9.norm1.bias',
+ 'image_encoder.blocks.9.attn.rel_pos_h',
+ 'image_encoder.blocks.9.attn.rel_pos_w',
+ 'image_encoder.blocks.9.attn.qkv.weight',
+ 'image_encoder.blocks.9.attn.qkv.bias',
+ 'image_encoder.blocks.9.attn.proj.weight',
+ 'image_encoder.blocks.9.attn.proj.bias',
+ 'image_encoder.blocks.9.norm2.weight',
+ 'image_encoder.blocks.9.norm2.bias',
+ 'image_encoder.blocks.9.mlp.lin1.weight',
+ 'image_encoder.blocks.9.mlp.lin1.bias',
+ 'image_encoder.blocks.9.mlp.lin2.weight',
+ 'image_encoder.blocks.9.mlp.lin2.bias',
+ 'image_encoder.blocks.10.norm1.weight',
+ 'image_encoder.blocks.10.norm1.bias',
+ 'image_encoder.blocks.10.attn.rel_pos_h',
+ 'image_encoder.blocks.10.attn.rel_pos_w',
+ 'image_encoder.blocks.10.attn.qkv.weight',
+ 'image_encoder.blocks.10.attn.qkv.bias',
+ 'image_encoder.blocks.10.attn.proj.weight',
+ 'image_encoder.blocks.10.attn.proj.bias',
+ 'image_encoder.blocks.10.norm2.weight',
+ 'image_encoder.blocks.10.norm2.bias',
+ 'image_encoder.blocks.10.mlp.lin1.weight',
+ 'image_encoder.blocks.10.mlp.lin1.bias',
+ 'image_encoder.blocks.10.mlp.lin2.weight',
+ 'image_encoder.blocks.10.mlp.lin2.bias',
+ 'image_encoder.blocks.11.norm1.weight',
+ 'image_encoder.blocks.11.norm1.bias',
+ 'image_encoder.blocks.11.attn.rel_pos_h',
+ 'image_encoder.blocks.11.attn.rel_pos_w',
+ 'image_encoder.blocks.11.attn.qkv.weight',
+ 'image_encoder.blocks.11.attn.qkv.bias',
+ 'image_encoder.blocks.11.attn.proj.weight',
+ 'image_encoder.blocks.11.attn.proj.bias',
+ 'image_encoder.blocks.11.norm2.weight',
+ 'image_encoder.blocks.11.norm2.bias',
+ 'image_encoder.blocks.11.mlp.lin1.weight',
+ 'image_encoder.blocks.11.mlp.lin1.bias',
+ 'image_encoder.blocks.11.mlp.lin2.weight',
+ 'image_encoder.blocks.11.mlp.lin2.bias',
+ 'image_encoder.neck.0.weight',
+ 'image_encoder.neck.1.weight',
+ 'image_encoder.neck.1.bias',
+ 'image_encoder.neck.2.weight',
+ 'image_encoder.neck.3.weight',
+ 'image_encoder.neck.3.bias']
+###### Mismatched params ######
+['map_decoder.0.weight',
+ 'map_decoder.0.bias',
+ 'map_decoder.1.weight',
+ 'map_decoder.1.bias',
+ 'map_decoder.3.weight',
+ 'map_decoder.3.bias',
+ 'map_decoder.5.weight',
+ 'map_decoder.5.bias',
+ 'map_decoder.7.weight',
+ 'map_decoder.7.bias',
+ 'topo_net.feature_proj.weight',
+ 'topo_net.feature_proj.bias',
+ 'topo_net.pair_proj.weight',
+ 'topo_net.pair_proj.bias',
+ 'topo_net.transformer_encoder.layers.0.self_attn.in_proj_weight',
+ 'topo_net.transformer_encoder.layers.0.self_attn.in_proj_bias',
+ 'topo_net.transformer_encoder.layers.0.self_attn.out_proj.weight',
+ 'topo_net.transformer_encoder.layers.0.self_attn.out_proj.bias',
+ 'topo_net.transformer_encoder.layers.0.linear1.weight',
+ 'topo_net.transformer_encoder.layers.0.linear1.bias',
+ 'topo_net.transformer_encoder.layers.0.linear2.weight',
+ 'topo_net.transformer_encoder.layers.0.linear2.bias',
+ 'topo_net.transformer_encoder.layers.0.norm1.weight'/home/labuser-AI-27/roadconnect/venv/lib/python3.12/site-packages/torch/nn/modules/transformer.py:531: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. We recommend specifying layout=torch.jagged when constructing a nested tensor, as this layout receives active development, has better operator coverage, and works with torch.compile. (Triggered internally at /pytorch/aten/src/ATen/NestedTensorImpl.cpp:178.)
+  output = torch._nested_tensor_from_mask(
+,
+ 'topo_net.transformer_encoder.layers.0.norm1.bias',
+ 'topo_net.transformer_encoder.layers.0.norm2.weight',
+ 'topo_net.transformer_encoder.layers.0.norm2.bias',
+ 'topo_net.transformer_encoder.layers.1.self_attn.in_proj_weight',
+ 'topo_net.transformer_encoder.layers.1.self_attn.in_proj_bias',
+ 'topo_net.transformer_encoder.layers.1.self_attn.out_proj.weight',
+ 'topo_net.transformer_encoder.layers.1.self_attn.out_proj.bias',
+ 'topo_net.transformer_encoder.layers.1.linear1.weight',
+ 'topo_net.transformer_encoder.layers.1.linear1.bias',
+ 'topo_net.transformer_encoder.layers.1.linear2.weight',
+ 'topo_net.transformer_encoder.layers.1.linear2.bias',
+ 'topo_net.transformer_encoder.layers.1.norm1.weight',
+ 'topo_net.transformer_encoder.layers.1.norm1.bias',
+ 'topo_net.transformer_encoder.layers.1.norm2.weight',
+ 'topo_net.transformer_encoder.layers.1.norm2.bias',
+ 'topo_net.transformer_encoder.layers.2.self_attn.in_proj_weight',
+ 'topo_net.transformer_encoder.layers.2.self_attn.in_proj_bias',
+ 'topo_net.transformer_encoder.layers.2.self_attn.out_proj.weight',
+ 'topo_net.transformer_encoder.layers.2.self_attn.out_proj.bias',
+ 'topo_net.transformer_encoder.layers.2.linear1.weight',
+ 'topo_net.transformer_encoder.layers.2.linear1.bias',
+ 'topo_net.transformer_encoder.layers.2.linear2.weight',
+ 'topo_net.transformer_encoder.layers.2.linear2.bias',
+ 'topo_net.transformer_encoder.layers.2.norm1.weight',
+ 'topo_net.transformer_encoder.layers.2.norm1.bias',
+ 'topo_net.transformer_encoder.layers.2.norm2.weight',
+ 'topo_net.transformer_encoder.layers.2.norm2.bias',
+ 'topo_net.output_proj.weight',
+ 'topo_net.output_proj.bias']
+1/100 Paris_img9 done (0.7 min, ~70 min left)
+2/100 Paris_img10 done (1.2 min, ~57 min left)
+3/100 Paris_img14 done (1.6 min, ~50 min left)
+4/100 Paris_img19 done (2.0 min, ~48 min left)
+5/100 Paris_img20 done (2.3 min, ~44 min left)
+6/100 Paris_img24 done (2.8 min, ~44 min left)
+7/100 Paris_img26 done (3.3 min, ~43 min left)
+8/100 Paris_img30 done (3.8 min, ~43 min left)
+9/100 Paris_img31 done (4.2 min, ~43 min left)
+10/100 Paris_img35 done (4.8 min, ~44 min left)
+11/100 Paris_img37 done (5.3 min, ~43 min left)
+12/100 Paris_img41 done (5.8 min, ~43 min left)
+13/100 Paris_img42 done (6.4 min, ~43 min left)
+14/100 Paris_img43 done (6.9 min, ~42 min left)
+15/100 Paris_img48 done (7.5 min, ~43 min left)
+16/100 Paris_img49 done (8.2 min, ~43 min left)
+17/100 Paris_img50 done (8.7 min, ~42 min left)
+18/100 Paris_img51 done (9.2 min, ~42 min left)
+19/100 Paris_img52 done (9.8 min, ~42 min left)
+20/100 Paris_img53 done (10.2 min, ~41 min left)
+21/100 Paris_img60 done (10.7 min, ~40 min left)
+22/100 Paris_img72 done (11.1 min, ~40 min left)
+23/100 Paris_img73 done (11.7 min, ~39 min left)
+24/100 Paris_img75 done (12.3 min, ~39 min left)
+25/100 Paris_img76 done (12.8 min, ~38 min left)
+26/100 Paris_img85 done (13.4 min, ~38 min left)
+27/100 Paris_img87 done (13.9 min, ~37 min left)
+28/100 Paris_img88 done (14.3 min, ~37 min left)
+29/100 Paris_img91 done (14.8 min, ~36 min left)
+30/100 Paris_img92 done (15.1 min, ~35 min left)
+31/100 Paris_img99 done (15.7 min, ~35 min left)
+32/100 Paris_img100 done (16.3 min, ~35 min left)
+33/100 Paris_img101 done (16.8 min, ~34 min left)
+34/100 Paris_img103 done (17.3 min, ~34 min left)
+35/100 Paris_img111 done (17.7 min, ~33 min left)
+36/100 Paris_img114 done (18.3 min, ~33 min left)
+37/100 Paris_img116 done (18.8 min, ~32 min left)
+38/100 Paris_img118 done (19.3 min, ~31 min left)
+39/100 Paris_img124 done (19.7 min, ~31 min left)
+40/100 Paris_img126 done (20.1 min, ~30 min left)
+41/100 Paris_img132 done (20.7 min, ~30 min left)
+42/100 Paris_img133 done (21.2 min, ~29 min left)
+43/100 Paris_img134 done (21.8 min, ~29 min left)
+44/100 Paris_img136 done (22.3 min, ~28 min left)
+45/100 Paris_img137 done (22.8 min, ~28 min left)
+46/100 Paris_img142 done (23.1 min, ~27 min left)
+47/100 Paris_img143 done (23.5 min, ~26 min left)
+48/100 Paris_img148 done (24.0 min, ~26 min left)
+49/100 Paris_img157 done (24.4 min, ~25 min left)
+50/100 Paris_img158 done (24.8 min, ~25 min left)
+51/100 Paris_img159 done (25.3 min, ~24 min left)
+52/100 Paris_img160 done (25.7 min, ~24 min left)
+53/100 Paris_img167 done (26.0 min, ~23 min left)
+54/100 Paris_img168 done (26.4 min, ~23 min left)
+55/100 Paris_img172 done (26.9 min, ~22 min left)
+56/100 Paris_img173 done (27.4 min, ~22 min left)
+57/100 Paris_img174 done (27.9 min, ~21 min left)
+58/100 Paris_img175 done (28.5 min, ~21 min left)
+59/100 Paris_img176 done (29.0 min, ~20 min left)
+60/100 Paris_img179 done (29.5 min, ~20 min left)
+61/100 Paris_img182 done (30.0 min, ~19 min left)
+62/100 Paris_img184 done (30.3 min, ~19 min left)
+63/100 Paris_img190 done (30.7 min, ~18 min left)
+64/100 Paris_img191 done (31.1 min, ~17 min left)
+65/100 Paris_img196 done (31.6 min, ~17 min left)
+66/100 Paris_img197 done (32.1 min, ~17 min left)
+67/100 Paris_img203 done (32.4 min, ~16 min left)
+68/100 Paris_img205 done (32.8 min, ~15 min left)
+69/100 Paris_img211 done (33.1 min, ~15 min left)
+70/100 Paris_img212 done (33.4 min, ~14 min left)
+71/100 Paris_img217 done (34.0 min, ~14 min left)
+72/100 Paris_img219 done (34.4 min, ~13 min left)
+73/100 Paris_img220 done (34.9 min, ~13 min left)
+74/100 Paris_img221 done (35.4 min, ~12 min left)
+75/100 Paris_img222 done (35.9 min, ~12 min left)
+76/100 Paris_img223 done (36.3 min, ~11 min left)
+77/100 Paris_img225 done (36.8 min, ~11 min left)
+78/100 Paris_img226 done (37.3 min, ~11 min left)
+79/100 Paris_img227 done (37.7 min, ~10 min left)
+80/100 Paris_img228 done (38.0 min, ~9 min left)
+81/100 Paris_img229 done (38.4 min, ~9 min left)
+82/100 Paris_img235 done (38.7 min, ~8 min left)
+83/100 Paris_img237 done (39.0 min, ~8 min left)
+84/100 Paris_img241 done (39.5 min, ~8 min left)
+85/100 Paris_img242 done (40.0 min, ~7 min left)
+86/100 Paris_img244 done (40.6 min, ~7 min left)
+87/100 Paris_img245 done (41.0 min, ~6 min left)
+88/100 Paris_img246 done (41.5 min, ~6 min left)
+89/100 Paris_img248 done (42.1 min, ~5 min left)
+90/100 Paris_img249 done (42.5 min, ~5 min left)
+91/100 Paris_img250 done (42.9 min, ~4 min left)
+92/100 Paris_img251 done (43.2 min, ~4 min left)
+93/100 Paris_img252 done (43.6 min, ~3 min left)
+94/100 Paris_img254 done (43.9 min, ~3 min left)
+95/100 Paris_img256 done (44.2 min, ~2 min left)
+96/100 Paris_img259 done (44.6 min, ~2 min left)
+97/100 Paris_img261 done (44.9 min, ~1 min left)
+98/100 Paris_img266 done (45.5 min, ~1 min left)
+99/100 Paris_img268 done (45.9 min, ~0 min left)
+100/100 Paris_img270 done (46.4 min, ~0 min left)
+
+PILOT SUMMARY (mbt), mean over tiles; judge = Extractor B
+  vs ground truth: roadF1, routeOK | vs B on the uncompressed tile: keepF1, keepRoutes
+target       method     bpp   PSNR  roadF1  routeOK  keepF1  keepRt patches
+  0.05         none  0.0331  19.74   0.027    0.011   0.034   0.013     0.0
+  0.05      uniform  0.0407  20.02   0.035    0.012   0.052   0.015     0.0
+  0.05       random  0.0497  19.79   0.029    0.011   0.036   0.013     6.2
+  0.05          mse  0.0497  19.84   0.031    0.012   0.039   0.013     4.7
+  0.05      density  0.0468  19.78   0.033    0.009   0.041   0.015     4.8
+  0.05     disagree  0.0470  19.78   0.033    0.012   0.040   0.014     5.8
+  0.05  roadconnect  0.0470  19.78   0.040    0.012   0.049   0.015     5.3
+
+  0.10         none  0.0672  21.16   0.253    0.040   0.301   0.070     0.0
+  0.10      uniform  0.0800  21.51   0.311    0.053   0.372   0.123     0.0
+  0.10       random  0.0998  21.25   0.274    0.046   0.327   0.081    11.4
+  0.10          mse  0.0998  21.34   0.274    0.049   0.324   0.081     8.5
+  0.10      density  0.0946  21.25   0.288    0.050   0.342   0.091     9.4
+  0.10     disagree  0.0943  21.24   0.296    0.059   0.351   0.098    10.8
+  0.10  roadconnect  0.0943  21.24   0.303    0.059   0.358   0.112    10.1
+
+  0.15         none  0.1016  22.06   0.435    0.117   0.514   0.229     0.0
+  0.15      uniform  0.1192  22.41   0.476    0.149   0.563   0.312     0.0
+  0.15       random  0.1497  22.20   0.451    0.127   0.533   0.247    16.6
+  0.15          mse  0.1498  22.31   0.442    0.122   0.527   0.242    12.2
+  0.15      density  0.1405  22.19   0.465    0.139   0.553   0.267    13.4
+  0.15     disagree  0.1402  22.17   0.472    0.150   0.560   0.288    15.2
+  0.15  roadconnect  0.1402  22.18   0.468    0.143   0.552   0.289    14.2
+
+  0.20         none  0.1319  22.65   0.501    0.190   0.596   0.375     0.0
+  0.20      uniform  0.1675  23.43   0.534    0.235   0.642   0.459     0.0
+  0.20       random  0.1997  22.83   0.512    0.196   0.611   0.391    22.4
+  0.20          mse  0.1998  22.98   0.508    0.197   0.605   0.390    16.4
+  0.20      density  0.1841  22.82   0.521    0.223   0.623   0.429    17.4
+  0.20     disagree  0.1836  22.80   0.524    0.235   0.626   0.443    19.4
+  0.20  roadconnect  0.1837  22.81   0.524    0.228   0.624   0.432    18.3
+
+###### Matched params ######
+['image_encoder.pos_embed',
+ 'image_encoder.patch_embed.proj.weight',
+ 'image_encoder.patch_embed.proj.bias',
+ 'image_encoder.blocks.0.norm1.weight',
+ 'image_encoder.blocks.0.norm1.bias',
+ 'image_encoder.blocks.0.attn.rel_pos_h',
+ 'image_encoder.blocks.0.attn.rel_pos_w',
+ 'image_encoder.blocks.0.attn.qkv.weight',
+ 'image_encoder.blocks.0.attn.qkv.bias',
+ 'image_encoder.blocks.0.attn.proj.weight',
+ 'image_encoder.blocks.0.attn.proj.bias',
+ 'image_encoder.blocks.0.norm2.weight',
+ 'image_encoder.blocks.0.norm2.bias',
+ 'image_encoder.blocks.0.mlp.lin1.weight',
+ 'image_encoder.blocks.0.mlp.lin1.bias',
+ 'image_encoder.blocks.0.mlp.lin2.weight',
+ 'image_encoder.blocks.0.mlp.lin2.bias',
+ 'image_encoder.blocks.1.norm1.weight',
+ 'image_encoder.blocks.1.norm1.bias',
+ 'image_encoder.blocks.1.attn.rel_pos_h',
+ 'image_encoder.blocks.1.attn.rel_pos_w',
+ 'image_encoder.blocks.1.attn.qkv.weight',
+ 'image_encoder.blocks.1.attn.qkv.bias',
+ 'image_encoder.blocks.1.attn.proj.weight',
+ 'image_encoder.blocks.1.attn.proj.bias',
+ 'image_encoder.blocks.1.norm2.weight',
+ 'image_encoder.blocks.1.norm2.bias',
+ 'image_encoder.blocks.1.mlp.lin1.weight',
+ 'image_encoder.blocks.1.mlp.lin1.bias',
+ 'image_encoder.blocks.1.mlp.lin2.weight',
+ 'image_encoder.blocks.1.mlp.lin2.bias',
+ 'image_encoder.blocks.2.norm1.weight',
+ 'image_encoder.blocks.2.norm1.bias',
+ 'image_encoder.blocks.2.attn.rel_pos_h',
+ 'image_encoder.blocks.2.attn.rel_pos_w',
+ 'image_encoder.blocks.2.attn.qkv.weight',
+ 'image_encoder.blocks.2.attn.qkv.bias',
+ 'image_encoder.blocks.2.attn.proj.weight',
+ 'image_encoder.blocks.2.attn.proj.bias',
+ 'image_encoder.blocks.2.norm2.weight',
+ 'image_encoder.blocks.2.norm2.bias',
+ 'image_encoder.blocks.2.mlp.lin1.weight',
+ 'image_encoder.blocks.2.mlp.lin1.bias',
+ 'image_encoder.blocks.2.mlp.lin2.weight',
+ 'image_encoder.blocks.2.mlp.lin2.bias',
+ 'image_encoder.blocks.3.norm1.weight',
+ 'image_encoder.blocks.3.norm1.bias',
+ 'image_encoder.blocks.3.attn.rel_pos_h',
+ 'image_encoder.blocks.3.attn.rel_pos_w',
+ 'image_encoder.blocks.3.attn.qkv.weight',
+ 'image_encoder.blocks.3.attn.qkv.bias',
+ 'image_encoder.blocks.3.attn.proj.weight',
+ 'image_encoder.blocks.3.attn.proj.bias',
+ 'image_encoder.blocks.3.norm2.weight',
+ 'image_encoder.blocks.3.norm2.bias',
+ 'image_encoder.blocks.3.mlp.lin1.weight',
+ 'image_encoder.blocks.3.mlp.lin1.bias',
+ 'image_encoder.blocks.3.mlp.lin2.weight',
+ 'image_encoder.blocks.3.mlp.lin2.bias',
+ 'image_encoder.blocks.4.norm1.weight',
+ 'image_encoder.blocks.4.norm1.bias',
+ 'image_encoder.blocks.4.attn.rel_pos_h',
+ 'image_encoder.blocks.4.attn.rel_pos_w',
+ 'image_encoder.blocks.4.attn.qkv.weight',
+ 'image_encoder.blocks.4.attn.qkv.bias',
+ 'image_encoder.blocks.4.attn.proj.weight',
+ 'image_encoder.blocks.4.attn.proj.bias',
+ 'image_encoder.blocks.4.norm2.weight',
+ 'image_encoder.blocks.4.norm2.bias',
+ 'image_encoder.blocks.4.mlp.lin1.weight',
+ 'image_encoder.blocks.4.mlp.lin1.bias',
+ 'image_encoder.blocks.4.mlp.lin2.weight',
+ 'image_encoder.blocks.4.mlp.lin2.bias',
+ 'image_encoder.blocks.5.norm1.weight',
+ 'image_encoder.blocks.5.norm1.bias',
+ 'image_encoder.blocks.5.attn.rel_pos_h',
+ 'image_encoder.blocks.5.attn.rel_pos_w',
+ 'image_encoder.blocks.5.attn.qkv.weight',
+ 'image_encoder.blocks.5.attn.qkv.bias',
+ 'image_encoder.blocks.5.attn.proj.weight',
+ 'image_encoder.blocks.5.attn.proj.bias',
+ 'image_encoder.blocks.5.norm2.weight',
+ 'image_encoder.blocks.5.norm2.bias',
+ 'image_encoder.blocks.5.mlp.lin1.weight',
+ 'image_encoder.blocks.5.mlp.lin1.bias',
+ 'image_encoder.blocks.5.mlp.lin2.weight',
+ 'image_encoder.blocks.5.mlp.lin2.bias',
+ 'image_encoder.blocks.6.norm1.weight',
+ 'image_encoder.blocks.6.norm1.bias',
+ 'image_encoder.blocks.6.attn.rel_pos_h',
+ 'image_encoder.blocks.6.attn.rel_pos_w',
+ 'image_encoder.blocks.6.attn.qkv.weight',
+ 'image_encoder.blocks.6.attn.qkv.bias',
+ 'image_encoder.blocks.6.attn.proj.weight',
+ 'image_encoder.blocks.6.attn.proj.bias',
+ 'image_encoder.blocks.6.norm2.weight',
+ 'image_encoder.blocks.6.norm2.bias',
+ 'image_encoder.blocks.6.mlp.lin1.weight',
+ 'image_encoder.blocks.6.mlp.lin1.bias',
+ 'image_encoder.blocks.6.mlp.lin2.weight',
+ 'image_encoder.blocks.6.mlp.lin2.bias',
+ 'image_encoder.blocks.7.norm1.weight',
+ 'image_encoder.blocks.7.norm1.bias',
+ 'image_encoder.blocks.7.attn.rel_pos_h',
+ 'image_encoder.blocks.7.attn.rel_pos_w',
+ 'image_encoder.blocks.7.attn.qkv.weight',
+ 'image_encoder.blocks.7.attn.qkv.bias',
+ 'image_encoder.blocks.7.attn.proj.weight',
+ 'image_encoder.blocks.7.attn.proj.bias',
+ 'image_encoder.blocks.7.norm2.weight',
+ 'image_encoder.blocks.7.norm2.bias',
+ 'image_encoder.blocks.7.mlp.lin1.weight',
+ 'image_encoder.blocks.7.mlp.lin1.bias',
+ 'image_encoder.blocks.7.mlp.lin2.weight',
+ 'image_encoder.blocks.7.mlp.lin2.bias',
+ 'image_encoder.blocks.8.norm1.weight',
+ 'image_encoder.blocks.8.norm1.bias',
+ 'image_encoder.blocks.8.attn.rel_pos_h',
+ 'image_encoder.blocks.8.attn.rel_pos_w',
+ 'image_encoder.blocks.8.attn.qkv.weight',
+ 'image_encoder.blocks.8.attn.qkv.bias',
+ 'image_encoder.blocks.8.attn.proj.weight',
+ 'image_encoder.blocks.8.attn.proj.bias',
+ 'image_encoder.blocks.8.norm2.weight',
+ 'image_encoder.blocks.8.norm2.bias',
+ 'image_encoder.blocks.8.mlp.lin1.weight',
+ 'image_encoder.blocks.8.mlp.lin1.bias',
+ 'image_encoder.blocks.8.mlp.lin2.weight',
+ 'image_encoder.blocks.8.mlp.lin2.bias',
+ 'image_encoder.blocks.9.norm1.weight',
+ 'image_encoder.blocks.9.norm1.bias',
+ 'image_encoder.blocks.9.attn.rel_pos_h',
+ 'image_encoder.blocks.9.attn.rel_pos_w',
+ 'image_encoder.blocks.9.attn.qkv.weight',
+ 'image_encoder.blocks.9.attn.qkv.bias',
+ 'image_encoder.blocks.9.attn.proj.weight',
+ 'image_encoder.blocks.9.attn.proj.bias',
+ 'image_encoder.blocks.9.norm2.weight',
+ 'image_encoder.blocks.9.norm2.bias',
+ 'image_encoder.blocks.9.mlp.lin1.weight',
+ 'image_encoder.blocks.9.mlp.lin1.bias',
+ 'image_encoder.blocks.9.mlp.lin2.weight',
+ 'image_encoder.blocks.9.mlp.lin2.bias',
+ 'image_encoder.blocks.10.norm1.weight',
+ 'image_encoder.blocks.10.norm1.bias',
+ 'image_encoder.blocks.10.attn.rel_pos_h',
+ 'image_encoder.blocks.10.attn.rel_pos_w',
+ 'image_encoder.blocks.10.attn.qkv.weight',
+ 'image_encoder.blocks.10.attn.qkv.bias',
+ 'image_encoder.blocks.10.attn.proj.weight',
+ 'image_encoder.blocks.10.attn.proj.bias',
+ 'image_encoder.blocks.10.norm2.weight',
+ 'image_encoder.blocks.10.norm2.bias',
+ 'image_encoder.blocks.10.mlp.lin1.weight',
+ 'image_encoder.blocks.10.mlp.lin1.bias',
+ 'image_encoder.blocks.10.mlp.lin2.weight',
+ 'image_encoder.blocks.10.mlp.lin2.bias',
+ 'image_encoder.blocks.11.norm1.weight',
+ 'image_encoder.blocks.11.norm1.bias',
+ 'image_encoder.blocks.11.attn.rel_pos_h',
+ 'image_encoder.blocks.11.attn.rel_pos_w',
+ 'image_encoder.blocks.11.attn.qkv.weight',
+ 'image_encoder.blocks.11.attn.qkv.bias',
+ 'image_encoder.blocks.11.attn.proj.weight',
+ 'image_encoder.blocks.11.attn.proj.bias',
+ 'image_encoder.blocks.11.norm2.weight',
+ 'image_encoder.blocks.11.norm2.bias',
+ 'image_encoder.blocks.11.mlp.lin1.weight',
+ 'image_encoder.blocks.11.mlp.lin1.bias',
+ 'image_encoder.blocks.11.mlp.lin2.weight',
+ 'image_encoder.blocks.11.mlp.lin2.bias',
+ 'image_encoder.neck.0.weight',
+ 'image_encoder.neck.1.weight',
+ 'image_encoder.neck.1.bias',
+ 'image_encoder.neck.2.weight',
+ 'image_encoder.neck.3.weight',
+ 'image_encoder.neck.3.bias']
+###### Mismatched params ######
+['map_decoder.0.weight',
+ 'map_decoder.0.bias',
+ 'map_decoder.1.weight',
+ 'map_decoder.1.bias',
+ 'map_decoder.3.weight',
+ 'map_decoder.3.bias',
+ 'map_decoder.5.weight',
+ 'map_decoder.5.bias',
+ 'map_decoder.7.weight',
+ 'map_decoder.7.bias',
+ 'topo_net.feature_proj.weight',
+ 'topo_net.feature_proj.bias',
+ 'topo_net.pair_proj.weight',
+ 'topo_net.pair_proj.bias',
+ 'topo_net.transformer_encoder.layers.0.self_attn.in_proj_weight',
+ 'topo_net.transformer_encoder.layers.0.self_attn.in_proj_bias',
+ 'topo_net.transformer_encoder.layers.0.self_attn.out_proj.weight',
+ 'topo_net.transformer_encoder.layers.0.self_attn.out_proj.bias',
+ 'topo_net.transformer_encoder.layers.0.linear1.weight',
+ 'topo_net.transformer_encoder.layers.0.linear1.bias',
+ 'topo_net.transformer_encoder.layers.0.linear2.weight',
+ 'topo_net.transformer_encoder.layers.0.linear2.bias',
+ 'topo_net.transformer_encoder.layers.0.norm1.weight'/home/labuser-AI-27/roadconnect/venv/lib/python3.12/site-packages/torch/nn/modules/transformer.py:531: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. We recommend specifying layout=torch.jagged when constructing a nested tensor, as this layout receives active development, has better operator coverage, and works with torch.compile. (Triggered internally at /pytorch/aten/src/ATen/NestedTensorImpl.cpp:178.)
+  output = torch._nested_tensor_from_mask(
+,
+ 'topo_net.transformer_encoder.layers.0.norm1.bias',
+ 'topo_net.transformer_encoder.layers.0.norm2.weight',
+ 'topo_net.transformer_encoder.layers.0.norm2.bias',
+ 'topo_net.transformer_encoder.layers.1.self_attn.in_proj_weight',
+ 'topo_net.transformer_encoder.layers.1.self_attn.in_proj_bias',
+ 'topo_net.transformer_encoder.layers.1.self_attn.out_proj.weight',
+ 'topo_net.transformer_encoder.layers.1.self_attn.out_proj.bias',
+ 'topo_net.transformer_encoder.layers.1.linear1.weight',
+ 'topo_net.transformer_encoder.layers.1.linear1.bias',
+ 'topo_net.transformer_encoder.layers.1.linear2.weight',
+ 'topo_net.transformer_encoder.layers.1.linear2.bias',
+ 'topo_net.transformer_encoder.layers.1.norm1.weight',
+ 'topo_net.transformer_encoder.layers.1.norm1.bias',
+ 'topo_net.transformer_encoder.layers.1.norm2.weight',
+ 'topo_net.transformer_encoder.layers.1.norm2.bias',
+ 'topo_net.transformer_encoder.layers.2.self_attn.in_proj_weight',
+ 'topo_net.transformer_encoder.layers.2.self_attn.in_proj_bias',
+ 'topo_net.transformer_encoder.layers.2.self_attn.out_proj.weight',
+ 'topo_net.transformer_encoder.layers.2.self_attn.out_proj.bias',
+ 'topo_net.transformer_encoder.layers.2.linear1.weight',
+ 'topo_net.transformer_encoder.layers.2.linear1.bias',
+ 'topo_net.transformer_encoder.layers.2.linear2.weight',
+ 'topo_net.transformer_encoder.layers.2.linear2.bias',
+ 'topo_net.transformer_encoder.layers.2.norm1.weight',
+ 'topo_net.transformer_encoder.layers.2.norm1.bias',
+ 'topo_net.transformer_encoder.layers.2.norm2.weight',
+ 'topo_net.transformer_encoder.layers.2.norm2.bias',
+ 'topo_net.output_proj.weight',
+ 'topo_net.output_proj.bias']
+1/100 Paris_img9 done (0.7 min, ~69 min left)
+2/100 Paris_img10 done (1.1 min, ~54 min left)
+3/100 Paris_img14 done (1.4 min, ~45 min left)
+4/100 Paris_img19 done (2.0 min, ~47 min left)
+5/100 Paris_img20 done (2.3 min, ~44 min left)
+6/100 Paris_img24 done (2.7 min, ~43 min left)
+7/100 Paris_img26 done (3.1 min, ~41 min left)
+8/100 Paris_img30 done (3.7 min, ~42 min left)
+9/100 Paris_img31 done (4.0 min, ~41 min left)
+10/100 Paris_img35 done (4.5 min, ~40 min left)
+11/100 Paris_img37 done (4.9 min, ~40 min left)
+12/100 Paris_img41 done (5.3 min, ~39 min left)
+13/100 Paris_img42 done (5.8 min, ~38 min left)
+14/100 Paris_img43 done (6.2 min, ~38 min left)
+15/100 Paris_img48 done (6.6 min, ~37 min left)
+16/100 Paris_img49 done (7.1 min, ~37 min left)
+17/100 Paris_img50 done (7.5 min, ~36 min left)
+18/100 Paris_img51 done (7.9 min, ~36 min left)
+19/100 Paris_img52 done (8.4 min, ~36 min left)
+20/100 Paris_img53 done (8.8 min, ~35 min left)
+21/100 Paris_img60 done (9.2 min, ~35 min left)
+22/100 Paris_img72 done (9.6 min, ~34 min left)
+23/100 Paris_img73 done (10.0 min, ~34 min left)
+24/100 Paris_img75 done (10.5 min, ~33 min left)
+25/100 Paris_img76 done (10.9 min, ~33 min left)
+26/100 Paris_img85 done (11.3 min, ~32 min left)
+27/100 Paris_img87 done (11.7 min, ~32 min left)
+28/100 Paris_img88 done (12.0 min, ~31 min left)
+29/100 Paris_img91 done (12.3 min, ~30 min left)
+30/100 Paris_img92 done (12.6 min, ~29 min left)
+31/100 Paris_img99 done (13.0 min, ~29 min left)
+32/100 Paris_img100 done (13.5 min, ~29 min left)
+33/100 Paris_img101 done (14.1 min, ~29 min left)
+34/100 Paris_img103 done (14.5 min, ~28 min left)
+35/100 Paris_img111 done (14.8 min, ~28 min left)
+36/100 Paris_img114 done (15.2 min, ~27 min left)
+37/100 Paris_img116 done (15.7 min, ~27 min left)
+38/100 Paris_img118 done (16.0 min, ~26 min left)
+39/100 Paris_img124 done (16.4 min, ~26 min left)
+40/100 Paris_img126 done (16.7 min, ~25 min left)
+41/100 Paris_img132 done (17.1 min, ~25 min left)
+42/100 Paris_img133 done (17.4 min, ~24 min left)
+43/100 Paris_img134 done (17.8 min, ~24 min left)
+44/100 Paris_img136 done (18.1 min, ~23 min left)
+45/100 Paris_img137 done (18.5 min, ~23 min left)
+46/100 Paris_img142 done (18.8 min, ~22 min left)
+47/100 Paris_img143 done (19.1 min, ~22 min left)
+48/100 Paris_img148 done (19.6 min, ~21 min left)
+49/100 Paris_img157 done (19.9 min, ~21 min left)
+50/100 Paris_img158 done (20.3 min, ~20 min left)
+51/100 Paris_img159 done (20.7 min, ~20 min left)
+52/100 Paris_img160 done (20.9 min, ~19 min left)
+53/100 Paris_img167 done (21.2 min, ~19 min left)
+54/100 Paris_img168 done (21.6 min, ~18 min left)
+55/100 Paris_img172 done (22.0 min, ~18 min left)
+56/100 Paris_img173 done (22.3 min, ~18 min left)
+57/100 Paris_img174 done (22.7 min, ~17 min left)
+58/100 Paris_img175 done (23.1 min, ~17 min left)
+59/100 Paris_img176 done (23.5 min, ~16 min left)
+60/100 Paris_img179 done (24.0 min, ~16 min left)
+61/100 Paris_img182 done (24.3 min, ~16 min left)
+62/100 Paris_img184 done (24.6 min, ~15 min left)
+63/100 Paris_img190 done (25.0 min, ~15 min left)
+64/100 Paris_img191 done (25.3 min, ~14 min left)
+65/100 Paris_img196 done (25.7 min, ~14 min left)
+66/100 Paris_img197 done (26.1 min, ~13 min left)
+67/100 Paris_img203 done (26.4 min, ~13 min left)
+68/100 Paris_img205 done (26.7 min, ~13 min left)
+69/100 Paris_img211 done (26.9 min, ~12 min left)
+70/100 Paris_img212 done (27.2 min, ~12 min left)
+71/100 Paris_img217 done (27.7 min, ~11 min left)
+72/100 Paris_img219 done (28.1 min, ~11 min left)
+73/100 Paris_img220 done (28.5 min, ~11 min left)
+74/100 Paris_img221 done (29.0 min, ~10 min left)
+75/100 Paris_img222 done (29.3 min, ~10 min left)
+76/100 Paris_img223 done (29.8 min, ~9 min left)
+77/100 Paris_img225 done (30.1 min, ~9 min left)
+78/100 Paris_img226 done (30.4 min, ~9 min left)
+79/100 Paris_img227 done (30.8 min, ~8 min left)
+80/100 Paris_img228 done (31.1 min, ~8 min left)
+81/100 Paris_img229 done (31.4 min, ~7 min left)
+82/100 Paris_img235 done (31.7 min, ~7 min left)
+83/100 Paris_img237 done (31.9 min, ~7 min left)
+84/100 Paris_img241 done (32.4 min, ~6 min left)
+85/100 Paris_img242 done (32.8 min, ~6 min left)
+86/100 Paris_img244 done (33.2 min, ~5 min left)
+87/100 Paris_img245 done (33.6 min, ~5 min left)
+88/100 Paris_img246 done (33.9 min, ~5 min left)
+89/100 Paris_img248 done (34.3 min, ~4 min left)
+90/100 Paris_img249 done (34.8 min, ~4 min left)
+91/100 Paris_img250 done (35.1 min, ~3 min left)
+92/100 Paris_img251 done (35.4 min, ~3 min left)
+93/100 Paris_img252 done (35.7 min, ~3 min left)
+94/100 Paris_img254 done (36.0 min, ~2 min left)
+95/100 Paris_img256 done (36.3 min, ~2 min left)
+96/100 Paris_img259 done (36.5 min, ~2 min left)
+97/100 Paris_img261 done (36.8 min, ~1 min left)
+98/100 Paris_img266 done (37.3 min, ~1 min left)
+99/100 Paris_img268 done (37.6 min, ~0 min left)
+100/100 Paris_img270 done (38.0 min, ~0 min left)
+
+PILOT SUMMARY (jp2), mean over tiles; judge = Extractor B
+  vs ground truth: roadF1, routeOK | vs B on the uncompressed tile: keepF1, keepRoutes
+target       method     bpp   PSNR  roadF1  routeOK  keepF1  keepRt patches
+  0.05         none  0.0399  18.66   0.045    0.009   0.052   0.019     0.0
+  0.05      uniform  0.0497  18.96   0.059    0.014   0.069   0.019     0.0
+  0.05       random  0.0497  18.69   0.049    0.009   0.055   0.020     4.1
+  0.05          mse  0.0497  18.72   0.047    0.009   0.055   0.020     3.5
+  0.05      density  0.0479  18.69   0.051    0.009   0.058   0.020     3.0
+  0.05     disagree  0.0479  18.68   0.051    0.009   0.058   0.020     3.8
+  0.05  roadconnect  0.0479  18.68   0.051    0.010   0.058   0.021     3.4
+
+  0.10         none  0.0798  19.65   0.205    0.044   0.228   0.058     0.0
+  0.10      uniform  0.0997  20.00   0.236    0.054   0.268   0.077     0.0
+  0.10       random  0.0997  19.71   0.219    0.044   0.246   0.062     7.3
+  0.10          mse  0.0998  19.75   0.222    0.044   0.248   0.060     5.9
+  0.10      density  0.0968  19.71   0.236    0.048   0.266   0.067     6.0
+  0.10     disagree  0.0967  19.70   0.237    0.049   0.265   0.066     7.1
+  0.10  roadconnect  0.0968  19.70   0.242    0.050   0.268   0.073     6.5
+
+  0.15         none  0.1197  20.31   0.288    0.065   0.325   0.102     0.0
+  0.15      uniform  0.1497  20.73   0.366    0.090   0.417   0.156     0.0
+  0.15       random  0.1497  20.40   0.308    0.070   0.346   0.106    10.6
+  0.15          mse  0.1498  20.45   0.307    0.074   0.348   0.119     8.4
+  0.15      density  0.1451  20.40   0.324    0.078   0.367   0.121     8.8
+  0.15     disagree  0.1448  20.39   0.327    0.077   0.368   0.124    10.1
+  0.15  roadconnect  0.1447  20.39   0.337    0.083   0.376   0.139     9.3
+
+  0.20         none  0.1598  20.85   0.394    0.112   0.459   0.190     0.0
+  0.20      uniform  0.1997  21.32   0.472    0.169   0.552   0.295     0.0
+  0.20       random  0.1997  20.97   0.408    0.120   0.476   0.202    13.8
+  0.20          mse  0.1998  21.03   0.407    0.120   0.473   0.212    10.8
+  0.20      density  0.1929  20.97   0.426    0.134   0.497   0.224    11.4
+  0.20     disagree  0.1925  20.95   0.428    0.128   0.496   0.222    12.9
+  0.20  roadconnect  0.1925  20.96   0.431    0.140   0.497   0.238    12.0
+
+PILOT DONE

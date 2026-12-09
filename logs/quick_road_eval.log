@@ -1,0 +1,2 @@
+nohup: ignoring input
+python: can't open file '/home/labuser-AI-27/roadconnect/src/eval/quick_road_eval.py': [Errno 2] No such file or directory

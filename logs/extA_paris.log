@@ -1,0 +1,444 @@
+nohup: ignoring input
+###### Matched params ######
+['image_encoder.pos_embed',
+ 'image_encoder.patch_embed.proj.weight',
+ 'image_encoder.patch_embed.proj.bias',
+ 'image_encoder.blocks.0.norm1.weight',
+ 'image_encoder.blocks.0.norm1.bias',
+ 'image_encoder.blocks.0.attn.rel_pos_h',
+ 'image_encoder.blocks.0.attn.rel_pos_w',
+ 'image_encoder.blocks.0.attn.qkv.weight',
+ 'image_encoder.blocks.0.attn.qkv.bias',
+ 'image_encoder.blocks.0.attn.proj.weight',
+ 'image_encoder.blocks.0.attn.proj.bias',
+ 'image_encoder.blocks.0.norm2.weight',
+ 'image_encoder.blocks.0.norm2.bias',
+ 'image_encoder.blocks.0.mlp.lin1.weight',
+ 'image_encoder.blocks.0.mlp.lin1.bias',
+ 'image_encoder.blocks.0.mlp.lin2.weight',
+ 'image_encoder.blocks.0.mlp.lin2.bias',
+ 'image_encoder.blocks.1.norm1.weight',
+ 'image_encoder.blocks.1.norm1.bias',
+ 'image_encoder.blocks.1.attn.rel_pos_h',
+ 'image_encoder.blocks.1.attn.rel_pos_w',
+ 'image_encoder.blocks.1.attn.qkv.weight',
+ 'image_encoder.blocks.1.attn.qkv.bias',
+ 'image_encoder.blocks.1.attn.proj.weight',
+ 'image_encoder.blocks.1.attn.proj.bias',
+ 'image_encoder.blocks.1.norm2.weight',
+ 'image_encoder.blocks.1.norm2.bias',
+ 'image_encoder.blocks.1.mlp.lin1.weight',
+ 'image_encoder.blocks.1.mlp.lin1.bias',
+ 'image_encoder.blocks.1.mlp.lin2.weight',
+ 'image_encoder.blocks.1.mlp.lin2.bias',
+ 'image_encoder.blocks.2.norm1.weight',
+ 'image_encoder.blocks.2.norm1.bias',
+ 'image_encoder.blocks.2.attn.rel_pos_h',
+ 'image_encoder.blocks.2.attn.rel_pos_w',
+ 'image_encoder.blocks.2.attn.qkv.weight',
+ 'image_encoder.blocks.2.attn.qkv.bias',
+ 'image_encoder.blocks.2.attn.proj.weight',
+ 'image_encoder.blocks.2.attn.proj.bias',
+ 'image_encoder.blocks.2.norm2.weight',
+ 'image_encoder.blocks.2.norm2.bias',
+ 'image_encoder.blocks.2.mlp.lin1.weight',
+ 'image_encoder.blocks.2.mlp.lin1.bias',
+ 'image_encoder.blocks.2.mlp.lin2.weight',
+ 'image_encoder.blocks.2.mlp.lin2.bias',
+ 'image_encoder.blocks.3.norm1.weight',
+ 'image_encoder.blocks.3.norm1.bias',
+ 'image_encoder.blocks.3.attn.rel_pos_h',
+ 'image_encoder.blocks.3.attn.rel_pos_w',
+ 'image_encoder.blocks.3.attn.qkv.weight',
+ 'image_encoder.blocks.3.attn.qkv.bias',
+ 'image_encoder.blocks.3.attn.proj.weight',
+ 'image_encoder.blocks.3.attn.proj.bias',
+ 'image_encoder.blocks.3.norm2.weight',
+ 'image_encoder.blocks.3.norm2.bias',
+ 'image_encoder.blocks.3.mlp.lin1.weight',
+ 'image_encoder.blocks.3.mlp.lin1.bias',
+ 'image_encoder.blocks.3.mlp.lin2.weight',
+ 'image_encoder.blocks.3.mlp.lin2.bias',
+ 'image_encoder.blocks.4.norm1.weight',
+ 'image_encoder.blocks.4.norm1.bias',
+ 'image_encoder.blocks.4.attn.rel_pos_h',
+ 'image_encoder.blocks.4.attn.rel_pos_w',
+ 'image_encoder.blocks.4.attn.qkv.weight',
+ 'image_encoder.blocks.4.attn.qkv.bias',
+ 'image_encoder.blocks.4.attn.proj.weight',
+ 'image_encoder.blocks.4.attn.proj.bias',
+ 'image_encoder.blocks.4.norm2.weight',
+ 'image_encoder.blocks.4.norm2.bias',
+ 'image_encoder.blocks.4.mlp.lin1.weight',
+ 'image_encoder.blocks.4.mlp.lin1.bias',
+ 'image_encoder.blocks.4.mlp.lin2.weight',
+ 'image_encoder.blocks.4.mlp.lin2.bias',
+ 'image_encoder.blocks.5.norm1.weight',
+ 'image_encoder.blocks.5.norm1.bias',
+ 'image_encoder.blocks.5.attn.rel_pos_h',
+ 'image_encoder.blocks.5.attn.rel_pos_w',
+ 'image_encoder.blocks.5.attn.qkv.weight',
+ 'image_encoder.blocks.5.attn.qkv.bias',
+ 'image_encoder.blocks.5.attn.proj.weight',
+ 'image_encoder.blocks.5.attn.proj.bias',
+ 'image_encoder.blocks.5.norm2.weight',
+ 'image_encoder.blocks.5.norm2.bias',
+ 'image_encoder.blocks.5.mlp.lin1.weight',
+ 'image_encoder.blocks.5.mlp.lin1.bias',
+ 'image_encoder.blocks.5.mlp.lin2.weight',
+ 'image_encoder.blocks.5.mlp.lin2.bias',
+ 'image_encoder.blocks.6.norm1.weight',
+ 'image_encoder.blocks.6.norm1.bias',
+ 'image_encoder.blocks.6.attn.rel_pos_h',
+ 'image_encoder.blocks.6.attn.rel_pos_w',
+ 'image_encoder.blocks.6.attn.qkv.weight',
+ 'image_encoder.blocks.6.attn.qkv.bias',
+ 'image_encoder.blocks.6.attn.proj.weight',
+ 'image_encoder.blocks.6.attn.proj.bias',
+ 'image_encoder.blocks.6.norm2.weight',
+ 'image_encoder.blocks.6.norm2.bias',
+ 'image_encoder.blocks.6.mlp.lin1.weight',
+ 'image_encoder.blocks.6.mlp.lin1.bias',
+ 'image_encoder.blocks.6.mlp.lin2.weight',
+ 'image_encoder.blocks.6.mlp.lin2.bias',
+ 'image_encoder.blocks.7.norm1.weight',
+ 'image_encoder.blocks.7.norm1.bias',
+ 'image_encoder.blocks.7.attn.rel_pos_h',
+ 'image_encoder.blocks.7.attn.rel_pos_w',
+ 'image_encoder.blocks.7.attn.qkv.weight',
+ 'image_encoder.blocks.7.attn.qkv.bias',
+ 'image_encoder.blocks.7.attn.proj.weight',
+ 'image_encoder.blocks.7.attn.proj.bias',
+ 'image_encoder.blocks.7.norm2.weight',
+ 'image_encoder.blocks.7.norm2.bias',
+ 'image_encoder.blocks.7.mlp.lin1.weight',
+ 'image_encoder.blocks.7.mlp.lin1.bias',
+ 'image_encoder.blocks.7.mlp.lin2.weight',
+ 'image_encoder.blocks.7.mlp.lin2.bias',
+ 'image_encoder.blocks.8.norm1.weight',
+ 'image_encoder.blocks.8.norm1.bias',
+ 'image_encoder.blocks.8.attn.rel_pos_h',
+ 'image_encoder.blocks.8.attn.rel_pos_w',
+ 'image_encoder.blocks.8.attn.qkv.weight',
+ 'image_encoder.blocks.8.attn.qkv.bias',
+ 'image_encoder.blocks.8.attn.proj.weight',
+ 'image_encoder.blocks.8.attn.proj.bias',
+ 'image_encoder.blocks.8.norm2.weight',
+ 'image_encoder.blocks.8.norm2.bias',
+ 'image_encoder.blocks.8.mlp.lin1.weight',
+ 'image_encoder.blocks.8.mlp.lin1.bias',
+ 'image_encoder.blocks.8.mlp.lin2.weight',
+ 'image_encoder.blocks.8.mlp.lin2.bias',
+ 'image_encoder.blocks.9.norm1.weight',
+ 'image_encoder.blocks.9.norm1.bias',
+ 'image_encoder.blocks.9.attn.rel_pos_h',
+ 'image_encoder.blocks.9.attn.rel_pos_w',
+ 'image_encoder.blocks.9.attn.qkv.weight',
+ 'image_encoder.blocks.9.attn.qkv.bias',
+ 'image_encoder.blocks.9.attn.proj.weight',
+ 'image_encoder.blocks.9.attn.proj.bias',
+ 'image_encoder.blocks.9.norm2.weight',
+ 'image_encoder.blocks.9.norm2.bias',
+ 'image_encoder.blocks.9.mlp.lin1.weight',
+ 'image_encoder.blocks.9.mlp.lin1.bias',
+ 'image_encoder.blocks.9.mlp.lin2.weight',
+ 'image_encoder.blocks.9.mlp.lin2.bias',
+ 'image_encoder.blocks.10.norm1.weight',
+ 'image_encoder.blocks.10.norm1.bias',
+ 'image_encoder.blocks.10.attn.rel_pos_h',
+ 'image_encoder.blocks.10.attn.rel_pos_w',
+ 'image_encoder.blocks.10.attn.qkv.weight',
+ 'image_encoder.blocks.10.attn.qkv.bias',
+ 'image_encoder.blocks.10.attn.proj.weight',
+ 'image_encoder.blocks.10.attn.proj.bias',
+ 'image_encoder.blocks.10.norm2.weight',
+ 'image_encoder.blocks.10.norm2.bias',
+ 'image_encoder.blocks.10.mlp.lin1.weight',
+ 'image_encoder.blocks.10.mlp.lin1.bias',
+ 'image_encoder.blocks.10.mlp.lin2.weight',
+ 'image_encoder.blocks.10.mlp.lin2.bias',
+ 'image_encoder.blocks.11.norm1.weight',
+ 'image_encoder.blocks.11.norm1.bias',
+ 'image_encoder.blocks.11.attn.rel_pos_h',
+ 'image_encoder.blocks.11.attn.rel_pos_w',
+ 'image_encoder.blocks.11.attn.qkv.weight',
+ 'image_encoder.blocks.11.attn.qkv.bias',
+ 'image_encoder.blocks.11.attn.proj.weight',
+ 'image_encoder.blocks.11.attn.proj.bias',
+ 'image_encoder.blocks.11.norm2.weight',
+ 'image_encoder.blocks.11.norm2.bias',
+ 'image_encoder.blocks.11.mlp.lin1.weight',
+ 'image_encoder.blocks.11.mlp.lin1.bias',
+ 'image_encoder.blocks.11.mlp.lin2.weight',
+ 'image_encoder.blocks.11.mlp.lin2.bias',
+ 'image_encoder.neck.0.weight',
+ 'image_encoder.neck.1.weight',
+ 'image_encoder.neck.1.bias',
+ 'image_encoder.neck.2.weight',
+ 'image_encoder.neck.3.weight',
+ 'image_encoder.neck.3.bias']
+###### Mismatched params ######
+['map_decoder.0.weight',
+ 'map_decoder.0.bias',
+ 'map_decoder.1.weight',
+ 'map_decoder.1.bias',
+ 'map_decoder.3.weight',
+ 'map_decoder.3.bias',
+ 'map_decoder.5.weight',
+ 'map_decoder.5.bias',
+ 'map_decoder.7.weight',
+ 'map_decoder.7.bias',
+ 'topo_net.feature_proj.weight',
+ 'topo_net.feature_proj.bias',
+ 'topo_net.pair_proj.weight',
+ 'topo_net.pair_proj.bias',
+ 'topo_net.transformer_encoder.layers.0.self_attn.in_proj_weight',
+ 'topo_net.transformer_encoder.layers.0.self_attn.in_proj_bias',
+ 'topo_net.transformer_encoder.layers.0.self_attn.out_proj.weight',
+ 'topo_net.transformer_encoder.layers.0.self_attn.out_proj.bias',
+ 'topo_net.transformer_encoder.layers.0.linear1.weight',
+ 'topo_net.transformer_encoder.layers.0.linear1.bias',
+ 'topo_net.transformer_encoder.layers.0.linear2.weight',
+ 'topo_net.transformer_encoder.layers.0.linear2.bias',
+ 'topo_net.transformer_encoder.layers.0.norm1.weight'/home/labuser-AI-27/roadconnect/venv/lib/python3.12/site-packages/torch/nn/modules/transformer.py:531: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. We recommend specifying layout=torch.jagged when constructing a nested tensor, as this layout receives active development, has better operator coverage, and works with torch.compile. (Triggered internally at /pytorch/aten/src/ATen/NestedTensorImpl.cpp:178.)
+  output = torch._nested_tensor_from_mask(
+,
+ 'topo_net.transformer_encoder.layers.0.norm1.bias',
+ 'topo_net.transformer_encoder.layers.0.norm2.weight',
+ 'topo_net.transformer_encoder.layers.0.norm2.bias',
+ 'topo_net.transformer_encoder.layers.1.self_attn.in_proj_weight',
+ 'topo_net.transformer_encoder.layers.1.self_attn.in_proj_bias',
+ 'topo_net.transformer_encoder.layers.1.self_attn.out_proj.weight',
+ 'topo_net.transformer_encoder.layers.1.self_attn.out_proj.bias',
+ 'topo_net.transformer_encoder.layers.1.linear1.weight',
+ 'topo_net.transformer_encoder.layers.1.linear1.bias',
+ 'topo_net.transformer_encoder.layers.1.linear2.weight',
+ 'topo_net.transformer_encoder.layers.1.linear2.bias',
+ 'topo_net.transformer_encoder.layers.1.norm1.weight',
+ 'topo_net.transformer_encoder.layers.1.norm1.bias',
+ 'topo_net.transformer_encoder.layers.1.norm2.weight',
+ 'topo_net.transformer_encoder.layers.1.norm2.bias',
+ 'topo_net.transformer_encoder.layers.2.self_attn.in_proj_weight',
+ 'topo_net.transformer_encoder.layers.2.self_attn.in_proj_bias',
+ 'topo_net.transformer_encoder.layers.2.self_attn.out_proj.weight',
+ 'topo_net.transformer_encoder.layers.2.self_attn.out_proj.bias',
+ 'topo_net.transformer_encoder.layers.2.linear1.weight',
+ 'topo_net.transformer_encoder.layers.2.linear1.bias',
+ 'topo_net.transformer_encoder.layers.2.linear2.weight',
+ 'topo_net.transformer_encoder.layers.2.linear2.bias',
+ 'topo_net.transformer_encoder.layers.2.norm1.weight',
+ 'topo_net.transformer_encoder.layers.2.norm1.bias',
+ 'topo_net.transformer_encoder.layers.2.norm2.weight',
+ 'topo_net.transformer_encoder.layers.2.norm2.bias',
+ 'topo_net.output_proj.weight',
+ 'topo_net.output_proj.bias']
+  1/207 Paris_img9: P 0.79 R 0.26 F1 0.39  (4.9s)
+  2/207 Paris_img10: P 0.86 R 0.45 F1 0.59  (3.2s)
+  3/207 Paris_img14: P 0.00 R 0.00 F1 0.00  (2.9s)
+  4/207 Paris_img19: P 1.00 R 0.77 F1 0.87  (3.6s)
+  5/207 Paris_img20: P 0.00 R 0.00 F1 0.00  (3.6s)
+  6/207 Paris_img24: P 1.00 R 0.17 F1 0.28  (2.8s)
+  7/207 Paris_img26: P 0.96 R 0.57 F1 0.72  (5.7s)
+  8/207 Paris_img30: P 0.90 R 0.25 F1 0.39  (4.9s)
+  9/207 Paris_img31: P 0.64 R 0.54 F1 0.59  (6.0s)
+  10/207 Paris_img35: P 0.97 R 0.86 F1 0.91  (8.4s)
+  11/207 Paris_img37: P 0.56 R 0.29 F1 0.38  (5.8s)
+  12/207 Paris_img41: P 0.98 R 0.85 F1 0.91  (8.6s)
+  13/207 Paris_img42: P 0.98 R 0.88 F1 0.93  (6.5s)
+  14/207 Paris_img43: P 0.82 R 0.61 F1 0.70  (4.9s)
+  15/207 Paris_img48: P 0.95 R 0.70 F1 0.81  (5.2s)
+  16/207 Paris_img49: P 0.92 R 0.68 F1 0.78  (4.7s)
+  17/207 Paris_img50: P 0.98 R 0.64 F1 0.77  (4.2s)
+  18/207 Paris_img51: P 0.95 R 0.86 F1 0.90  (5.2s)
+  19/207 Paris_img52: P 0.98 R 0.73 F1 0.84  (4.5s)
+  20/207 Paris_img53: P 0.97 R 0.56 F1 0.71  (4.9s)
+  21/207 Paris_img60: P 0.94 R 0.61 F1 0.74  (4.5s)
+  22/207 Paris_img72: P 0.89 R 0.87 F1 0.88  (4.6s)
+  23/207 Paris_img73: P 0.97 R 0.70 F1 0.82  (4.2s)
+  24/207 Paris_img75: P 0.97 R 0.82 F1 0.89  (4.4s)
+  25/207 Paris_img76: P 1.00 R 0.64 F1 0.78  (3.1s)
+  26/207 Paris_img85: P 0.87 R 0.88 F1 0.87  (4.1s)
+  27/207 Paris_img87: P 0.99 R 0.75 F1 0.85  (5.6s)
+  28/207 Paris_img88: P 1.00 R 0.82 F1 0.90  (3.3s)
+  29/207 Paris_img91: P 0.00 R 0.00 F1 0.00  (3.3s)
+  30/207 Paris_img92: P 0.00 R 0.00 F1 0.00  (2.9s)
+  31/207 Paris_img99: P 0.95 R 0.77 F1 0.85  (4.5s)
+  32/207 Paris_img100: P 0.99 R 0.87 F1 0.93  (4.5s)
+  33/207 Paris_img101: P 1.00 R 0.65 F1 0.79  (4.4s)
+  34/207 Paris_img103: P 0.98 R 0.58 F1 0.73  (4.7s)
+  35/207 Paris_img111: P 0.00 R 0.00 F1 0.00  (2.6s)
+  36/207 Paris_img114: P 1.00 R 0.79 F1 0.88  (6.0s)
+  37/207 Paris_img116: P 0.99 R 0.73 F1 0.84  (3.7s)
+  38/207 Paris_img118: P 1.00 R 0.10 F1 0.18  (3.0s)
+  39/207 Paris_img124: P 0.00 R 0.00 F1 0.00  (3.6s)
+  40/207 Paris_img126: P 1.00 R 0.34 F1 0.51  (3.0s)
+  41/207 Paris_img132: P 0.95 R 0.76 F1 0.85  (4.7s)
+  42/207 Paris_img133: P 0.87 R 0.80 F1 0.83  (4.3s)
+  43/207 Paris_img134: P 0.90 R 0.82 F1 0.86  (4.7s)
+  44/207 Paris_img136: P 0.98 R 0.87 F1 0.92  (4.8s)
+  45/207 Paris_img137: P 1.00 R 0.54 F1 0.70  (3.4s)
+  46/207 Paris_img142: P 0.00 R 0.00 F1 0.00  (4.2s)
+  47/207 Paris_img143: P 0.00 R 0.00 F1 0.00  (2.9s)
+  48/207 Paris_img148: P 0.82 R 0.60 F1 0.69  (5.5s)
+  49/207 Paris_img157: P 0.99 R 0.78 F1 0.87  (4.4s)
+  50/207 Paris_img158: P 0.95 R 0.80 F1 0.87  (4.8s)
+  51/207 Paris_img159: P 0.96 R 0.72 F1 0.82  (5.2s)
+  52/207 Paris_img160: P 0.00 R 0.00 F1 0.00  (2.9s)
+  53/207 Paris_img167: P 0.30 R 0.23 F1 0.26  (3.7s)
+  54/207 Paris_img168: P 0.00 R 0.00 F1 0.00  (3.4s)
+  55/207 Paris_img172: P 0.72 R 0.54 F1 0.62  (4.4s)
+  56/207 Paris_img173: P 0.96 R 0.74 F1 0.83  (4.4s)
+  57/207 Paris_img174: P 0.99 R 0.65 F1 0.79  (4.7s)
+  58/207 Paris_img175: P 0.91 R 0.68 F1 0.78  (6.5s)
+  59/207 Paris_img176: P 0.84 R 0.68 F1 0.75  (3.7s)
+  60/207 Paris_img179: P 0.93 R 0.91 F1 0.92  (4.9s)
+  61/207 Paris_img182: P 0.99 R 0.67 F1 0.80  (2.9s)
+  62/207 Paris_img184: P 1.00 R 0.11 F1 0.20  (3.6s)
+  63/207 Paris_img190: P 0.99 R 0.46 F1 0.63  (3.1s)
+  64/207 Paris_img191: P 1.00 R 0.42 F1 0.59  (3.5s)
+  65/207 Paris_img196: P 1.00 R 0.85 F1 0.92  (5.6s)
+  66/207 Paris_img197: P 0.86 R 0.37 F1 0.52  (4.7s)
+  67/207 Paris_img203: P 0.98 R 0.65 F1 0.78  (3.9s)
+  68/207 Paris_img205: P 1.00 R 0.07 F1 0.14  (4.6s)
+  69/207 Paris_img211: P 0.00 R 0.00 F1 0.00  (3.2s)
+  70/207 Paris_img212: P 0.00 R 0.00 F1 0.00  (4.4s)
+  71/207 Paris_img217: P 0.82 R 0.68 F1 0.74  (5.1s)
+  72/207 Paris_img219: P 0.95 R 0.40 F1 0.56  (3.4s)
+  73/207 Paris_img220: P 0.87 R 0.72 F1 0.78  (5.5s)
+  74/207 Paris_img221: P 0.93 R 0.64 F1 0.76  (5.5s)
+  75/207 Paris_img222: P 0.81 R 0.91 F1 0.86  (4.5s)
+  76/207 Paris_img223: P 0.90 R 0.85 F1 0.87  (4.1s)
+  77/207 Paris_img225: P 1.00 R 0.88 F1 0.94  (4.4s)
+  78/207 Paris_img226: P 0.96 R 0.85 F1 0.90  (4.7s)
+  79/207 Paris_img227: P 0.81 R 0.54 F1 0.65  (3.3s)
+  80/207 Paris_img228: P 0.00 R 0.00 F1 0.00  (3.2s)
+  81/207 Paris_img229: P 0.99 R 0.56 F1 0.71  (3.6s)
+  82/207 Paris_img235: P 0.00 R 0.00 F1 0.00  (2.3s)
+  83/207 Paris_img237: P 0.00 R 0.00 F1 0.00  (4.1s)
+  84/207 Paris_img241: P 0.99 R 0.86 F1 0.92  (5.1s)
+  85/207 Paris_img242: P 0.92 R 0.63 F1 0.75  (4.5s)
+  86/207 Paris_img244: P 0.97 R 0.82 F1 0.89  (4.9s)
+  87/207 Paris_img245: P 0.97 R 0.83 F1 0.89  (5.1s)
+  88/207 Paris_img246: P 0.91 R 0.74 F1 0.82  (4.0s)
+  89/207 Paris_img248: P 0.96 R 0.94 F1 0.95  (4.1s)
+  90/207 Paris_img249: P 0.93 R 0.80 F1 0.86  (3.0s)
+  91/207 Paris_img250: P 1.00 R 0.12 F1 0.21  (2.7s)
+  92/207 Paris_img251: P 0.00 R 0.00 F1 0.00  (3.3s)
+  93/207 Paris_img252: P 1.00 R 0.31 F1 0.48  (2.8s)
+  94/207 Paris_img254: P 0.00 R 0.00 F1 0.00  (2.9s)
+  95/207 Paris_img256: P 1.00 R 0.09 F1 0.17  (2.9s)
+  96/207 Paris_img259: P 0.00 R 0.00 F1 0.00  (3.1s)
+  97/207 Paris_img261: P 1.00 R 0.06 F1 0.11  (2.7s)
+  98/207 Paris_img266: P 0.90 R 0.77 F1 0.83  (5.7s)
+  99/207 Paris_img268: P 0.94 R 0.87 F1 0.91  (4.7s)
+  100/207 Paris_img270: P 0.80 R 0.76 F1 0.78  (4.2s)
+  101/207 Paris_img272: P 0.97 R 0.94 F1 0.96  (4.5s)
+  102/207 Paris_img274: P 1.00 R 0.67 F1 0.80  (3.6s)
+  103/207 Paris_img277: P 0.00 R 0.00 F1 0.00  (2.9s)
+  104/207 Paris_img281: P 1.00 R 0.12 F1 0.21  (3.5s)
+  105/207 Paris_img282: P 0.99 R 0.71 F1 0.83  (2.8s)
+  106/207 Paris_img283: P 0.92 R 0.23 F1 0.36  (2.9s)
+  107/207 Paris_img284: P 0.00 R 0.00 F1 0.00  (2.7s)
+  108/207 Paris_img285: P 0.94 R 0.41 F1 0.57  (5.7s)
+  109/207 Paris_img288: P 0.99 R 0.85 F1 0.91  (4.2s)
+  110/207 Paris_img290: P 0.99 R 0.94 F1 0.96  (3.4s)
+  111/207 Paris_img294: P 0.95 R 0.99 F1 0.97  (4.5s)
+  112/207 Paris_img295: P 0.93 R 0.96 F1 0.95  (5.5s)
+  113/207 Paris_img297: P 0.84 R 0.55 F1 0.66  (4.7s)
+  114/207 Paris_img298: P 0.00 R 0.00 F1 0.00  (2.9s)
+  115/207 Paris_img299: P 0.00 R 0.00 F1 0.00  (2.6s)
+  116/207 Paris_img303: P 0.00 R 0.00 F1 0.00  (2.7s)
+  117/207 Paris_img305: P 1.00 R 0.23 F1 0.37  (4.1s)
+  118/207 Paris_img306: P 0.00 R 0.00 F1 0.00  (2.9s)
+  119/207 Paris_img307: P 1.00 R 0.14 F1 0.25  (4.9s)
+  120/207 Paris_img311: P 0.94 R 0.47 F1 0.63  (3.1s)
+  121/207 Paris_img313: P 0.98 R 0.95 F1 0.96  (5.2s)
+  122/207 Paris_img315: P 0.73 R 0.73 F1 0.73  (4.9s)
+  123/207 Paris_img318: P 0.95 R 0.35 F1 0.51  (3.1s)
+  124/207 Paris_img319: P 1.00 R 0.65 F1 0.79  (3.7s)
+  125/207 Paris_img320: P 0.00 R 0.00 F1 0.00  (3.4s)
+  126/207 Paris_img322: P 0.67 R 0.15 F1 0.25  (3.4s)
+  127/207 Paris_img325: P 0.21 R 0.20 F1 0.21  (3.2s)
+  128/207 Paris_img334: P 0.92 R 0.83 F1 0.88  (4.0s)
+  129/207 Paris_img337: P 0.89 R 0.62 F1 0.73  (3.5s)
+  130/207 Paris_img338: P 0.50 R 0.85 F1 0.63  (4.3s)
+  131/207 Paris_img339: P 0.76 R 0.50 F1 0.61  (3.8s)
+  132/207 Paris_img340: P 0.85 R 0.40 F1 0.55  (3.6s)
+  133/207 Paris_img341: P 1.00 R 0.34 F1 0.51  (4.1s)
+  134/207 Paris_img342: P 1.00 R 0.39 F1 0.56  (4.4s)
+  135/207 Paris_img344: P 0.00 R 0.00 F1 0.00  (4.7s)
+  136/207 Paris_img345: P 0.00 R 0.00 F1 0.00  (3.1s)
+  137/207 Paris_img346: P 0.00 R 0.00 F1 0.00  (4.3s)
+  138/207 Paris_img347: P 1.00 R 0.21 F1 0.35  (2.8s)
+  139/207 Paris_img350: P 0.00 R 0.00 F1 0.00  (5.8s)
+  140/207 Paris_img351: P 0.00 R 0.00 F1 0.00  (4.0s)
+  141/207 Paris_img358: P 0.97 R 0.95 F1 0.96  (6.2s)
+  142/207 Paris_img359: P 0.91 R 0.69 F1 0.78  (4.1s)
+  143/207 Paris_img360: P 1.00 R 0.75 F1 0.86  (4.6s)
+  144/207 Paris_img361: P 0.98 R 0.97 F1 0.97  (5.3s)
+  145/207 Paris_img362: P 0.86 R 0.73 F1 0.79  (3.1s)
+  146/207 Paris_img363: P 0.83 R 0.66 F1 0.74  (5.0s)
+  147/207 Paris_img364: P 1.00 R 0.65 F1 0.78  (3.7s)
+  148/207 Paris_img373: P 0.00 R 0.00 F1 0.00  (4.3s)
+  149/207 Paris_img375: P 0.00 R 0.00 F1 0.00  (3.0s)
+  150/207 Paris_img380: P 0.96 R 0.80 F1 0.87  (4.7s)
+  151/207 Paris_img382: P 0.98 R 0.92 F1 0.95  (4.6s)
+  152/207 Paris_img383: P 0.87 R 0.68 F1 0.76  (4.7s)
+  153/207 Paris_img386: P 1.00 R 0.29 F1 0.44  (4.4s)
+  154/207 Paris_img389: P 1.00 R 0.57 F1 0.72  (6.0s)
+  155/207 Paris_img390: P 1.00 R 0.18 F1 0.30  (3.6s)
+  156/207 Paris_img393: P 0.93 R 0.11 F1 0.20  (3.9s)
+  157/207 Paris_img394: P 0.00 R 0.00 F1 0.00  (3.6s)
+  158/207 Paris_img396: P 0.76 R 0.09 F1 0.17  (4.0s)
+  159/207 Paris_img399: P 0.00 R 0.00 F1 0.00  (2.6s)
+  160/207 Paris_img404: P 0.93 R 0.90 F1 0.92  (4.6s)
+  161/207 Paris_img405: P 0.93 R 0.73 F1 0.82  (3.4s)
+  162/207 Paris_img406: P 0.96 R 0.93 F1 0.94  (4.3s)
+  163/207 Paris_img407: P 0.69 R 0.59 F1 0.64  (5.5s)
+  164/207 Paris_img408: P 0.87 R 0.83 F1 0.85  (4.9s)
+  165/207 Paris_img409: P 0.98 R 0.83 F1 0.90  (5.0s)
+  166/207 Paris_img411: P 0.90 R 0.73 F1 0.80  (6.0s)
+  167/207 Paris_img413: P 0.90 R 0.72 F1 0.80  (4.0s)
+  168/207 Paris_img414: P 0.99 R 0.55 F1 0.71  (3.7s)
+  169/207 Paris_img415: P 0.00 R 0.00 F1 0.00  (3.7s)
+  170/207 Paris_img417: P 0.00 R 0.00 F1 0.00  (3.3s)
+  171/207 Paris_img418: P 0.31 R 0.04 F1 0.07  (2.8s)
+  172/207 Paris_img420: P 1.00 R 0.21 F1 0.35  (2.8s)
+  173/207 Paris_img422: P 0.00 R 0.00 F1 0.00  (2.8s)
+  174/207 Paris_img423: P 0.00 R 0.00 F1 0.00  (2.6s)
+  175/207 Paris_img432: P 0.86 R 0.59 F1 0.70  (4.1s)
+  176/207 Paris_img434: P 0.99 R 0.76 F1 0.86  (5.0s)
+  177/207 Paris_img435: P 0.98 R 0.65 F1 0.78  (4.7s)
+  178/207 Paris_img436: P 0.92 R 0.40 F1 0.55  (3.4s)
+  179/207 Paris_img437: P 1.00 R 0.07 F1 0.12  (3.0s)
+  180/207 Paris_img439: P 1.00 R 0.24 F1 0.38  (5.0s)
+  181/207 Paris_img440: P 0.00 R 0.00 F1 0.00  (4.3s)
+  182/207 Paris_img442: P 0.00 R 0.00 F1 0.00  (3.1s)
+  183/207 Paris_img443: P 0.00 R 0.00 F1 0.00  (3.6s)
+  184/207 Paris_img444: P 1.00 R 0.47 F1 0.64  (3.5s)
+  185/207 Paris_img446: P 0.00 R 0.00 F1 0.00  (3.1s)
+  186/207 Paris_img448: P 0.00 R 0.00 F1 0.00  (3.5s)
+  187/207 Paris_img449: P 0.96 R 0.59 F1 0.73  (3.0s)
+  188/207 Paris_img453: P 0.99 R 0.49 F1 0.66  (3.9s)
+  189/207 Paris_img456: P 0.61 R 0.59 F1 0.60  (3.8s)
+  190/207 Paris_img457: P 0.90 R 0.78 F1 0.84  (6.0s)
+  191/207 Paris_img458: P 0.99 R 0.59 F1 0.74  (3.2s)
+  192/207 Paris_img459: P 0.97 R 0.65 F1 0.78  (4.1s)
+  193/207 Paris_img464: P 0.81 R 0.39 F1 0.53  (2.9s)
+  194/207 Paris_img465: P 0.00 R 0.00 F1 0.00  (2.6s)
+  195/207 Paris_img466: P 1.00 R 0.23 F1 0.37  (3.7s)
+  196/207 Paris_img469: P 0.00 R 0.00 F1 0.00  (3.7s)
+  197/207 Paris_img470: P 0.74 R 0.77 F1 0.75  (3.6s)
+  198/207 Paris_img477: P 0.92 R 0.60 F1 0.73  (4.6s)
+  199/207 Paris_img480: P 0.73 R 0.83 F1 0.78  (6.0s)
+  200/207 Paris_img482: P 0.95 R 0.75 F1 0.84  (4.2s)
+  201/207 Paris_img485: P 0.00 R 0.00 F1 0.00  (3.0s)
+  202/207 Paris_img489: P 0.35 R 0.07 F1 0.12  (3.3s)
+  203/207 Paris_img490: P 1.00 R 0.38 F1 0.55  (3.0s)
+  204/207 Paris_img492: P 0.00 R 0.00 F1 0.00  (3.2s)
+  205/207 Paris_img493: P 0.00 R 0.00 F1 0.00  (3.7s)
+  206/207 Paris_img494: P 0.97 R 0.22 F1 0.35  (3.9s)
+  207/207 Paris_img496: P 0.06 R 0.06 F1 0.06  (3.9s)
+
+MEAN over 207 tiles: precision 0.696  recall 0.457  F1 0.524  time 4.09s/tile
+Rule of thumb: F1 >= 0.6 means the extractor works on these tiles.

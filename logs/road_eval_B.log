@@ -1,0 +1,49 @@
+nohup: ignoring input
+1/30 Paris_img9 done  (0.2 min elapsed, ~6 min left)
+2/30 Paris_img10 done  (0.4 min elapsed, ~5 min left)
+3/30 Paris_img14 done  (0.5 min elapsed, ~5 min left)
+4/30 Paris_img19 done  (0.7 min elapsed, ~4 min left)
+5/30 Paris_img20 done  (0.8 min elapsed, ~4 min left)
+6/30 Paris_img24 done  (1.0 min elapsed, ~4 min left)
+7/30 Paris_img26 done  (1.2 min elapsed, ~4 min left)
+8/30 Paris_img30 done  (1.4 min elapsed, ~4 min left)
+9/30 Paris_img31 done  (1.6 min elapsed, ~4 min left)
+10/30 Paris_img35 done  (1.8 min elapsed, ~4 min left)
+11/30 Paris_img37 done  (1.9 min elapsed, ~3 min left)
+12/30 Paris_img41 done  (2.1 min elapsed, ~3 min left)
+13/30 Paris_img42 done  (2.3 min elapsed, ~3 min left)
+14/30 Paris_img43 done  (2.5 min elapsed, ~3 min left)
+15/30 Paris_img48 done  (2.7 min elapsed, ~3 min left)
+16/30 Paris_img49 done  (2.8 min elapsed, ~2 min left)
+17/30 Paris_img50 done  (3.0 min elapsed, ~2 min left)
+18/30 Paris_img51 done  (3.2 min elapsed, ~2 min left)
+19/30 Paris_img52 done  (3.4 min elapsed, ~2 min left)
+20/30 Paris_img53 done  (3.6 min elapsed, ~2 min left)
+21/30 Paris_img60 done  (3.7 min elapsed, ~2 min left)
+22/30 Paris_img72 done  (3.9 min elapsed, ~1 min left)
+23/30 Paris_img73 done  (4.1 min elapsed, ~1 min left)
+24/30 Paris_img75 done  (4.3 min elapsed, ~1 min left)
+25/30 Paris_img76 done  (4.5 min elapsed, ~1 min left)
+26/30 Paris_img85 done  (4.7 min elapsed, ~1 min left)
+27/30 Paris_img87 done  (4.9 min elapsed, ~1 min left)
+28/30 Paris_img88 done  (5.1 min elapsed, ~0 min left)
+29/30 Paris_img91 done  (5.2 min elapsed, ~0 min left)
+30/30 Paris_img92 done  (5.4 min elapsed, ~0 min left)
+
+PROVISIONAL road accuracy (judge = segB), mean over 30 tiles
+    codec target    bpp   PSNR  roadF1  routeOK  broken  detour shortct
+ original        24.000    nan   0.602    0.292   0.689   0.007   0.012
+     jpeg   0.05  0.103  21.03   0.170    0.010   0.990   0.000   0.000
+     jpeg    0.1  0.108  21.23   0.182    0.011   0.989   0.000   0.000
+     jpeg   0.15  0.136  22.10   0.227    0.026   0.971   0.000   0.003
+     jpeg    0.2  0.181  23.06   0.323    0.075   0.923   0.000   0.002
+      jp2   0.05  0.050  20.29   0.322    0.070   0.927   0.003   0.000
+      jp2    0.1  0.100  21.40   0.484    0.118   0.876   0.001   0.005
+      jp2   0.15  0.150  22.16   0.536    0.174   0.819   0.002   0.005
+      jp2    0.2  0.200  22.77   0.561    0.197   0.797   0.001   0.006
+      mbt   0.05  0.041  21.46   0.203    0.027   0.970   0.000   0.003
+      mbt    0.1  0.082  23.05   0.418    0.093   0.904   0.000   0.002
+      mbt   0.15  0.121  23.97   0.492    0.143   0.851   0.002   0.004
+      mbt    0.2  0.166  25.02   0.528    0.177   0.806   0.007   0.010
+
+Saved results/road_eval_paris_B.csv

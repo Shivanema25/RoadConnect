@@ -1,0 +1,26 @@
+nohup: ignoring input
+/home/labuser-AI-27/roadconnect/venv_afp/lib/python3.12/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[  INFO  ] comp_model [[34mHyperpriorCharmDualCondVicModel[0m] (from [32mhyperprior_charm_dc_vic_model.py[0m) is build
+[  INFO  ] encoder [[34mElicDualBetaFtVqScEncoder[0m] (from [32melic_dual_beta_ft_autoencoder.py[0m) is build
+[  INFO  ] decoder [[34mElicDualBetaFtFeatFusionDecoder[0m] (from [32melic_dual_beta_ft_autoencoder.py[0m) is build
+[  INFO  ] hyperencoder [[34mMinnen20HyperEncoder[0m] (from [32mminnen20_hyperprior.py[0m) is build
+[  INFO  ] hyperdecoder [[34mMinnen20HyperDecoder[0m] (from [32mminnen20_hyperprior.py[0m) is build
+[  INFO  ] entropy_model [[34mSteEntropyBottleneck[0m] (from [32mentropy_bottleneck.py[0m) is build
+[  INFO  ] entropy_model [[34mSteGaussianMeanScaleConditional[0m] (from [32mste_gaussian_conditional.py[0m) is build
+/usr/local/lib/python3.12/dist-packages/torch/functional.py:505: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at /pytorch/aten/src/ATen/native/TensorShape.cpp:4381.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+[  INFO  ] No external AdaCode checkpoint is provided. The adapter will be initialized from explicit codebook_params and later populated by the released AFP-GIC checkpoint.
+[  INFO  ] context_model [[34mMinnen20CharmContextModel[0m] (from [32mminnen20_charm_context_model.py[0m) is build
+[  INFO  ] use_selected_beta_pairs: True
+[  INFO  ] selected_beta_rate: [1.921, 1.312, 0.844, 0.422, 0.091]
+[  INFO  ] selected_beta_vq: [2.25, 3.5, 3.25, 0.5, 2.25]
+[  INFO  ] load checkpoint: /home/labuser-AI-27/.cache/huggingface/hub/models--yifeipet--AFP-GIC/snapshots/2f9e71f8a4c5c1885e49663f1d219911cf264b64/afp_gic_release.pth.tar
+54 tiles x 3 scales x 5 q = 810 encodes (0 already done)
+  tile 1/54 img10  elapsed 25.1 min, ~1331 min left
+  tile 2/54 img111  elapsed 91.7 min, ~2383 min left
+  tile 3/54 img124  elapsed 93.1 min, ~1583 min left
+  tile 4/54 img142  elapsed 94.8 min, ~1185 min left
+  tile 5/54 img167  elapsed 96.4 min, ~945 min left
+  tile 6/54 img173  elapsed 97.9 min, ~783 min left

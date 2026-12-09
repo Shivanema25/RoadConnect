@@ -1,0 +1,100 @@
+nohup: ignoring input
+  20/54  (0.64 s/tile)
+  40/54  (0.44 s/tile)
+  54/54  (0.39 s/tile)
+segB: 54 tiles, mean road 0.04 km -> /home/labuser-AI-27/roadconnect/results/v2/segB/rc_0.05/uniform
+### uniform vs GT
+all          n= 54  APLS 0.007  broken 0.995  shortcut 0.000
+validation   n= 12  APLS 0.003  broken 0.999  shortcut 0.000
+test         n= 42  APLS 0.009  broken 0.995  shortcut 0.000
+Saved /tmp/a.csv
+### uniform vs B-orig
+all          n= 42  APLS 0.033  broken 0.967  shortcut 0.000
+validation   n=  8  APLS 0.027  broken 0.976  shortcut 0.000
+test         n= 34  APLS 0.034  broken 0.965  shortcut 0.000
+Saved /tmp/b.csv
+  20/54  (0.53 s/tile)
+  40/54  (0.38 s/tile)
+  54/54  (0.33 s/tile)
+segB: 54 tiles, mean road 0.03 km -> /home/labuser-AI-27/roadconnect/results/v2/segB/rc_0.05/base
+### base vs GT
+all          n= 54  APLS 0.005  broken 0.997  shortcut 0.000
+validation   n= 12  APLS 0.003  broken 0.998  shortcut 0.000
+test         n= 42  APLS 0.005  broken 0.997  shortcut 0.000
+Saved /tmp/a.csv
+### base vs B-orig
+all          n= 42  APLS 0.031  broken 0.973  shortcut 0.000
+validation   n=  8  APLS 0.011  broken 0.994  shortcut 0.000
+test         n= 34  APLS 0.035  broken 0.968  shortcut 0.000
+Saved /tmp/b.csv
+  20/54  (6.53 s/tile)
+  40/54  (4.83 s/tile)
+  54/54  (4.51 s/tile)
+segB: 54 tiles, mean road 0.03 km -> /home/labuser-AI-27/roadconnect/results/v2/segB/rc_0.05/random
+### random vs GT
+all          n= 54  APLS 0.006  broken 0.997  shortcut 0.000
+validation   n= 12  APLS 0.001  broken 1.000  shortcut 0.000
+test         n= 42  APLS 0.007  broken 0.996  shortcut 0.000
+Saved /tmp/a.csv
+### random vs B-orig
+all          n= 42  APLS 0.032  broken 0.971  shortcut 0.000
+validation   n=  8  APLS 0.011  broken 0.994  shortcut 0.000
+test         n= 34  APLS 0.038  broken 0.965  shortcut 0.000
+Saved /tmp/b.csv
+  20/54  (0.21 s/tile)
+  40/54  (0.16 s/tile)
+  54/54  (0.14 s/tile)
+segB: 54 tiles, mean road 0.03 km -> /home/labuser-AI-27/roadconnect/results/v2/segB/rc_0.05/mse
+### mse vs GT
+all          n= 54  APLS 0.003  broken 0.998  shortcut 0.000
+validation   n= 12  APLS 0.002  broken 0.999  shortcut 0.000
+test         n= 42  APLS 0.004  broken 0.998  shortcut 0.000
+Saved /tmp/a.csv
+### mse vs B-orig
+all          n= 42  APLS 0.021  broken 0.980  shortcut 0.000
+validation   n=  8  APLS 0.012  broken 0.994  shortcut 0.000
+test         n= 34  APLS 0.024  broken 0.977  shortcut 0.000
+Saved /tmp/b.csv
+  20/54  (0.21 s/tile)
+  40/54  (0.16 s/tile)
+  54/54  (0.15 s/tile)
+segB: 54 tiles, mean road 0.02 km -> /home/labuser-AI-27/roadconnect/results/v2/segB/rc_0.05/density
+### density vs GT
+all          n= 54  APLS 0.003  broken 0.998  shortcut 0.000
+validation   n= 12  APLS 0.002  broken 0.999  shortcut 0.000
+test         n= 42  APLS 0.004  broken 0.998  shortcut 0.000
+Saved /tmp/a.csv
+### density vs B-orig
+all          n= 42  APLS 0.012  broken 0.986  shortcut 0.000
+validation   n=  8  APLS 0.006  broken 0.997  shortcut 0.000
+test         n= 34  APLS 0.013  broken 0.984  shortcut 0.000
+Saved /tmp/b.csv
+  20/54  (0.22 s/tile)
+  40/54  (0.16 s/tile)
+  54/54  (0.15 s/tile)
+segB: 54 tiles, mean road 0.03 km -> /home/labuser-AI-27/roadconnect/results/v2/segB/rc_0.05/disagree
+### disagree vs GT
+all          n= 54  APLS 0.004  broken 0.997  shortcut 0.000
+validation   n= 12  APLS 0.002  broken 0.999  shortcut 0.000
+test         n= 42  APLS 0.005  broken 0.997  shortcut 0.000
+Saved /tmp/a.csv
+### disagree vs B-orig
+all          n= 42  APLS 0.019  broken 0.977  shortcut 0.000
+validation   n=  8  APLS 0.011  broken 0.994  shortcut 0.000
+test         n= 34  APLS 0.021  broken 0.973  shortcut 0.000
+Saved /tmp/b.csv
+  20/54  (0.20 s/tile)
+  40/54  (0.15 s/tile)
+  54/54  (0.14 s/tile)
+segB: 54 tiles, mean road 0.03 km -> /home/labuser-AI-27/roadconnect/results/v2/segB/rc_0.05/roadconnect
+### roadconnect vs GT
+all          n= 54  APLS 0.004  broken 0.998  shortcut 0.000
+validation   n= 12  APLS 0.002  broken 0.999  shortcut 0.000
+test         n= 42  APLS 0.004  broken 0.997  shortcut 0.000
+Saved /tmp/a.csv
+### roadconnect vs B-orig
+all          n= 42  APLS 0.014  broken 0.981  shortcut 0.000
+validation   n=  8  APLS 0.006  broken 0.996  shortcut 0.000
+test         n= 34  APLS 0.016  broken 0.978  shortcut 0.000
+Saved /tmp/b.csv
+SEGB_DONE

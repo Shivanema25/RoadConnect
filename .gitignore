@@ -1,7 +1,12 @@
 venv/
 venv_afp/
-data/
-results/
+data/**
+!data/**/
+!data/pilot2/**/*.csv
+results/**
+!results/**/
+!results/**/*.log
+!results/**/*.csv
 sam_road/
 AFP_GIC/
 __pycache__/

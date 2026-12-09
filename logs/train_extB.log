@@ -1,0 +1,35 @@
+nohup: ignoring input
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+train: 1108 Massachusetts + 909 SpaceNet tiles; val: 20 Paris tiles
+epoch  1/30  loss 0.7577  Paris IoU 0.362  (26s)  <- saved
+epoch  2/30  loss 0.5585  Paris IoU 0.364  (24s)  <- saved
+epoch  3/30  loss 0.5222  Paris IoU 0.387  (23s)  <- saved
+epoch  4/30  loss 0.5045  Paris IoU 0.340  (23s)
+epoch  5/30  loss 0.4897  Paris IoU 0.404  (22s)  <- saved
+epoch  6/30  loss 0.4801  Paris IoU 0.339  (23s)
+epoch  7/30  loss 0.4796  Paris IoU 0.331  (23s)
+epoch  8/30  loss 0.4750  Paris IoU 0.393  (23s)
+epoch  9/30  loss 0.4678  Paris IoU 0.415  (23s)  <- saved
+epoch 10/30  loss 0.4638  Paris IoU 0.368  (23s)
+epoch 11/30  loss 0.4624  Paris IoU 0.422  (23s)  <- saved
+epoch 12/30  loss 0.4544  Paris IoU 0.427  (22s)  <- saved
+epoch 13/30  loss 0.4536  Paris IoU 0.377  (23s)
+epoch 14/30  loss 0.4438  Paris IoU 0.391  (23s)
+epoch 15/30  loss 0.4451  Paris IoU 0.408  (22s)
+epoch 16/30  loss 0.4451  Paris IoU 0.383  (23s)
+epoch 17/30  loss 0.4420  Paris IoU 0.399  (23s)
+epoch 18/30  loss 0.4333  Paris IoU 0.420  (23s)
+epoch 19/30  loss 0.4297  Paris IoU 0.434  (23s)  <- saved
+epoch 20/30  loss 0.4272  Paris IoU 0.415  (22s)
+epoch 21/30  loss 0.4232  Paris IoU 0.406  (22s)
+epoch 22/30  loss 0.4127  Paris IoU 0.424  (23s)
+epoch 23/30  loss 0.4188  Paris IoU 0.409  (23s)
+epoch 24/30  loss 0.4144  Paris IoU 0.418  (23s)
+epoch 25/30  loss 0.4084  Paris IoU 0.432  (22s)
+epoch 26/30  loss 0.4094  Paris IoU 0.417  (22s)
+epoch 27/30  loss 0.4074  Paris IoU 0.413  (23s)
+epoch 28/30  loss 0.4099  Paris IoU 0.424  (23s)
+epoch 29/30  loss 0.4067  Paris IoU 0.421  (23s)
+epoch 30/30  loss 0.4104  Paris IoU 0.425  (23s)
+
+Best Paris road IoU 0.434; checkpoint extractors/extB_deeplabv3p_r50.pth

@@ -1,0 +1,4 @@
+name,split,nodes,edges,road_km
+img10,test,43,38,0.765
+img100,train,81,75,1.553
+img101,train,69,68,1.456

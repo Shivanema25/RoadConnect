@@ -1,0 +1,54 @@
+nohup: ignoring input
+283 images, 283 geojson files
+  25/283 done
+  75/283 done
+  100/283 done
+  150/283 done
+  175/283 done
+  200/283 done
+  225/283 done
+
+Wrote 159 tiles (159 with roads) to data/processed/sn3_khartoum
+Skipped: 0 without geojson, 124 mostly no-data
+Check the overlays in data/processed/sn3_khartoum/overlays
+989 images, 981 geojson files
+  25/989 done
+  50/989 done
+  100/989 done
+  125/989 done
+  150/989 done
+  175/989 done
+  200/989 done
+  225/989 done
+  250/989 done
+  275/989 done
+  300/989 done
+  325/989 done
+  350/989 done
+  375/989 done
+  400/989 done
+  425/989 done
+  450/989 done
+  475/989 done
+  500/989 done
+  550/989 done
+  575/989 done
+  600/989 done
+  625/989 done
+  650/989 done
+  675/989 done
+  700/989 done
+  725/989 done
+  750/989 done
+  800/989 done
+  825/989 done
+  850/989 done
+  875/989 done
+  900/989 done
+  925/989 done
+  950/989 done
+
+Wrote 909 tiles (909 with roads) to data/processed/sn3_vegas
+Skipped: 8 without geojson, 72 mostly no-data
+Check the overlays in data/processed/sn3_vegas/overlays
+ALL DONE

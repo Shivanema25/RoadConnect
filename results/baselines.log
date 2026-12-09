@@ -1,0 +1,28 @@
+nohup: ignoring input
+100 tiles x 3 codecs x 4 bitrates, 6 workers
+  10/100 tiles
+  20/100 tiles
+  30/100 tiles
+  40/100 tiles
+  50/100 tiles
+  60/100 tiles
+  70/100 tiles
+  80/100 tiles
+  90/100 tiles
+  100/100 tiles
+
+codec  target  mean bpp   PSNR  feasible
+jpeg     0.05    0.0956  22.87     1/100
+jpeg     0.10    0.1066  24.21    52/100
+jpeg     0.15    0.1375  25.40    95/100
+jpeg     0.20    0.1814  26.54   100/100
+webp     0.05    0.2107  27.61    11/100
+webp     0.10    0.2188  28.28    25/100
+webp     0.15    0.2306  28.82    35/100
+webp     0.20    0.2490  29.33    45/100
+jp2      0.05    0.0495  23.09   100/100
+jp2      0.10    0.0990  24.59   100/100
+jp2      0.15    0.1482  25.56   100/100
+jp2      0.20    0.1975  26.34   100/100
+
+Saved /home/labuser-AI-27/roadconnect/data/pilot/AOI_3_Paris/baselines.csv and decoded images under /home/labuser-AI-27/roadconnect/data/pilot/AOI_3_Paris/decoded/<codec>/bpp<target>/
