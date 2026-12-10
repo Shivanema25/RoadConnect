@@ -1,0 +1,24 @@
+nohup: ignoring input
+54 tiles x 3 codecs x 4 bitrates, 4 workers
+  10/54 tiles
+  20/54 tiles
+  30/54 tiles
+  40/54 tiles
+  50/54 tiles
+  54/54 tiles
+
+codec  target  mean bpp   PSNR  feasible
+jpeg     0.05    0.0507  31.86    30/54
+jpeg     0.10    0.0978  38.36    54/54
+jpeg     0.15    0.1467  39.87    54/54
+jpeg     0.20    0.1957  40.95    54/54
+webp     0.05    0.0497  39.35    46/54
+webp     0.10    0.0968  40.90    54/54
+webp     0.15    0.1431  41.74    54/54
+webp     0.20    0.1902  42.37    54/54
+jp2      0.05    0.0494  39.65    54/54
+jp2      0.10    0.0993  40.83    54/54
+jp2      0.15    0.1490  41.63    54/54
+jp2      0.20    0.1985  42.22    54/54
+
+Saved data/pilot2/AOI_3_Paris/baselines.csv and decoded images under data/pilot2/AOI_3_Paris/decoded/<codec>/bpp<target>/
