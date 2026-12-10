@@ -1,0 +1,36 @@
+nohup: ignoring input
+== mbt2018: 54 tiles x 4 scales x q[1, 2, 3, 4, 5, 6]  (entropy estimate)
+  5/54  10.7 s/tile
+  10/54  5.8 s/tile
+  15/54  4.2 s/tile
+  20/54  3.4 s/tile
+  25/54  2.9 s/tile
+  30/54  2.6 s/tile
+  35/54  2.4 s/tile
+  40/54  2.2 s/tile
+  45/54  2.1 s/tile
+  50/54  2.0 s/tile
+  54/54  1.9 s/tile
+  mbt2018                0.05  bpp 0.0419  PSNR 40.79  feasible 54/54
+  mbt2018                0.10  bpp 0.0651  PSNR 41.92  feasible 54/54
+  mbt2018                0.15  bpp 0.0829  PSNR 42.49  feasible 54/54
+  mbt2018                0.20  bpp 0.1012  PSNR 42.91  feasible 54/54
+  estimate vs real bytes: mean gap -26.60%  (max 87.10%)
+== cheng2020-attn: 54 tiles x 4 scales x q[1, 2, 3, 4, 5, 6]  (entropy estimate)
+  5/54  11.1 s/tile
+  10/54  6.2 s/tile
+  15/54  4.5 s/tile
+  20/54  3.7 s/tile
+  25/54  3.2 s/tile
+  30/54  2.9 s/tile
+  35/54  2.6 s/tile
+  40/54  2.5 s/tile
+  45/54  2.3 s/tile
+  50/54  2.2 s/tile
+  54/54  2.2 s/tile
+  cheng2020-attn         0.05  bpp 0.0394  PSNR 41.11  feasible 54/54
+  cheng2020-attn         0.10  bpp 0.0620  PSNR 42.19  feasible 54/54
+  cheng2020-attn         0.15  bpp 0.0786  PSNR 42.81  feasible 54/54
+  cheng2020-attn         0.20  bpp 0.0914  PSNR 43.14  feasible 54/54
+  estimate vs real bytes: mean gap -27.16%  (max 96.76%)
+LIC_DONE

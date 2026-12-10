@@ -33,3 +33,50 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
   tile 13/54 img219  elapsed 108.0 min, ~340 min left
   tile 14/54 img24  elapsed 109.3 min, ~312 min left
   tile 15/54 img244  elapsed 110.7 min, ~288 min left
+  tile 16/54 img246  elapsed 112.1 min, ~266 min left
+  tile 17/54 img251  elapsed 113.3 min, ~247 min left
+  tile 18/54 img254  elapsed 114.7 min, ~229 min left
+  tile 19/54 img259  elapsed 116.1 min, ~214 min left
+  tile 20/54 img261  elapsed 117.8 min, ~200 min left
+  tile 21/54 img284  elapsed 119.4 min, ~188 min left
+  tile 22/54 img299  elapsed 121.2 min, ~176 min left
+  tile 23/54 img31  elapsed 122.8 min, ~165 min left
+  tile 24/54 img311  elapsed 124.3 min, ~155 min left
+  tile 25/54 img322  elapsed 125.8 min, ~146 min left
+  tile 26/54 img342  elapsed 127.3 min, ~137 min left
+  tile 27/54 img344  elapsed 129.0 min, ~129 min left
+  tile 28/54 img347  elapsed 130.5 min, ~121 min left
+  tile 29/54 img351  elapsed 132.1 min, ~114 min left
+  tile 30/54 img356  elapsed 133.6 min, ~107 min left
+  tile 31/54 img37  elapsed 135.1 min, ~100 min left
+  tile 32/54 img373  elapsed 136.5 min, ~94 min left
+  tile 33/54 img379  elapsed 137.9 min, ~88 min left
+  tile 34/54 img390  elapsed 139.3 min, ~82 min left
+  tile 35/54 img393  elapsed 140.8 min, ~76 min left
+  tile 36/54 img405  elapsed 142.2 min, ~71 min left
+  tile 37/54 img406  elapsed 143.7 min, ~66 min left
+  tile 38/54 img407  elapsed 145.1 min, ~61 min left
+  tile 39/54 img409  elapsed 146.4 min, ~56 min left
+  tile 40/54 img414  elapsed 147.9 min, ~52 min left
+  tile 41/54 img415  elapsed 149.3 min, ~47 min left
+  tile 42/54 img417  elapsed 150.8 min, ~43 min left
+  tile 43/54 img423  elapsed 152.2 min, ~39 min left
+  tile 44/54 img426  elapsed 153.5 min, ~35 min left
+  tile 45/54 img435  elapsed 154.9 min, ~31 min left
+  tile 46/54 img442  elapsed 156.4 min, ~27 min left
+  tile 47/54 img446  elapsed 157.9 min, ~24 min left
+  tile 48/54 img459  elapsed 159.5 min, ~20 min left
+  tile 49/54 img466  elapsed 161.2 min, ~16 min left
+  tile 50/54 img48  elapsed 162.7 min, ~13 min left
+  tile 51/54 img496  elapsed 164.3 min, ~10 min left
+  tile 52/54 img73  elapsed 165.9 min, ~6 min left
+  tile 53/54 img85  elapsed 167.2 min, ~3 min left
+  tile 54/54 img91  elapsed 168.6 min, ~0 min left
+Done. Ladder saved to data/pilot2/AOI_3_Paris/decoded/afp/ladder.csv
+Traceback (most recent call last):
+  File "/home/labuser-AI-27/roadconnect/code/afp_batch.py", line 108, in <module>
+    wr.writerow(dict(name=name, scale=s, q=q, bytes=nbytes, bpp=round(nbytes * 8 / (H * W), 5),
+  File "/usr/lib/python3.12/csv.py", line 164, in writerow
+    return self.writer.writerow(self._dict_to_list(rowdict))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: I/O operation on closed file.

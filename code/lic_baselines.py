@@ -11,7 +11,9 @@ Bytes:
   bmshj2018-hyperprior, mbt2018-mean -> real entropy coding (model.compress / model.decompress),
       bytes = sum(4 + len(string)) like afp_batch.py.
   mbt2018, cheng2020-attn (autoregressive, serial decoding is very slow at 1300 px) ->
-      CompressAI's official entropy estimate: bits = sum(-log2 likelihoods), + 4 bytes per string.
+      CompressAI's official entropy estimate: bits = sum(-log2 likelihoods), + 4 bytes per string,
+      then charged conservatively: est * (1 + margin_pct/100) + margin_bytes (default 5% + 200 B),
+      because --verify on real coding showed the raw estimate can be up to ~200 B short.
   Column 'mode' says which one was used. --verify N real-codes N tiles (smallest scale only, on CPU) for the estimate models
   to measure the estimate-vs-real gap (report it in the doc).
 
@@ -36,6 +38,7 @@ from compressai.zoo import image_models
 TARGETS = [0.05, 0.10, 0.15, 0.20]
 REAL = {"bmshj2018-hyperprior", "mbt2018-mean", "bmshj2018-factorized"}
 MAXQ = {"cheng2020-attn": 6, "cheng2020-anchor": 6}
+MARGIN_PCT, MARGIN_BYTES = 0.0, 0
 
 
 def psnr(a, b):
@@ -61,6 +64,8 @@ def run_rung(net, xp, real):
         out = net(xp)
         bits = sum((-torch.log2(l)).sum().item() for l in out["likelihoods"].values())
         nbytes = int(np.ceil(bits / 8)) + 4 * len(out["likelihoods"])
+        # safety margin so the estimate never undercounts real bytes (measured with --verify)
+        nbytes = int(np.ceil(nbytes * (1 + MARGIN_PCT / 100))) + MARGIN_BYTES
         x_hat = out["x_hat"]
     return x_hat, nbytes
 
@@ -77,7 +82,11 @@ def main():
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--verify", type=int, default=0, help="real-code N tiles for estimate-mode models")
     ap.add_argument("--device", default="cuda")
+    ap.add_argument("--margin_pct", type=float, default=5.0, help="estimate mode: charge est*(1+pct/100)")
+    ap.add_argument("--margin_bytes", type=int, default=200, help="estimate mode: plus this many bytes")
     args = ap.parse_args()
+    global MARGIN_PCT, MARGIN_BYTES
+    MARGIN_PCT, MARGIN_BYTES = args.margin_pct, args.margin_bytes
 
     base = Path(args.pilot) / args.city
     tiles = sorted((base / "rgb8").glob("*.png"))
