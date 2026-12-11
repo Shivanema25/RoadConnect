@@ -1,0 +1,35 @@
+city AOI_3_Paris base data/full/AOI_3_Paris out results/full/AOI_3_Paris tiles 54 graphs 54 sam_size 400 gsd 0.3
+mask n=54  IoU 0.327  relaxed F1 0.726  clDice 0.566  (tol 10px)  -> results/full/AOI_3_Paris/original/mask.csv
+mask n=54  IoU 0.004  relaxed F1 0.011  clDice 0.007  (tol 10px)  -> results/full/AOI_3_Paris/jpeg_bpp0.05/mask.csv
+mask n=54  IoU 0.098  relaxed F1 0.281  clDice 0.184  (tol 10px)  -> results/full/AOI_3_Paris/jpeg_bpp0.10/mask.csv
+mask n=54  IoU 0.146  relaxed F1 0.409  clDice 0.262  (tol 10px)  -> results/full/AOI_3_Paris/jpeg_bpp0.15/mask.csv
+mask n=54  IoU 0.177  relaxed F1 0.491  clDice 0.311  (tol 10px)  -> results/full/AOI_3_Paris/jpeg_bpp0.20/mask.csv
+mask n=54  IoU 0.101  relaxed F1 0.295  clDice 0.188  (tol 10px)  -> results/full/AOI_3_Paris/webp_bpp0.05/mask.csv
+mask n=54  IoU 0.199  relaxed F1 0.511  clDice 0.349  (tol 10px)  -> results/full/AOI_3_Paris/webp_bpp0.10/mask.csv
+mask n=54  IoU 0.239  relaxed F1 0.573  clDice 0.417  (tol 10px)  -> results/full/AOI_3_Paris/webp_bpp0.15/mask.csv
+mask n=54  IoU 0.252  relaxed F1 0.601  clDice 0.437  (tol 10px)  -> results/full/AOI_3_Paris/webp_bpp0.20/mask.csv
+mask n=54  IoU 0.180  relaxed F1 0.468  clDice 0.317  (tol 10px)  -> results/full/AOI_3_Paris/jp2_bpp0.05/mask.csv
+mask n=54  IoU 0.245  relaxed F1 0.602  clDice 0.426  (tol 10px)  -> results/full/AOI_3_Paris/jp2_bpp0.10/mask.csv
+mask n=54  IoU 0.277  relaxed F1 0.654  clDice 0.479  (tol 10px)  -> results/full/AOI_3_Paris/jp2_bpp0.15/mask.csv
+mask n=54  IoU 0.294  relaxed F1 0.673  clDice 0.514  (tol 10px)  -> results/full/AOI_3_Paris/jp2_bpp0.20/mask.csv
+mask n=54  IoU 0.156  relaxed F1 0.403  clDice 0.279  (tol 10px)  -> results/full/AOI_3_Paris/bmshj2018-hyperprior_bpp0.05/mask.csv
+mask n=54  IoU 0.204  relaxed F1 0.500  clDice 0.359  (tol 10px)  -> results/full/AOI_3_Paris/bmshj2018-hyperprior_bpp0.10/mask.csv
+mask n=54  IoU 0.232  relaxed F1 0.549  clDice 0.405  (tol 10px)  -> results/full/AOI_3_Paris/bmshj2018-hyperprior_bpp0.15/mask.csv
+mask n=54  IoU 0.242  relaxed F1 0.568  clDice 0.420  (tol 10px)  -> results/full/AOI_3_Paris/bmshj2018-hyperprior_bpp0.20/mask.csv
+mask n=54  IoU 0.169  relaxed F1 0.431  clDice 0.305  (tol 10px)  -> results/full/AOI_3_Paris/mbt2018-mean_bpp0.05/mask.csv
+mask n=54  IoU 0.236  relaxed F1 0.578  clDice 0.415  (tol 10px)  -> results/full/AOI_3_Paris/mbt2018-mean_bpp0.10/mask.csv
+mask n=54  IoU 0.253  relaxed F1 0.609  clDice 0.445  (tol 10px)  -> results/full/AOI_3_Paris/mbt2018-mean_bpp0.15/mask.csv
+mask n=54  IoU 0.262  relaxed F1 0.622  clDice 0.460  (tol 10px)  -> results/full/AOI_3_Paris/mbt2018-mean_bpp0.20/mask.csv
+mask n=54  IoU 0.222  relaxed F1 0.548  clDice 0.390  (tol 10px)  -> results/full/AOI_3_Paris/mbt2018_bpp0.05/mask.csv
+mask n=54  IoU 0.253  relaxed F1 0.600  clDice 0.439  (tol 10px)  -> results/full/AOI_3_Paris/mbt2018_bpp0.10/mask.csv
+mask n=54  IoU 0.268  relaxed F1 0.622  clDice 0.468  (tol 10px)  -> results/full/AOI_3_Paris/mbt2018_bpp0.15/mask.csv
+mask n=54  IoU 0.275  relaxed F1 0.629  clDice 0.479  (tol 10px)  -> results/full/AOI_3_Paris/mbt2018_bpp0.20/mask.csv
+mask n=54  IoU 0.219  relaxed F1 0.538  clDice 0.386  (tol 10px)  -> results/full/AOI_3_Paris/cheng2020-attn_bpp0.05/mask.csv
+mask n=54  IoU 0.259  relaxed F1 0.616  clDice 0.452  (tol 10px)  -> results/full/AOI_3_Paris/cheng2020-attn_bpp0.10/mask.csv
+mask n=54  IoU 0.267  relaxed F1 0.631  clDice 0.463  (tol 10px)  -> results/full/AOI_3_Paris/cheng2020-attn_bpp0.15/mask.csv
+mask n=54  IoU 0.272  relaxed F1 0.637  clDice 0.472  (tol 10px)  -> results/full/AOI_3_Paris/cheng2020-attn_bpp0.20/mask.csv
+mask n=54  IoU 0.064  relaxed F1 0.226  clDice 0.121  (tol 10px)  -> results/full/AOI_3_Paris/afp_bpp0.05/mask.csv
+mask n=54  IoU 0.105  relaxed F1 0.332  clDice 0.191  (tol 10px)  -> results/full/AOI_3_Paris/afp_bpp0.10/mask.csv
+mask n=54  IoU 0.133  relaxed F1 0.377  clDice 0.247  (tol 10px)  -> results/full/AOI_3_Paris/afp_bpp0.15/mask.csv
+mask n=54  IoU 0.133  relaxed F1 0.377  clDice 0.247  (tol 10px)  -> results/full/AOI_3_Paris/afp_bpp0.20/mask.csv
+JUDGE2_DONE AOI_3_Paris 01:22

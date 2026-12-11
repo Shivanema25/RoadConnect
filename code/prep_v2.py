@@ -29,9 +29,12 @@ def main():
     ap.add_argument("--splits", default="test,validation")
     ap.add_argument("--out", default=os.path.join(R, "data", "pilot2"))
     ap.add_argument("--n_overlays", type=int, default=5)
+    ap.add_argument("--colour_map", default=os.path.join(R, "colour_map_rngdet.npy"),
+                    help="affine raw16->8-bit map; per-city train-only fits are in colour_maps/<city>.npy")
     args = ap.parse_args()
 
-    M = np.load(os.path.join(R, "colour_map_rngdet.npy"))
+    M = np.load(os.path.expanduser(args.colour_map))
+    print(f"Colour map: {args.colour_map}")
     split = json.load(open(os.path.join(R, "sam_road", "spacenet", "data_split.json")))
     want = {}
     for s in args.splits.split(","):
@@ -81,7 +84,7 @@ def main():
         w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
         w.writeheader()
         w.writerows(rows)
-    with open(os.path.join(out, "summary.csv"), "w", newline="") as f:
+    with open(os.path.join(out, "summary.csv"), "w", newline="") as f:  # split tags for apls_eval.py
         w = csv.DictWriter(f, fieldnames=["name", "split"])
         w.writeheader()
         w.writerows({"name": r["name"], "split": r["split"]} for r in rows)

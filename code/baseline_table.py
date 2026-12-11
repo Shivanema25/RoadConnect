@@ -9,14 +9,18 @@ Writes results/baselines/table.csv and prints it.
 A codec/target pair is INFEASIBLE if any tile could not fit the budget (feasible < n tiles);
 its row is still printed so you can see by how much, but it must not be compared as a valid point.
 """
-import csv, glob, os
+import argparse, csv, glob, os
 from collections import defaultdict
 
 import numpy as np
 
 R = os.path.expanduser("~/roadconnect")
-BASE = os.path.join(R, "data/pilot2/AOI_3_Paris")
-RES = os.path.join(R, "results/baselines")
+_ap = argparse.ArgumentParser()
+_ap.add_argument("--base", default="data/pilot2/AOI_3_Paris", help="dataset folder with baselines.csv and decoded/")
+_ap.add_argument("--res", default="results/baselines", help="folder with <run>/apls.csv")
+_a = _ap.parse_args()
+BASE = os.path.join(R, _a.base) if not os.path.isabs(_a.base) else _a.base
+RES = os.path.join(R, _a.res) if not os.path.isabs(_a.res) else _a.res
 
 
 def f(x):

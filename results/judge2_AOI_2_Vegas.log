@@ -1,0 +1,35 @@
+city AOI_2_Vegas base data/full/AOI_2_Vegas out results/full/AOI_2_Vegas tiles 196 graphs 196 sam_size 400 gsd 0.3
+mask n=196  IoU 0.414  relaxed F1 0.926  clDice 0.713  (tol 10px)  -> results/full/AOI_2_Vegas/original/mask.csv
+mask n=196  IoU 0.173  relaxed F1 0.489  clDice 0.309  (tol 10px)  -> results/full/AOI_2_Vegas/jpeg_bpp0.05/mask.csv
+mask n=196  IoU 0.269  relaxed F1 0.659  clDice 0.474  (tol 10px)  -> results/full/AOI_2_Vegas/jpeg_bpp0.10/mask.csv
+mask n=196  IoU 0.327  relaxed F1 0.769  clDice 0.572  (tol 10px)  -> results/full/AOI_2_Vegas/jpeg_bpp0.15/mask.csv
+mask n=196  IoU 0.376  relaxed F1 0.860  clDice 0.650  (tol 10px)  -> results/full/AOI_2_Vegas/jpeg_bpp0.20/mask.csv
+mask n=196  IoU 0.346  relaxed F1 0.832  clDice 0.599  (tol 10px)  -> results/full/AOI_2_Vegas/webp_bpp0.05/mask.csv
+mask n=196  IoU 0.360  relaxed F1 0.858  clDice 0.622  (tol 10px)  -> results/full/AOI_2_Vegas/webp_bpp0.10/mask.csv
+mask n=196  IoU 0.386  relaxed F1 0.892  clDice 0.664  (tol 10px)  -> results/full/AOI_2_Vegas/webp_bpp0.15/mask.csv
+mask n=196  IoU 0.400  relaxed F1 0.907  clDice 0.688  (tol 10px)  -> results/full/AOI_2_Vegas/webp_bpp0.20/mask.csv
+mask n=196  IoU 0.287  relaxed F1 0.713  clDice 0.503  (tol 10px)  -> results/full/AOI_2_Vegas/jp2_bpp0.05/mask.csv
+mask n=196  IoU 0.360  relaxed F1 0.845  clDice 0.622  (tol 10px)  -> results/full/AOI_2_Vegas/jp2_bpp0.10/mask.csv
+mask n=196  IoU 0.387  relaxed F1 0.889  clDice 0.665  (tol 10px)  -> results/full/AOI_2_Vegas/jp2_bpp0.15/mask.csv
+mask n=196  IoU 0.397  relaxed F1 0.903  clDice 0.680  (tol 10px)  -> results/full/AOI_2_Vegas/jp2_bpp0.20/mask.csv
+mask n=196  IoU 0.322  relaxed F1 0.758  clDice 0.560  (tol 10px)  -> results/full/AOI_2_Vegas/bmshj2018-hyperprior_bpp0.05/mask.csv
+mask n=196  IoU 0.379  relaxed F1 0.863  clDice 0.653  (tol 10px)  -> results/full/AOI_2_Vegas/bmshj2018-hyperprior_bpp0.10/mask.csv
+mask n=196  IoU 0.390  relaxed F1 0.886  clDice 0.671  (tol 10px)  -> results/full/AOI_2_Vegas/bmshj2018-hyperprior_bpp0.15/mask.csv
+mask n=196  IoU 0.400  relaxed F1 0.900  clDice 0.688  (tol 10px)  -> results/full/AOI_2_Vegas/bmshj2018-hyperprior_bpp0.20/mask.csv
+mask n=196  IoU 0.329  relaxed F1 0.771  clDice 0.572  (tol 10px)  -> results/full/AOI_2_Vegas/mbt2018-mean_bpp0.05/mask.csv
+mask n=196  IoU 0.384  relaxed F1 0.873  clDice 0.662  (tol 10px)  -> results/full/AOI_2_Vegas/mbt2018-mean_bpp0.10/mask.csv
+mask n=196  IoU 0.397  relaxed F1 0.894  clDice 0.684  (tol 10px)  -> results/full/AOI_2_Vegas/mbt2018-mean_bpp0.15/mask.csv
+mask n=196  IoU 0.405  relaxed F1 0.909  clDice 0.695  (tol 10px)  -> results/full/AOI_2_Vegas/mbt2018-mean_bpp0.20/mask.csv
+mask n=196  IoU 0.353  relaxed F1 0.821  clDice 0.610  (tol 10px)  -> results/full/AOI_2_Vegas/mbt2018_bpp0.05/mask.csv
+mask n=196  IoU 0.391  relaxed F1 0.885  clDice 0.675  (tol 10px)  -> results/full/AOI_2_Vegas/mbt2018_bpp0.10/mask.csv
+mask n=196  IoU 0.402  relaxed F1 0.903  clDice 0.692  (tol 10px)  -> results/full/AOI_2_Vegas/mbt2018_bpp0.15/mask.csv
+mask n=196  IoU 0.408  relaxed F1 0.913  clDice 0.702  (tol 10px)  -> results/full/AOI_2_Vegas/mbt2018_bpp0.20/mask.csv
+mask n=196  IoU 0.361  relaxed F1 0.838  clDice 0.624  (tol 10px)  -> results/full/AOI_2_Vegas/cheng2020-attn_bpp0.05/mask.csv
+mask n=196  IoU 0.388  relaxed F1 0.889  clDice 0.668  (tol 10px)  -> results/full/AOI_2_Vegas/cheng2020-attn_bpp0.10/mask.csv
+mask n=196  IoU 0.401  relaxed F1 0.906  clDice 0.689  (tol 10px)  -> results/full/AOI_2_Vegas/cheng2020-attn_bpp0.15/mask.csv
+mask n=196  IoU 0.409  relaxed F1 0.915  clDice 0.704  (tol 10px)  -> results/full/AOI_2_Vegas/cheng2020-attn_bpp0.20/mask.csv
+mask n=196  IoU 0.306  relaxed F1 0.752  clDice 0.533  (tol 10px)  -> results/full/AOI_2_Vegas/afp_bpp0.05/mask.csv
+mask n=196  IoU 0.374  relaxed F1 0.862  clDice 0.644  (tol 10px)  -> results/full/AOI_2_Vegas/afp_bpp0.10/mask.csv
+mask n=196  IoU 0.388  relaxed F1 0.887  clDice 0.667  (tol 10px)  -> results/full/AOI_2_Vegas/afp_bpp0.15/mask.csv
+mask n=196  IoU 0.394  relaxed F1 0.895  clDice 0.677  (tol 10px)  -> results/full/AOI_2_Vegas/afp_bpp0.20/mask.csv
+JUDGE2_DONE AOI_2_Vegas 01:21

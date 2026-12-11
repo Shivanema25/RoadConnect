@@ -1,0 +1,35 @@
+city AOI_7_Moscow base data/full/AOI_7_Moscow out results/full/AOI_7_Moscow tiles 100 graphs 100 sam_size 400 gsd 0.3
+mask n=100  IoU 0.015  relaxed F1 0.054  clDice 0.029  (tol 10px)  -> results/full/AOI_7_Moscow/original/mask.csv
+mask n=100  IoU 0.013  relaxed F1 0.056  clDice 0.024  (tol 10px)  -> results/full/AOI_7_Moscow/jpeg_bpp0.05/mask.csv
+mask n=100  IoU 0.012  relaxed F1 0.052  clDice 0.023  (tol 10px)  -> results/full/AOI_7_Moscow/jpeg_bpp0.10/mask.csv
+mask n=100  IoU 0.015  relaxed F1 0.049  clDice 0.031  (tol 10px)  -> results/full/AOI_7_Moscow/jpeg_bpp0.15/mask.csv
+mask n=100  IoU 0.011  relaxed F1 0.040  clDice 0.021  (tol 10px)  -> results/full/AOI_7_Moscow/jpeg_bpp0.20/mask.csv
+mask n=100  IoU 0.005  relaxed F1 0.025  clDice 0.010  (tol 10px)  -> results/full/AOI_7_Moscow/webp_bpp0.05/mask.csv
+mask n=100  IoU 0.005  relaxed F1 0.024  clDice 0.009  (tol 10px)  -> results/full/AOI_7_Moscow/webp_bpp0.10/mask.csv
+mask n=100  IoU 0.008  relaxed F1 0.034  clDice 0.014  (tol 10px)  -> results/full/AOI_7_Moscow/webp_bpp0.15/mask.csv
+mask n=100  IoU 0.011  relaxed F1 0.042  clDice 0.021  (tol 10px)  -> results/full/AOI_7_Moscow/webp_bpp0.20/mask.csv
+mask n=100  IoU 0.000  relaxed F1 0.002  clDice 0.001  (tol 10px)  -> results/full/AOI_7_Moscow/jp2_bpp0.05/mask.csv
+mask n=100  IoU 0.001  relaxed F1 0.008  clDice 0.003  (tol 10px)  -> results/full/AOI_7_Moscow/jp2_bpp0.10/mask.csv
+mask n=100  IoU 0.005  relaxed F1 0.023  clDice 0.010  (tol 10px)  -> results/full/AOI_7_Moscow/jp2_bpp0.15/mask.csv
+mask n=100  IoU 0.008  relaxed F1 0.034  clDice 0.016  (tol 10px)  -> results/full/AOI_7_Moscow/jp2_bpp0.20/mask.csv
+mask n=100  IoU 0.005  relaxed F1 0.019  clDice 0.009  (tol 10px)  -> results/full/AOI_7_Moscow/bmshj2018-hyperprior_bpp0.05/mask.csv
+mask n=100  IoU 0.008  relaxed F1 0.034  clDice 0.016  (tol 10px)  -> results/full/AOI_7_Moscow/bmshj2018-hyperprior_bpp0.10/mask.csv
+mask n=100  IoU 0.012  relaxed F1 0.045  clDice 0.023  (tol 10px)  -> results/full/AOI_7_Moscow/bmshj2018-hyperprior_bpp0.15/mask.csv
+mask n=100  IoU 0.013  relaxed F1 0.047  clDice 0.026  (tol 10px)  -> results/full/AOI_7_Moscow/bmshj2018-hyperprior_bpp0.20/mask.csv
+mask n=100  IoU 0.007  relaxed F1 0.027  clDice 0.013  (tol 10px)  -> results/full/AOI_7_Moscow/mbt2018-mean_bpp0.05/mask.csv
+mask n=100  IoU 0.010  relaxed F1 0.038  clDice 0.020  (tol 10px)  -> results/full/AOI_7_Moscow/mbt2018-mean_bpp0.10/mask.csv
+mask n=100  IoU 0.012  relaxed F1 0.044  clDice 0.023  (tol 10px)  -> results/full/AOI_7_Moscow/mbt2018-mean_bpp0.15/mask.csv
+mask n=100  IoU 0.014  relaxed F1 0.051  clDice 0.027  (tol 10px)  -> results/full/AOI_7_Moscow/mbt2018-mean_bpp0.20/mask.csv
+mask n=100  IoU 0.008  relaxed F1 0.028  clDice 0.014  (tol 10px)  -> results/full/AOI_7_Moscow/mbt2018_bpp0.05/mask.csv
+mask n=100  IoU 0.011  relaxed F1 0.038  clDice 0.021  (tol 10px)  -> results/full/AOI_7_Moscow/mbt2018_bpp0.10/mask.csv
+mask n=100  IoU 0.014  relaxed F1 0.050  clDice 0.028  (tol 10px)  -> results/full/AOI_7_Moscow/mbt2018_bpp0.15/mask.csv
+mask n=100  IoU 0.015  relaxed F1 0.052  clDice 0.029  (tol 10px)  -> results/full/AOI_7_Moscow/mbt2018_bpp0.20/mask.csv
+mask n=100  IoU 0.009  relaxed F1 0.033  clDice 0.017  (tol 10px)  -> results/full/AOI_7_Moscow/cheng2020-attn_bpp0.05/mask.csv
+mask n=100  IoU 0.010  relaxed F1 0.041  clDice 0.019  (tol 10px)  -> results/full/AOI_7_Moscow/cheng2020-attn_bpp0.10/mask.csv
+mask n=100  IoU 0.015  relaxed F1 0.054  clDice 0.029  (tol 10px)  -> results/full/AOI_7_Moscow/cheng2020-attn_bpp0.15/mask.csv
+mask n=100  IoU 0.015  relaxed F1 0.055  clDice 0.030  (tol 10px)  -> results/full/AOI_7_Moscow/cheng2020-attn_bpp0.20/mask.csv
+mask n=100  IoU 0.003  relaxed F1 0.016  clDice 0.005  (tol 10px)  -> results/full/AOI_7_Moscow/afp_bpp0.05/mask.csv
+mask n=100  IoU 0.009  relaxed F1 0.039  clDice 0.017  (tol 10px)  -> results/full/AOI_7_Moscow/afp_bpp0.10/mask.csv
+mask n=100  IoU 0.012  relaxed F1 0.047  clDice 0.022  (tol 10px)  -> results/full/AOI_7_Moscow/afp_bpp0.15/mask.csv
+mask n=100  IoU 0.013  relaxed F1 0.050  clDice 0.024  (tol 10px)  -> results/full/AOI_7_Moscow/afp_bpp0.20/mask.csv
+JUDGE2_DONE AOI_7_Moscow 01:26

@@ -1,0 +1,35 @@
+city AOI_5_Khartoum base data/full/AOI_5_Khartoum out results/full/AOI_5_Khartoum tiles 62 graphs 62 sam_size 400 gsd 0.3
+mask n=62  IoU 0.393  relaxed F1 0.857  clDice 0.684  (tol 10px)  -> results/full/AOI_5_Khartoum/original/mask.csv
+mask n=62  IoU 0.013  relaxed F1 0.053  clDice 0.026  (tol 10px)  -> results/full/AOI_5_Khartoum/jpeg_bpp0.05/mask.csv
+mask n=62  IoU 0.210  relaxed F1 0.522  clDice 0.379  (tol 10px)  -> results/full/AOI_5_Khartoum/jpeg_bpp0.10/mask.csv
+mask n=62  IoU 0.307  relaxed F1 0.715  clDice 0.542  (tol 10px)  -> results/full/AOI_5_Khartoum/jpeg_bpp0.15/mask.csv
+mask n=62  IoU 0.332  relaxed F1 0.758  clDice 0.584  (tol 10px)  -> results/full/AOI_5_Khartoum/jpeg_bpp0.20/mask.csv
+mask n=62  IoU 0.206  relaxed F1 0.535  clDice 0.371  (tol 10px)  -> results/full/AOI_5_Khartoum/webp_bpp0.05/mask.csv
+mask n=62  IoU 0.341  relaxed F1 0.772  clDice 0.597  (tol 10px)  -> results/full/AOI_5_Khartoum/webp_bpp0.10/mask.csv
+mask n=62  IoU 0.368  relaxed F1 0.811  clDice 0.642  (tol 10px)  -> results/full/AOI_5_Khartoum/webp_bpp0.15/mask.csv
+mask n=62  IoU 0.375  relaxed F1 0.826  clDice 0.657  (tol 10px)  -> results/full/AOI_5_Khartoum/webp_bpp0.20/mask.csv
+mask n=62  IoU 0.269  relaxed F1 0.638  clDice 0.481  (tol 10px)  -> results/full/AOI_5_Khartoum/jp2_bpp0.05/mask.csv
+mask n=62  IoU 0.346  relaxed F1 0.771  clDice 0.607  (tol 10px)  -> results/full/AOI_5_Khartoum/jp2_bpp0.10/mask.csv
+mask n=62  IoU 0.365  relaxed F1 0.808  clDice 0.638  (tol 10px)  -> results/full/AOI_5_Khartoum/jp2_bpp0.15/mask.csv
+mask n=62  IoU 0.376  relaxed F1 0.826  clDice 0.657  (tol 10px)  -> results/full/AOI_5_Khartoum/jp2_bpp0.20/mask.csv
+mask n=62  IoU 0.282  relaxed F1 0.680  clDice 0.500  (tol 10px)  -> results/full/AOI_5_Khartoum/bmshj2018-hyperprior_bpp0.05/mask.csv
+mask n=62  IoU 0.342  relaxed F1 0.769  clDice 0.601  (tol 10px)  -> results/full/AOI_5_Khartoum/bmshj2018-hyperprior_bpp0.10/mask.csv
+mask n=62  IoU 0.364  relaxed F1 0.804  clDice 0.633  (tol 10px)  -> results/full/AOI_5_Khartoum/bmshj2018-hyperprior_bpp0.15/mask.csv
+mask n=62  IoU 0.369  relaxed F1 0.815  clDice 0.642  (tol 10px)  -> results/full/AOI_5_Khartoum/bmshj2018-hyperprior_bpp0.20/mask.csv
+mask n=62  IoU 0.292  relaxed F1 0.691  clDice 0.520  (tol 10px)  -> results/full/AOI_5_Khartoum/mbt2018-mean_bpp0.05/mask.csv
+mask n=62  IoU 0.352  relaxed F1 0.787  clDice 0.617  (tol 10px)  -> results/full/AOI_5_Khartoum/mbt2018-mean_bpp0.10/mask.csv
+mask n=62  IoU 0.363  relaxed F1 0.810  clDice 0.635  (tol 10px)  -> results/full/AOI_5_Khartoum/mbt2018-mean_bpp0.15/mask.csv
+mask n=62  IoU 0.371  relaxed F1 0.819  clDice 0.647  (tol 10px)  -> results/full/AOI_5_Khartoum/mbt2018-mean_bpp0.20/mask.csv
+mask n=62  IoU 0.320  relaxed F1 0.734  clDice 0.565  (tol 10px)  -> results/full/AOI_5_Khartoum/mbt2018_bpp0.05/mask.csv
+mask n=62  IoU 0.363  relaxed F1 0.809  clDice 0.636  (tol 10px)  -> results/full/AOI_5_Khartoum/mbt2018_bpp0.10/mask.csv
+mask n=62  IoU 0.369  relaxed F1 0.820  clDice 0.645  (tol 10px)  -> results/full/AOI_5_Khartoum/mbt2018_bpp0.15/mask.csv
+mask n=62  IoU 0.372  relaxed F1 0.824  clDice 0.649  (tol 10px)  -> results/full/AOI_5_Khartoum/mbt2018_bpp0.20/mask.csv
+mask n=62  IoU 0.328  relaxed F1 0.742  clDice 0.580  (tol 10px)  -> results/full/AOI_5_Khartoum/cheng2020-attn_bpp0.05/mask.csv
+mask n=62  IoU 0.360  relaxed F1 0.797  clDice 0.630  (tol 10px)  -> results/full/AOI_5_Khartoum/cheng2020-attn_bpp0.10/mask.csv
+mask n=62  IoU 0.368  relaxed F1 0.809  clDice 0.644  (tol 10px)  -> results/full/AOI_5_Khartoum/cheng2020-attn_bpp0.15/mask.csv
+mask n=62  IoU 0.370  relaxed F1 0.812  clDice 0.647  (tol 10px)  -> results/full/AOI_5_Khartoum/cheng2020-attn_bpp0.20/mask.csv
+mask n=62  IoU 0.137  relaxed F1 0.381  clDice 0.251  (tol 10px)  -> results/full/AOI_5_Khartoum/afp_bpp0.05/mask.csv
+mask n=62  IoU 0.234  relaxed F1 0.571  clDice 0.420  (tol 10px)  -> results/full/AOI_5_Khartoum/afp_bpp0.10/mask.csv
+mask n=62  IoU 0.291  relaxed F1 0.681  clDice 0.516  (tol 10px)  -> results/full/AOI_5_Khartoum/afp_bpp0.15/mask.csv
+mask n=62  IoU 0.291  relaxed F1 0.681  clDice 0.516  (tol 10px)  -> results/full/AOI_5_Khartoum/afp_bpp0.20/mask.csv
+JUDGE2_DONE AOI_5_Khartoum 01:25

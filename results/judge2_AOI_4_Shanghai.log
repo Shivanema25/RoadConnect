@@ -1,0 +1,35 @@
+city AOI_4_Shanghai base data/full/AOI_4_Shanghai out results/full/AOI_4_Shanghai tiles 197 graphs 197 sam_size 400 gsd 0.3
+mask n=197  IoU 0.366  relaxed F1 0.809  clDice 0.642  (tol 10px)  -> results/full/AOI_4_Shanghai/original/mask.csv
+mask n=197  IoU 0.082  relaxed F1 0.265  clDice 0.156  (tol 10px)  -> results/full/AOI_4_Shanghai/jpeg_bpp0.05/mask.csv
+mask n=197  IoU 0.144  relaxed F1 0.395  clDice 0.263  (tol 10px)  -> results/full/AOI_4_Shanghai/jpeg_bpp0.10/mask.csv
+mask n=197  IoU 0.237  relaxed F1 0.580  clDice 0.427  (tol 10px)  -> results/full/AOI_4_Shanghai/jpeg_bpp0.15/mask.csv
+mask n=197  IoU 0.294  relaxed F1 0.686  clDice 0.524  (tol 10px)  -> results/full/AOI_4_Shanghai/jpeg_bpp0.20/mask.csv
+mask n=197  IoU 0.209  relaxed F1 0.532  clDice 0.376  (tol 10px)  -> results/full/AOI_4_Shanghai/webp_bpp0.05/mask.csv
+mask n=197  IoU 0.308  relaxed F1 0.726  clDice 0.541  (tol 10px)  -> results/full/AOI_4_Shanghai/webp_bpp0.10/mask.csv
+mask n=197  IoU 0.337  relaxed F1 0.772  clDice 0.592  (tol 10px)  -> results/full/AOI_4_Shanghai/webp_bpp0.15/mask.csv
+mask n=197  IoU 0.351  relaxed F1 0.791  clDice 0.614  (tol 10px)  -> results/full/AOI_4_Shanghai/webp_bpp0.20/mask.csv
+mask n=197  IoU 0.263  relaxed F1 0.637  clDice 0.469  (tol 10px)  -> results/full/AOI_4_Shanghai/jp2_bpp0.05/mask.csv
+mask n=197  IoU 0.326  relaxed F1 0.753  clDice 0.573  (tol 10px)  -> results/full/AOI_4_Shanghai/jp2_bpp0.10/mask.csv
+mask n=197  IoU 0.345  relaxed F1 0.782  clDice 0.605  (tol 10px)  -> results/full/AOI_4_Shanghai/jp2_bpp0.15/mask.csv
+mask n=197  IoU 0.353  relaxed F1 0.793  clDice 0.618  (tol 10px)  -> results/full/AOI_4_Shanghai/jp2_bpp0.20/mask.csv
+mask n=197  IoU 0.257  relaxed F1 0.619  clDice 0.464  (tol 10px)  -> results/full/AOI_4_Shanghai/bmshj2018-hyperprior_bpp0.05/mask.csv
+mask n=197  IoU 0.316  relaxed F1 0.736  clDice 0.559  (tol 10px)  -> results/full/AOI_4_Shanghai/bmshj2018-hyperprior_bpp0.10/mask.csv
+mask n=197  IoU 0.316  relaxed F1 0.737  clDice 0.560  (tol 10px)  -> results/full/AOI_4_Shanghai/bmshj2018-hyperprior_bpp0.15/mask.csv
+mask n=197  IoU 0.338  relaxed F1 0.773  clDice 0.595  (tol 10px)  -> results/full/AOI_4_Shanghai/bmshj2018-hyperprior_bpp0.20/mask.csv
+mask n=197  IoU 0.277  relaxed F1 0.654  clDice 0.494  (tol 10px)  -> results/full/AOI_4_Shanghai/mbt2018-mean_bpp0.05/mask.csv
+mask n=197  IoU 0.321  relaxed F1 0.743  clDice 0.569  (tol 10px)  -> results/full/AOI_4_Shanghai/mbt2018-mean_bpp0.10/mask.csv
+mask n=197  IoU 0.340  relaxed F1 0.774  clDice 0.599  (tol 10px)  -> results/full/AOI_4_Shanghai/mbt2018-mean_bpp0.15/mask.csv
+mask n=197  IoU 0.350  relaxed F1 0.791  clDice 0.614  (tol 10px)  -> results/full/AOI_4_Shanghai/mbt2018-mean_bpp0.20/mask.csv
+mask n=197  IoU 0.304  relaxed F1 0.719  clDice 0.538  (tol 10px)  -> results/full/AOI_4_Shanghai/mbt2018_bpp0.05/mask.csv
+mask n=197  IoU 0.340  relaxed F1 0.774  clDice 0.598  (tol 10px)  -> results/full/AOI_4_Shanghai/mbt2018_bpp0.10/mask.csv
+mask n=197  IoU 0.349  relaxed F1 0.793  clDice 0.611  (tol 10px)  -> results/full/AOI_4_Shanghai/mbt2018_bpp0.15/mask.csv
+mask n=197  IoU 0.352  relaxed F1 0.795  clDice 0.616  (tol 10px)  -> results/full/AOI_4_Shanghai/mbt2018_bpp0.20/mask.csv
+mask n=197  IoU 0.314  relaxed F1 0.725  clDice 0.554  (tol 10px)  -> results/full/AOI_4_Shanghai/cheng2020-attn_bpp0.05/mask.csv
+mask n=197  IoU 0.334  relaxed F1 0.761  clDice 0.589  (tol 10px)  -> results/full/AOI_4_Shanghai/cheng2020-attn_bpp0.10/mask.csv
+mask n=197  IoU 0.351  relaxed F1 0.789  clDice 0.615  (tol 10px)  -> results/full/AOI_4_Shanghai/cheng2020-attn_bpp0.15/mask.csv
+mask n=197  IoU 0.356  relaxed F1 0.797  clDice 0.624  (tol 10px)  -> results/full/AOI_4_Shanghai/cheng2020-attn_bpp0.20/mask.csv
+mask n=197  IoU 0.191  relaxed F1 0.475  clDice 0.349  (tol 10px)  -> results/full/AOI_4_Shanghai/afp_bpp0.05/mask.csv
+mask n=197  IoU 0.226  relaxed F1 0.570  clDice 0.409  (tol 10px)  -> results/full/AOI_4_Shanghai/afp_bpp0.10/mask.csv
+mask n=197  IoU 0.257  relaxed F1 0.635  clDice 0.459  (tol 10px)  -> results/full/AOI_4_Shanghai/afp_bpp0.15/mask.csv
+mask n=197  IoU 0.257  relaxed F1 0.635  clDice 0.459  (tol 10px)  -> results/full/AOI_4_Shanghai/afp_bpp0.20/mask.csv
+JUDGE2_DONE AOI_4_Shanghai 01:24
