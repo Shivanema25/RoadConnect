@@ -1,0 +1,28 @@
+/home/labuser-AI-27/roadconnect/venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/home/labuser-AI-27/roadconnect/venv/lib/python3.12/site-packages/torch/functional.py:505: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at /pytorch/aten/src/ATen/native/TensorShape.cpp:4381.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+loaded lambda 0.0013 N=128 M=192: 319 tensors, 0 model tensors missing from checkpoint []
+loaded lambda 0.0035 N=128 M=192: 319 tensors, 0 model tensors missing from checkpoint []
+loaded lambda 0.025 N=192 M=192: 319 tensors, 0 model tensors missing from checkpoint []
+loaded lambda 0.0483 N=192 M=192: 319 tensors, 0 model tensors missing from checkpoint []
+loaded lambda 0.0932 N=192 M=192: 319 tensors, 0 model tensors missing from checkpoint []
+62 tiles (0 already done), 5 models, dilate 7px
+  5/62  4.9 s/tile
+  10/62  4.7 s/tile
+  15/62  4.7 s/tile
+  20/62  4.7 s/tile
+  25/62  4.6 s/tile
+  30/62  4.6 s/tile
+  35/62  4.6 s/tile
+  40/62  4.6 s/tile
+  45/62  4.6 s/tile
+  50/62  4.6 s/tile
+  55/62  4.6 s/tile
+  60/62  4.6 s/tile
+  62/62  4.6 s/tile
+  croi       0.05  bpp 0.0388  PSNR 24.91  road PSNR 42.25  feasible 62/62
+  croi       0.10  bpp 0.0569  PSNR 26.44  road PSNR 43.21  feasible 62/62
+  croi       0.15  bpp 0.0611  PSNR 26.77  road PSNR 43.33  feasible 62/62
+  croi       0.20  bpp 0.0611  PSNR 26.77  road PSNR 43.33  feasible 62/62
+CROI_DONE

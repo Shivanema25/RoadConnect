@@ -1,0 +1,55 @@
+/home/labuser-AI-27/roadconnect/venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/home/labuser-AI-27/roadconnect/venv/lib/python3.12/site-packages/torch/functional.py:505: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at /pytorch/aten/src/ATen/native/TensorShape.cpp:4381.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+loaded lambda 0.0013 N=128 M=192: 319 tensors, 0 model tensors missing from checkpoint []
+loaded lambda 0.0035 N=128 M=192: 319 tensors, 0 model tensors missing from checkpoint []
+loaded lambda 0.025 N=192 M=192: 319 tensors, 0 model tensors missing from checkpoint []
+loaded lambda 0.0483 N=192 M=192: 319 tensors, 0 model tensors missing from checkpoint []
+loaded lambda 0.0932 N=192 M=192: 319 tensors, 0 model tensors missing from checkpoint []
+197 tiles (0 already done), 5 models, dilate 7px
+  5/197  4.7 s/tile
+  10/197  4.6 s/tile
+  15/197  4.5 s/tile
+  20/197  4.5 s/tile
+  25/197  4.4 s/tile
+  30/197  4.4 s/tile
+  35/197  4.4 s/tile
+  40/197  4.4 s/tile
+  45/197  4.4 s/tile
+  50/197  4.4 s/tile
+  55/197  4.4 s/tile
+  60/197  4.4 s/tile
+  65/197  4.4 s/tile
+  70/197  4.4 s/tile
+  75/197  4.4 s/tile
+  80/197  4.4 s/tile
+  85/197  4.4 s/tile
+  90/197  4.4 s/tile
+  95/197  4.4 s/tile
+  100/197  4.4 s/tile
+  105/197  4.4 s/tile
+  110/197  4.4 s/tile
+  115/197  4.4 s/tile
+  120/197  4.4 s/tile
+  125/197  4.4 s/tile
+  130/197  4.4 s/tile
+  135/197  4.4 s/tile
+  140/197  4.4 s/tile
+  145/197  4.5 s/tile
+  150/197  4.4 s/tile
+  155/197  4.4 s/tile
+  160/197  4.4 s/tile
+  165/197  4.4 s/tile
+  170/197  4.4 s/tile
+  175/197  4.4 s/tile
+  180/197  4.4 s/tile
+  185/197  4.4 s/tile
+  190/197  4.4 s/tile
+  195/197  4.4 s/tile
+  197/197  4.5 s/tile
+  croi       0.05  bpp 0.0350  PSNR 27.08  road PSNR 39.78  feasible 197/197
+  croi       0.10  bpp 0.0612  PSNR 28.46  road PSNR 41.49  feasible 197/197
+  croi       0.15  bpp 0.0684  PSNR 29.82  road PSNR 41.84  feasible 197/197
+  croi       0.20  bpp 0.0696  PSNR 29.99  road PSNR 41.88  feasible 197/197
+CROI_DONE

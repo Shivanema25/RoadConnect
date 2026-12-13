@@ -1,33 +1,92 @@
 nohup: ignoring input
-== start 13 Dec 12:38
-   waiting for the QmapCompression queue  12:38
-   waiting for the QmapCompression queue  12:43
-   waiting for the QmapCompression queue  12:48
-   waiting for the QmapCompression queue  12:53
-   waiting for the QmapCompression queue  12:58
-   waiting for the QmapCompression queue  13:03
-   waiting for the QmapCompression queue  13:08
-   waiting for the QmapCompression queue  13:13
-   waiting for the QmapCompression queue  13:18
-   waiting for the QmapCompression queue  13:23
-   waiting for the QmapCompression queue  13:28
-   waiting for the QmapCompression queue  13:33
-   waiting for the QmapCompression queue  13:38
-   waiting for the QmapCompression queue  13:43
-   waiting for the QmapCompression queue  13:48
-   waiting for the QmapCompression queue  13:53
-   waiting for the QmapCompression queue  13:58
-   waiting for the QmapCompression queue  14:03
-   waiting for the QmapCompression queue  14:08
-   waiting for the QmapCompression queue  14:13
-   waiting for the QmapCompression queue  14:18
-   waiting for the QmapCompression queue  14:23
-   waiting for the QmapCompression queue  14:28
-   waiting for the QmapCompression queue  14:33
-   waiting for the QmapCompression queue  14:38
-   waiting for the QmapCompression queue  14:43
-   waiting for the QmapCompression queue  14:48
-   waiting for the QmapCompression queue  14:53
-   waiting for the QmapCompression queue  14:58
-   waiting for the QmapCompression queue  15:03
-   waiting for the QmapCompression queue  15:08
+== start 13 Dec 19:13
+third_party/CustomROI/ckpt_lambda0.0013.pth.tar
+third_party/CustomROI/ckpt_lambda0.0035.pth.tar
+third_party/CustomROI/ckpt_lambda0.025.pth.tar
+third_party/CustomROI/ckpt_lambda0.0483.pth.tar
+third_party/CustomROI/ckpt_lambda0.0932.pth.tar
+loaded lambda 0.0013 N=128 M=192: 319 tensors, 0 model tensors missing from checkpoint []
+loaded lambda 0.0035 N=128 M=192: 319 tensors, 0 model tensors missing from checkpoint []
+loaded lambda 0.025 N=192 M=192: 319 tensors, 0 model tensors missing from checkpoint []
+loaded lambda 0.0483 N=192 M=192: 319 tensors, 0 model tensors missing from checkpoint []
+loaded lambda 0.0932 N=192 M=192: 319 tensors, 0 model tensors missing from checkpoint []
+  croi       0.05  bpp 0.0463  PSNR 20.53  road PSNR 40.93  feasible 1/1
+  croi       0.10  bpp 0.0518  PSNR 27.22  road PSNR 42.32  feasible 1/1
+  croi       0.15  bpp 0.0518  PSNR 27.22  road PSNR 42.32  feasible 1/1
+  croi       0.20  bpp 0.0518  PSNR 27.22  road PSNR 42.32  feasible 1/1
+CROI_DONE
+### AOI_2_Vegas croi  19:13
+  croi       0.05  bpp 0.0398  PSNR 21.65  road PSNR 40.52  feasible 196/196
+  croi       0.10  bpp 0.0692  PSNR 23.15  road PSNR 42.11  feasible 196/196
+  croi       0.15  bpp 0.0806  PSNR 23.67  road PSNR 42.47  feasible 196/196
+  croi       0.20  bpp 0.0847  PSNR 23.77  road PSNR 42.57  feasible 196/196
+CROI_DONE
+### AOI_2_Vegas judge  19:27
+JUDGE2_DONE AOI_2_Vegas 19:45
+### AOI_3_Paris croi  19:45
+  croi       0.05  bpp 0.0249  PSNR 23.78  road PSNR 41.78  feasible 54/54
+  croi       0.10  bpp 0.0334  PSNR 24.59  road PSNR 42.48  feasible 54/54
+  croi       0.15  bpp 0.0339  PSNR 24.65  road PSNR 42.51  feasible 54/54
+  croi       0.20  bpp 0.0339  PSNR 24.65  road PSNR 42.51  feasible 54/54
+CROI_DONE
+### AOI_3_Paris judge  19:49
+JUDGE2_DONE AOI_3_Paris 19:52
+### AOI_4_Shanghai croi  19:52
+  croi       0.05  bpp 0.0350  PSNR 27.08  road PSNR 39.78  feasible 197/197
+  croi       0.10  bpp 0.0612  PSNR 28.46  road PSNR 41.49  feasible 197/197
+  croi       0.15  bpp 0.0684  PSNR 29.82  road PSNR 41.84  feasible 197/197
+  croi       0.20  bpp 0.0696  PSNR 29.99  road PSNR 41.88  feasible 197/197
+CROI_DONE
+### AOI_4_Shanghai judge  20:07
+JUDGE2_DONE AOI_4_Shanghai 20:23
+### AOI_5_Khartoum croi  20:23
+  croi       0.05  bpp 0.0388  PSNR 24.91  road PSNR 42.25  feasible 62/62
+  croi       0.10  bpp 0.0569  PSNR 26.44  road PSNR 43.21  feasible 62/62
+  croi       0.15  bpp 0.0611  PSNR 26.77  road PSNR 43.33  feasible 62/62
+  croi       0.20  bpp 0.0611  PSNR 26.77  road PSNR 43.33  feasible 62/62
+CROI_DONE
+### AOI_5_Khartoum judge  20:28
+JUDGE2_DONE AOI_5_Khartoum 20:34
+### AOI_8_Mumbai croi  20:34
+  croi       0.05  bpp 0.0364  PSNR 21.46  road PSNR 39.27  feasible 100/100
+  croi       0.10  bpp 0.0526  PSNR 22.88  road PSNR 40.80  feasible 100/100
+  croi       0.15  bpp 0.0539  PSNR 22.97  road PSNR 40.87  feasible 100/100
+  croi       0.20  bpp 0.0539  PSNR 22.97  road PSNR 40.87  feasible 100/100
+CROI_DONE
+### AOI_8_Mumbai judge  20:41
+JUDGE2_DONE AOI_8_Mumbai 20:48
+### MASS croi  20:48
+  croi       0.05  bpp 0.0397  PSNR 19.31  road PSNR 29.45  feasible 49/49
+  croi       0.10  bpp 0.0723  PSNR 20.08  road PSNR 31.31  feasible 49/49
+  croi       0.15  bpp 0.0981  PSNR 20.58  road PSNR 32.31  feasible 49/49
+  croi       0.20  bpp 0.1182  PSNR 21.18  road PSNR 32.86  feasible 49/49
+CROI_DONE
+### MASS judge  20:53
+JUDGE2_DONE MASS 20:57
+=== SN3: AOI_2_Vegas, AOI_3_Paris, AOI_4_Shanghai, AOI_5_Khartoum
+croi                     0.05   509   0.036 24.374  509/509      0.347   0.704   0.26  0.621   0.457  ok
+qmap                     0.05   509   0.045 35.636  509/509       0.38   0.666  0.304  0.702   0.537  ok
+croi                      0.1   509   0.061 25.761  509/509      0.283   0.757  0.228  0.551   0.403  ok
+qmap                      0.1   509   0.085 37.554  509/509      0.466   0.576  0.354  0.795   0.617  ok
+croi                     0.15   509   0.069  26.53  509/509      0.264   0.781  0.221  0.531   0.394  ok
+qmap                     0.15   509   0.123 38.828  509/509       0.49   0.545  0.364  0.815   0.633  ok
+croi                      0.2   509   0.071 26.636  509/509       0.26   0.787   0.22  0.529   0.392  ok
+qmap                      0.2   509   0.154 39.612  509/509      0.499   0.532  0.369  0.824    0.64  ok
+=== SN5: AOI_7_Moscow, AOI_8_Mumbai
+croi                     0.05   100   0.036 21.456  100/100      0.057    0.96  0.067  0.209   0.123  ok
+qmap                     0.05   100   0.045 30.618  100/100      0.086   0.937  0.089   0.27   0.164  ok
+croi                      0.1   100   0.053 22.879  100/100      0.035   0.976  0.033  0.114   0.062  ok
+qmap                      0.1   100   0.089 32.815  100/100      0.099    0.93  0.106  0.319   0.196  ok
+croi                     0.15   100   0.054 22.973  100/100      0.031    0.98   0.03  0.104   0.056  ok
+qmap                     0.15   100   0.131 34.307  100/100      0.128   0.903  0.121  0.369   0.223  ok
+croi                      0.2   100   0.054 22.973  100/100      0.031    0.98   0.03  0.104   0.056  ok
+qmap                      0.2   100   0.176 35.564  100/100      0.132     0.9   0.13  0.391   0.237  ok
+=== MASS: MASS
+croi                     0.05    49    0.04 19.309    49/49                     0.051  0.166   0.122  ok
+qmap                     0.05    49   0.045 25.176    49/49                     0.027  0.105   0.062  ok
+croi                      0.1    49   0.072 20.083    49/49                     0.047  0.163   0.123  ok
+qmap                      0.1    49   0.087 26.063    49/49                     0.049  0.167   0.113  ok
+croi                     0.15    49   0.098  20.58    49/49                     0.054  0.176   0.138  ok
+qmap                     0.15    49   0.128 26.709    49/49                     0.062  0.202   0.145  ok
+croi                      0.2    49   0.118 21.182    49/49                     0.056  0.183   0.143  ok
+qmap                      0.2    49   0.168 27.212    49/49                     0.074   0.23   0.171  ok
