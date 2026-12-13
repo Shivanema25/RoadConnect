@@ -118,3 +118,8 @@ afp                      0.15    49    0.12 24.961    49/49                     
 afp                       0.2    49   0.177 25.457    49/49                     0.053  0.187   0.126  ok
 
 Saved /home/labuser-AI-27/roadconnect/results/full/all_runs.csv and summary_<dataset>.csv
+committed e9734b2 Baselines on all datasets: SpaceNet 3 (4 cities), SpaceNet 5 (Moscow, Mumbai), Massachusetts; APLS + IoU/clDice; combined tables
+To https://github.com/Shivanema25/RoadConnect.git
+   ad60120..e9734b2  main -> main
+pushed
+NIGHT_DONE 01:27

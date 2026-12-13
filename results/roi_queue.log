@@ -108,3 +108,6 @@ qmap                     0.05    49   0.045 25.176    49/49                     
 qmap                      0.1    49   0.087 26.063    49/49                     0.049  0.167   0.113  ok
 qmap                     0.15    49   0.128 26.709    49/49                     0.062  0.202   0.145  ok
 qmap                      0.2    49   0.168 27.212    49/49                     0.074   0.23   0.171  ok
+committed e3e70ce Baselines 7 (QmapCompression) and 8 (Customizable ROI) with predicted road masks; all cities
+pushed
+ROI_QUEUE_DONE 13 Dec 15:10

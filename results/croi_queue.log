@@ -90,3 +90,6 @@ croi                     0.15    49   0.098  20.58    49/49                     
 qmap                     0.15    49   0.128 26.709    49/49                     0.062  0.202   0.145  ok
 croi                      0.2    49   0.118 21.182    49/49                     0.056  0.183   0.143  ok
 qmap                      0.2    49   0.168 27.212    49/49                     0.074   0.23   0.171  ok
+committed fb5c1ff Baseline 8 (Customizable ROI) with predicted road masks; all cities
+pushed
+CROI_QUEUE_DONE 13 Dec 20:58
