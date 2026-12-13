@@ -1,0 +1,49 @@
+loaded /home/labuser-AI-27/roadconnect/third_party/QmapCompression/results/pretrained_dist/snapshots/2M_itrs.pt (itr 1980000), config {'N': 192, 'M': 192, 'sft_ks': 3}
+196 tiles (0 already done), delta 0.5, dilate 7px
+/home/labuser-AI-27/roadconnect/code/roi_common.py:49: RuntimeWarning: invalid value encountered in cast
+  return (t[0].detach().permute(1, 2, 0).float().cpu().numpy() * 255 + 0.5).astype(np.uint8)
+  5/196  9.1 s/tile
+  10/196  9.1 s/tile
+  15/196  8.9 s/tile
+  20/196  8.7 s/tile
+  25/196  8.8 s/tile
+  30/196  8.8 s/tile
+  35/196  8.9 s/tile
+  40/196  8.9 s/tile
+  45/196  8.9 s/tile
+  50/196  8.9 s/tile
+  55/196  8.9 s/tile
+  60/196  8.8 s/tile
+  65/196  8.9 s/tile
+  70/196  8.9 s/tile
+  75/196  8.9 s/tile
+  80/196  9.0 s/tile
+  85/196  9.0 s/tile
+  90/196  9.0 s/tile
+  95/196  8.9 s/tile
+  100/196  8.9 s/tile
+  105/196  8.9 s/tile
+  110/196  8.8 s/tile
+  115/196  8.9 s/tile
+  120/196  8.9 s/tile
+  125/196  8.8 s/tile
+  130/196  8.8 s/tile
+  135/196  8.9 s/tile
+  140/196  8.9 s/tile
+  145/196  8.9 s/tile
+  150/196  8.9 s/tile
+  155/196  8.9 s/tile
+  160/196  8.8 s/tile
+  165/196  8.8 s/tile
+  170/196  8.8 s/tile
+  175/196  8.8 s/tile
+  180/196  8.8 s/tile
+  185/196  8.8 s/tile
+  190/196  8.8 s/tile
+  195/196  8.8 s/tile
+  196/196  8.8 s/tile
+  qmap       0.05  bpp 0.0445  PSNR 30.45  road PSNR 37.21  feasible 196/196
+  qmap       0.10  bpp 0.0882  PSNR 32.53  road PSNR 39.25  feasible 196/196
+  qmap       0.15  bpp 0.1315  PSNR 34.00  road PSNR 40.57  feasible 196/196
+  qmap       0.20  bpp 0.1727  PSNR 35.07  road PSNR 41.36  feasible 196/196
+QMAP_DONE

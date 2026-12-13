@@ -1,0 +1,29 @@
+loaded /home/labuser-AI-27/roadconnect/third_party/QmapCompression/results/pretrained_dist/snapshots/2M_itrs.pt (itr 1980000), config {'N': 192, 'M': 192, 'sft_ks': 3}
+100 tiles (0 already done), delta 0.5, dilate 7px
+/home/labuser-AI-27/roadconnect/code/roi_common.py:49: RuntimeWarning: invalid value encountered in cast
+  return (t[0].detach().permute(1, 2, 0).float().cpu().numpy() * 255 + 0.5).astype(np.uint8)
+  5/100  9.6 s/tile
+  10/100  9.5 s/tile
+  15/100  9.4 s/tile
+  20/100  9.3 s/tile
+  25/100  9.1 s/tile
+  30/100  9.2 s/tile
+  35/100  9.1 s/tile
+  40/100  9.2 s/tile
+  45/100  9.2 s/tile
+  50/100  9.2 s/tile
+  55/100  9.1 s/tile
+  60/100  9.1 s/tile
+  65/100  9.1 s/tile
+  70/100  9.1 s/tile
+  75/100  9.0 s/tile
+  80/100  9.0 s/tile
+  85/100  9.0 s/tile
+  90/100  9.0 s/tile
+  95/100  8.9 s/tile
+  100/100  9.0 s/tile
+  qmap       0.05  bpp 0.0451  PSNR 30.62  road PSNR 34.45  feasible 100/100
+  qmap       0.10  bpp 0.0891  PSNR 32.82  road PSNR 37.34  feasible 100/100
+  qmap       0.15  bpp 0.1308  PSNR 34.31  road PSNR 38.93  feasible 100/100
+  qmap       0.20  bpp 0.1757  PSNR 35.56  road PSNR 39.87  feasible 100/100
+QMAP_DONE

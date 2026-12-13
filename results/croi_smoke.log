@@ -1,0 +1,14 @@
+/home/labuser-AI-27/roadconnect/venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/home/labuser-AI-27/roadconnect/venv/lib/python3.12/site-packages/torch/functional.py:505: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at /pytorch/aten/src/ATen/native/TensorShape.cpp:4381.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+loaded lambda 0.0013 N=128 M=192: 305 tensors, 14 model tensors missing from checkpoint ['entropy_bottleneck.matrices.0', 'entropy_bottleneck.matrices.1', 'entropy_bottleneck.matrices.2']
+Traceback (most recent call last):
+  File "/home/labuser-AI-27/roadconnect/code/croi_road.py", line 132, in <module>
+    main()
+  File "/home/labuser-AI-27/roadconnect/code/croi_road.py", line 79, in main
+    nets = load_models(os.path.abspath(os.path.expanduser(args.repo)), args.device)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/labuser-AI-27/roadconnect/code/croi_road.py", line 60, in load_models
+    raise RuntimeError(f"checkpoint {ck} does not cover the model; refusing to run with random weights")
+RuntimeError: checkpoint /home/labuser-AI-27/roadconnect/third_party/CustomROI/ckpt_lambda0.0013.pth.tar does not cover the model; refusing to run with random weights

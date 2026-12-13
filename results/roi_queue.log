@@ -1,0 +1,110 @@
+nohup: ignoring input
+== start 13 Dec 12:25
+-rw------- 1 labuser-AI-27 labuser-AI-27 168229460 Oct 13  2025 third_party/CustomROI/ckpt_lambda0.0483.pth.tar
+-rw------- 1 labuser-AI-27 labuser-AI-27 168141383 Oct 13  2025 third_party/CustomROI/ckpt_lambda0.0932.pth.tar
+
+third_party/QmapCompression/results/pretrained_dist/snapshots/:
+total 107824
+drwxrwxr-x 2 labuser-AI-27 labuser-AI-27        32 Dec 13 12:10 .
+drwxrwxr-x 3 labuser-AI-27 labuser-AI-27        54 Dec 13 12:10 ..
+-rw-rw-r-- 1 labuser-AI-27 labuser-AI-27 110409902 Dec 13 12:10 2M_itrs.pt
+cities: data/full/AOI_2_Vegas
+data/full/AOI_3_Paris
+data/full/AOI_4_Shanghai
+data/full/AOI_5_Khartoum
+data/full/AOI_8_Mumbai
+data/full/MASS
+  1/1  11.0 s/tile
+  qmap       0.05  bpp 0.0462  PSNR 37.32  road PSNR 39.92  feasible 1/1
+  qmap       0.10  bpp 0.0983  PSNR 39.78  road PSNR 41.80  feasible 1/1
+  qmap       0.15  bpp 0.1499  PSNR 41.08  road PSNR 41.96  feasible 1/1
+  qmap       0.20  bpp 0.1952  PSNR 41.91  road PSNR 42.44  feasible 1/1
+QMAP_DONE
+CROI SMOKE TEST FAILED:
+/home/labuser-AI-27/roadconnect/venv/lib/python3.12/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/home/labuser-AI-27/roadconnect/venv/lib/python3.12/site-packages/torch/functional.py:505: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at /pytorch/aten/src/ATen/native/TensorShape.cpp:4381.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+loaded lambda 0.0013 N=128 M=192: 305 tensors, 14 model tensors missing from checkpoint ['entropy_bottleneck.matrices.0', 'entropy_bottleneck.matrices.1', 'entropy_bottleneck.matrices.2']
+Traceback (most recent call last):
+  File "/home/labuser-AI-27/roadconnect/code/croi_road.py", line 132, in <module>
+    main()
+  File "/home/labuser-AI-27/roadconnect/code/croi_road.py", line 79, in main
+    nets = load_models(os.path.abspath(os.path.expanduser(args.repo)), args.device)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/labuser-AI-27/roadconnect/code/croi_road.py", line 60, in load_models
+    raise RuntimeError(f"checkpoint {ck} does not cover the model; refusing to run with random weights")
+RuntimeError: checkpoint /home/labuser-AI-27/roadconnect/third_party/CustomROI/ckpt_lambda0.0013.pth.tar does not cover the model; refusing to run with random weights
+loaded lambda 0.0013 N=128 M=192: 305 tensors, 14 model tensors missing from checkpoint ['entropy_bottleneck.matrices.0', 'entropy_bottleneck.matrices.1', 'entropy_bottleneck.matrices.2']
+Traceback (most recent call last):
+  File "/home/labuser-AI-27/roadconnect/code/croi_road.py", line 132, in <module>
+    main()
+  File "/home/labuser-AI-27/roadconnect/code/croi_road.py", line 79, in main
+    nets = load_models(os.path.abspath(os.path.expanduser(args.repo)), args.device)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/labuser-AI-27/roadconnect/code/croi_road.py", line 60, in load_models
+    raise RuntimeError(f"checkpoint {ck} does not cover the model; refusing to run with random weights")
+RuntimeError: checkpoint /home/labuser-AI-27/roadconnect/third_party/CustomROI/ckpt_lambda0.0013.pth.tar does not cover the model; refusing to run with random weights
+### AOI_2_Vegas qmap  12:25
+  qmap       0.05  bpp 0.0445  PSNR 30.45  road PSNR 37.21  feasible 196/196
+  qmap       0.10  bpp 0.0882  PSNR 32.53  road PSNR 39.25  feasible 196/196
+  qmap       0.15  bpp 0.1315  PSNR 34.00  road PSNR 40.57  feasible 196/196
+  qmap       0.20  bpp 0.1727  PSNR 35.07  road PSNR 41.36  feasible 196/196
+QMAP_DONE
+### AOI_2_Vegas judge  12:54
+JUDGE2_DONE AOI_2_Vegas 13:13
+### AOI_3_Paris qmap  13:13
+  qmap       0.05  bpp 0.0416  PSNR 39.93  road PSNR 41.14  feasible 54/54
+  qmap       0.10  bpp 0.0759  PSNR 41.53  road PSNR 42.40  feasible 54/54
+  qmap       0.15  bpp 0.0962  PSNR 42.28  road PSNR 42.71  feasible 54/54
+  qmap       0.20  bpp 0.1131  PSNR 42.74  road PSNR 42.82  feasible 54/54
+QMAP_DONE
+### AOI_3_Paris judge  13:22
+JUDGE2_DONE AOI_3_Paris 13:27
+### AOI_4_Shanghai qmap  13:27
+  qmap       0.05  bpp 0.0455  PSNR 38.48  road PSNR 39.57  feasible 197/197
+  qmap       0.10  bpp 0.0852  PSNR 40.29  road PSNR 41.32  feasible 197/197
+  qmap       0.15  bpp 0.1224  PSNR 41.58  road PSNR 41.79  feasible 197/197
+  qmap       0.20  bpp 0.1501  PSNR 42.26  road PSNR 41.97  feasible 197/197
+QMAP_DONE
+### AOI_4_Shanghai judge  14:01
+JUDGE2_DONE AOI_4_Shanghai 14:18
+### AOI_5_Khartoum qmap  14:18
+  qmap       0.05  bpp 0.0458  PSNR 39.24  road PSNR 41.18  feasible 62/62
+  qmap       0.10  bpp 0.0859  PSNR 41.27  road PSNR 42.50  feasible 62/62
+  qmap       0.15  bpp 0.1185  PSNR 42.35  road PSNR 42.85  feasible 62/62
+  qmap       0.20  bpp 0.1390  PSNR 42.84  road PSNR 42.97  feasible 62/62
+QMAP_DONE
+### AOI_5_Khartoum judge  14:29
+JUDGE2_DONE AOI_5_Khartoum 14:35
+### AOI_8_Mumbai qmap  14:35
+  qmap       0.05  bpp 0.0451  PSNR 30.62  road PSNR 34.45  feasible 100/100
+  qmap       0.10  bpp 0.0891  PSNR 32.82  road PSNR 37.34  feasible 100/100
+  qmap       0.15  bpp 0.1308  PSNR 34.31  road PSNR 38.93  feasible 100/100
+  qmap       0.20  bpp 0.1757  PSNR 35.56  road PSNR 39.87  feasible 100/100
+QMAP_DONE
+### AOI_8_Mumbai judge  14:50
+JUDGE2_DONE AOI_8_Mumbai 14:57
+### MASS qmap  14:57
+  qmap       0.05  bpp 0.0446  PSNR 25.18  road PSNR 26.36  feasible 49/49
+  qmap       0.10  bpp 0.0868  PSNR 26.06  road PSNR 27.94  feasible 49/49
+  qmap       0.15  bpp 0.1280  PSNR 26.71  road PSNR 29.08  feasible 49/49
+  qmap       0.20  bpp 0.1675  PSNR 27.21  road PSNR 29.93  feasible 49/49
+QMAP_DONE
+### MASS judge  15:04
+JUDGE2_DONE MASS 15:10
+=== SN3: AOI_2_Vegas, AOI_3_Paris, AOI_4_Shanghai, AOI_5_Khartoum
+qmap                     0.05   509   0.045 35.636  509/509       0.38   0.666  0.304  0.702   0.537  ok
+qmap                      0.1   509   0.085 37.554  509/509      0.466   0.576  0.354  0.795   0.617  ok
+qmap                     0.15   509   0.123 38.828  509/509       0.49   0.545  0.364  0.815   0.633  ok
+qmap                      0.2   509   0.154 39.612  509/509      0.499   0.532  0.369  0.824    0.64  ok
+=== SN5: AOI_7_Moscow, AOI_8_Mumbai
+qmap                     0.05   100   0.045 30.618  100/100      0.086   0.937  0.089   0.27   0.164  ok
+qmap                      0.1   100   0.089 32.815  100/100      0.099    0.93  0.106  0.319   0.196  ok
+qmap                     0.15   100   0.131 34.307  100/100      0.128   0.903  0.121  0.369   0.223  ok
+qmap                      0.2   100   0.176 35.564  100/100      0.132     0.9   0.13  0.391   0.237  ok
+=== MASS: MASS
+qmap                     0.05    49   0.045 25.176    49/49                     0.027  0.105   0.062  ok
+qmap                      0.1    49   0.087 26.063    49/49                     0.049  0.167   0.113  ok
+qmap                     0.15    49   0.128 26.709    49/49                     0.062  0.202   0.145  ok
+qmap                      0.2    49   0.168 27.212    49/49                     0.074   0.23   0.171  ok
