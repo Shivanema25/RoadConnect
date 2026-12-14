@@ -1,6 +1,5 @@
 city AOI_2_Vegas base data/full/AOI_2_Vegas out results/full/AOI_2_Vegas tiles 196 graphs 196 sam_size 400 gsd 0.3
-SKIP rc_uniform_bpp0.05: only 0 of 196 tiles
-### rc_uniform_bpp0.10  15:33
+### rc_uniform_bpp0.05  00:55
 ###### Matched params ######
 ['image_encoder.pos_embed',
  'image_encoder.patch_embed.proj.weight',
@@ -235,39 +234,38 @@ SKIP rc_uniform_bpp0.05: only 0 of 196 tiles
  'topo_net.output_proj.weight',
  'topo_net.output_proj.bias']
 Loaded ckpts/spacenet_vitb_256_e10.ckpt
-196 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_2_Vegas/decoded/rc_uniform/bpp0.10
-  10/196  (1.15 s/tile)
-  20/196  (1.07 s/tile)
-  30/196  (1.05 s/tile)
-  40/196  (1.05 s/tile)
-  50/196  (1.04 s/tile)
-  60/196  (1.05 s/tile)
-  70/196  (1.05 s/tile)
-  80/196  (1.05 s/tile)
-  90/196  (1.05 s/tile)
-  100/196  (1.06 s/tile)
-  110/196  (1.06 s/tile)
-  120/196  (1.06 s/tile)
-  130/196  (1.08 s/tile)
-  140/196  (1.08 s/tile)
-  150/196  (1.08 s/tile)
-  160/196  (1.09 s/tile)
-  170/196  (1.09 s/tile)
-  180/196  (1.09 s/tile)
-  190/196  (1.09 s/tile)
-  196/196  (1.09 s/tile)
-validation  54 tiles, mean predicted road 2.33 km
-test       142 tiles, mean predicted road 2.41 km
-Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_2_Vegas/rc_uniform_bpp0.10/samroad
-all          n=196  APLS 0.615  broken 0.430  shortcut 0.008
-validation   n= 54  APLS 0.632  broken 0.411  shortcut 0.007
-test         n=142  APLS 0.609  broken 0.438  shortcut 0.009
-Saved results/full/AOI_2_Vegas/rc_uniform_bpp0.10/apls.csv
-mask n=196  IoU 0.391  relaxed F1 0.894  clDice 0.671  (tol 10px)  -> results/full/AOI_2_Vegas/rc_uniform_bpp0.10/mask.csv
+196 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_2_Vegas/decoded/rc_uniform/bpp0.05
+  10/196  (1.11 s/tile)
+  20/196  (1.04 s/tile)
+  30/196  (1.01 s/tile)
+  40/196  (1.01 s/tile)
+  50/196  (1.01 s/tile)
+  60/196  (1.00 s/tile)
+  70/196  (1.01 s/tile)
+  80/196  (1.00 s/tile)
+  90/196  (1.00 s/tile)
+  100/196  (1.00 s/tile)
+  110/196  (1.01 s/tile)
+  120/196  (1.01 s/tile)
+  130/196  (1.03 s/tile)
+  140/196  (1.03 s/tile)
+  150/196  (1.03 s/tile)
+  160/196  (1.04 s/tile)
+  170/196  (1.04 s/tile)
+  180/196  (1.04 s/tile)
+  190/196  (1.04 s/tile)
+  196/196  (1.04 s/tile)
+validation  54 tiles, mean predicted road 2.11 km
+test       142 tiles, mean predicted road 2.22 km
+Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_2_Vegas/rc_uniform_bpp0.05/samroad
+all          n=196  APLS 0.544  broken 0.517  shortcut 0.008
+validation   n= 54  APLS 0.553  broken 0.511  shortcut 0.008
+test         n=142  APLS 0.540  broken 0.519  shortcut 0.008
+Saved results/full/AOI_2_Vegas/rc_uniform_bpp0.05/apls.csv
+mask n=196  IoU 0.348  relaxed F1 0.841  clDice 0.601  (tol 10px)  -> results/full/AOI_2_Vegas/rc_uniform_bpp0.05/mask.csv
 SKIP rc_uniform_bpp0.15: only 0 of 196 tiles
 SKIP rc_uniform_bpp0.20: only 0 of 196 tiles
-SKIP rc_density_bpp0.05: only 0 of 196 tiles
-### rc_density_bpp0.10  15:37
+### rc_density_bpp0.05  00:59
 ###### Matched params ######
 ['image_encoder.pos_embed',
  'image_encoder.patch_embed.proj.weight',
@@ -502,39 +500,38 @@ SKIP rc_density_bpp0.05: only 0 of 196 tiles
  'topo_net.output_proj.weight',
  'topo_net.output_proj.bias']
 Loaded ckpts/spacenet_vitb_256_e10.ckpt
-196 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_2_Vegas/decoded/rc_density/bpp0.10
-  10/196  (1.16 s/tile)
-  20/196  (1.08 s/tile)
-  30/196  (1.06 s/tile)
-  40/196  (1.06 s/tile)
-  50/196  (1.05 s/tile)
-  60/196  (1.06 s/tile)
-  70/196  (1.06 s/tile)
-  80/196  (1.06 s/tile)
-  90/196  (1.06 s/tile)
-  100/196  (1.07 s/tile)
-  110/196  (1.07 s/tile)
-  120/196  (1.07 s/tile)
-  130/196  (1.10 s/tile)
-  140/196  (1.09 s/tile)
-  150/196  (1.09 s/tile)
-  160/196  (1.11 s/tile)
-  170/196  (1.11 s/tile)
-  180/196  (1.10 s/tile)
-  190/196  (1.10 s/tile)
-  196/196  (1.10 s/tile)
-validation  54 tiles, mean predicted road 2.32 km
-test       142 tiles, mean predicted road 2.40 km
-Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_2_Vegas/rc_density_bpp0.10/samroad
-all          n=196  APLS 0.613  broken 0.434  shortcut 0.008
-validation   n= 54  APLS 0.636  broken 0.412  shortcut 0.008
-test         n=142  APLS 0.604  broken 0.442  shortcut 0.008
-Saved results/full/AOI_2_Vegas/rc_density_bpp0.10/apls.csv
-mask n=196  IoU 0.390  relaxed F1 0.894  clDice 0.670  (tol 10px)  -> results/full/AOI_2_Vegas/rc_density_bpp0.10/mask.csv
+196 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_2_Vegas/decoded/rc_density/bpp0.05
+  10/196  (1.11 s/tile)
+  20/196  (1.04 s/tile)
+  30/196  (1.01 s/tile)
+  40/196  (1.02 s/tile)
+  50/196  (1.01 s/tile)
+  60/196  (1.01 s/tile)
+  70/196  (1.01 s/tile)
+  80/196  (1.00 s/tile)
+  90/196  (1.00 s/tile)
+  100/196  (1.01 s/tile)
+  110/196  (1.01 s/tile)
+  120/196  (1.02 s/tile)
+  130/196  (1.04 s/tile)
+  140/196  (1.04 s/tile)
+  150/196  (1.04 s/tile)
+  160/196  (1.04 s/tile)
+  170/196  (1.04 s/tile)
+  180/196  (1.04 s/tile)
+  190/196  (1.04 s/tile)
+  196/196  (1.04 s/tile)
+validation  54 tiles, mean predicted road 2.11 km
+test       142 tiles, mean predicted road 2.21 km
+Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_2_Vegas/rc_density_bpp0.05/samroad
+all          n=196  APLS 0.538  broken 0.523  shortcut 0.009
+validation   n= 54  APLS 0.541  broken 0.522  shortcut 0.007
+test         n=142  APLS 0.537  broken 0.523  shortcut 0.009
+Saved results/full/AOI_2_Vegas/rc_density_bpp0.05/apls.csv
+mask n=196  IoU 0.347  relaxed F1 0.839  clDice 0.599  (tol 10px)  -> results/full/AOI_2_Vegas/rc_density_bpp0.05/mask.csv
 SKIP rc_density_bpp0.15: only 0 of 196 tiles
 SKIP rc_density_bpp0.20: only 0 of 196 tiles
-SKIP rc_disagreement_bpp0.05: only 0 of 196 tiles
-### rc_disagreement_bpp0.10  15:41
+### rc_disagreement_bpp0.05  01:02
 ###### Matched params ######
 ['image_encoder.pos_embed',
  'image_encoder.patch_embed.proj.weight',
@@ -769,39 +766,38 @@ SKIP rc_disagreement_bpp0.05: only 0 of 196 tiles
  'topo_net.output_proj.weight',
  'topo_net.output_proj.bias']
 Loaded ckpts/spacenet_vitb_256_e10.ckpt
-196 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_2_Vegas/decoded/rc_disagreement/bpp0.10
-  10/196  (1.16 s/tile)
-  20/196  (1.08 s/tile)
-  30/196  (1.06 s/tile)
-  40/196  (1.06 s/tile)
-  50/196  (1.05 s/tile)
-  60/196  (1.06 s/tile)
-  70/196  (1.07 s/tile)
-  80/196  (1.06 s/tile)
-  90/196  (1.06 s/tile)
-  100/196  (1.07 s/tile)
-  110/196  (1.08 s/tile)
-  120/196  (1.08 s/tile)
-  130/196  (1.10 s/tile)
-  140/196  (1.10 s/tile)
-  150/196  (1.10 s/tile)
-  160/196  (1.11 s/tile)
-  170/196  (1.11 s/tile)
-  180/196  (1.11 s/tile)
-  190/196  (1.11 s/tile)
-  196/196  (1.11 s/tile)
-validation  54 tiles, mean predicted road 2.33 km
-test       142 tiles, mean predicted road 2.41 km
-Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_2_Vegas/rc_disagreement_bpp0.10/samroad
-all          n=196  APLS 0.615  broken 0.431  shortcut 0.008
-validation   n= 54  APLS 0.644  broken 0.403  shortcut 0.007
-test         n=142  APLS 0.605  broken 0.442  shortcut 0.009
-Saved results/full/AOI_2_Vegas/rc_disagreement_bpp0.10/apls.csv
-mask n=196  IoU 0.389  relaxed F1 0.893  clDice 0.669  (tol 10px)  -> results/full/AOI_2_Vegas/rc_disagreement_bpp0.10/mask.csv
+196 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_2_Vegas/decoded/rc_disagreement/bpp0.05
+  10/196  (1.10 s/tile)
+  20/196  (1.02 s/tile)
+  30/196  (1.00 s/tile)
+  40/196  (1.00 s/tile)
+  50/196  (0.99 s/tile)
+  60/196  (0.99 s/tile)
+  70/196  (0.99 s/tile)
+  80/196  (0.98 s/tile)
+  90/196  (0.98 s/tile)
+  100/196  (0.99 s/tile)
+  110/196  (0.99 s/tile)
+  120/196  (1.00 s/tile)
+  130/196  (1.01 s/tile)
+  140/196  (1.01 s/tile)
+  150/196  (1.01 s/tile)
+  160/196  (1.02 s/tile)
+  170/196  (1.02 s/tile)
+  180/196  (1.02 s/tile)
+  190/196  (1.02 s/tile)
+  196/196  (1.02 s/tile)
+validation  54 tiles, mean predicted road 2.11 km
+test       142 tiles, mean predicted road 2.21 km
+Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_2_Vegas/rc_disagreement_bpp0.05/samroad
+all          n=196  APLS 0.538  broken 0.522  shortcut 0.009
+validation   n= 54  APLS 0.541  broken 0.522  shortcut 0.007
+test         n=142  APLS 0.537  broken 0.521  shortcut 0.009
+Saved results/full/AOI_2_Vegas/rc_disagreement_bpp0.05/apls.csv
+mask n=196  IoU 0.347  relaxed F1 0.839  clDice 0.599  (tol 10px)  -> results/full/AOI_2_Vegas/rc_disagreement_bpp0.05/mask.csv
 SKIP rc_disagreement_bpp0.15: only 0 of 196 tiles
 SKIP rc_disagreement_bpp0.20: only 0 of 196 tiles
-SKIP rc_route_bpp0.05: only 0 of 196 tiles
-### rc_route_bpp0.10  15:45
+### rc_route_bpp0.05  01:06
 ###### Matched params ######
 ['image_encoder.pos_embed',
  'image_encoder.patch_embed.proj.weight',
@@ -1036,35 +1032,35 @@ SKIP rc_route_bpp0.05: only 0 of 196 tiles
  'topo_net.output_proj.weight',
  'topo_net.output_proj.bias']
 Loaded ckpts/spacenet_vitb_256_e10.ckpt
-196 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_2_Vegas/decoded/rc_route/bpp0.10
-  10/196  (1.15 s/tile)
-  20/196  (1.07 s/tile)
-  30/196  (1.05 s/tile)
-  40/196  (1.04 s/tile)
-  50/196  (1.03 s/tile)
-  60/196  (1.04 s/tile)
-  70/196  (1.05 s/tile)
-  80/196  (1.04 s/tile)
-  90/196  (1.04 s/tile)
-  100/196  (1.05 s/tile)
-  110/196  (1.05 s/tile)
-  120/196  (1.06 s/tile)
-  130/196  (1.08 s/tile)
-  140/196  (1.08 s/tile)
-  150/196  (1.08 s/tile)
-  160/196  (1.09 s/tile)
-  170/196  (1.09 s/tile)
-  180/196  (1.08 s/tile)
-  190/196  (1.08 s/tile)
-  196/196  (1.08 s/tile)
-validation  54 tiles, mean predicted road 2.31 km
-test       142 tiles, mean predicted road 2.40 km
-Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_2_Vegas/rc_route_bpp0.10/samroad
-all          n=196  APLS 0.613  broken 0.435  shortcut 0.009
-validation   n= 54  APLS 0.631  broken 0.424  shortcut 0.009
-test         n=142  APLS 0.607  broken 0.440  shortcut 0.009
-Saved results/full/AOI_2_Vegas/rc_route_bpp0.10/apls.csv
-mask n=196  IoU 0.389  relaxed F1 0.893  clDice 0.669  (tol 10px)  -> results/full/AOI_2_Vegas/rc_route_bpp0.10/mask.csv
+196 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_2_Vegas/decoded/rc_route/bpp0.05
+  10/196  (1.11 s/tile)
+  20/196  (1.04 s/tile)
+  30/196  (1.02 s/tile)
+  40/196  (1.02 s/tile)
+  50/196  (1.01 s/tile)
+  60/196  (1.00 s/tile)
+  70/196  (1.01 s/tile)
+  80/196  (0.99 s/tile)
+  90/196  (0.99 s/tile)
+  100/196  (1.00 s/tile)
+  110/196  (1.01 s/tile)
+  120/196  (1.01 s/tile)
+  130/196  (1.03 s/tile)
+  140/196  (1.03 s/tile)
+  150/196  (1.03 s/tile)
+  160/196  (1.04 s/tile)
+  170/196  (1.04 s/tile)
+  180/196  (1.04 s/tile)
+  190/196  (1.04 s/tile)
+  196/196  (1.03 s/tile)
+validation  54 tiles, mean predicted road 2.10 km
+test       142 tiles, mean predicted road 2.21 km
+Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_2_Vegas/rc_route_bpp0.05/samroad
+all          n=196  APLS 0.539  broken 0.521  shortcut 0.009
+validation   n= 54  APLS 0.544  broken 0.519  shortcut 0.007
+test         n=142  APLS 0.537  broken 0.522  shortcut 0.009
+Saved results/full/AOI_2_Vegas/rc_route_bpp0.05/apls.csv
+mask n=196  IoU 0.346  relaxed F1 0.837  clDice 0.597  (tol 10px)  -> results/full/AOI_2_Vegas/rc_route_bpp0.05/mask.csv
 SKIP rc_route_bpp0.15: only 0 of 196 tiles
 SKIP rc_route_bpp0.20: only 0 of 196 tiles
-JUDGE2_DONE AOI_2_Vegas 15:48
+JUDGE2_DONE AOI_2_Vegas 01:10

@@ -1,6 +1,5 @@
 city AOI_3_Paris base data/full/AOI_3_Paris out results/full/AOI_3_Paris tiles 54 graphs 54 sam_size 400 gsd 0.3
-SKIP rc_uniform_bpp0.05: only 0 of 54 tiles
-### rc_uniform_bpp0.10  16:31
+### rc_uniform_bpp0.05  01:33
 ###### Matched params ######
 ['image_encoder.pos_embed',
  'image_encoder.patch_embed.proj.weight',
@@ -235,25 +234,24 @@ SKIP rc_uniform_bpp0.05: only 0 of 54 tiles
  'topo_net.output_proj.weight',
  'topo_net.output_proj.bias']
 Loaded ckpts/spacenet_vitb_256_e10.ckpt
-54 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_3_Paris/decoded/rc_uniform/bpp0.10
-  10/54  (0.82 s/tile)
-  20/54  (0.80 s/tile)
-  30/54  (0.76 s/tile)
-  40/54  (0.77 s/tile)
-  50/54  (0.76 s/tile)
-  54/54  (0.76 s/tile)
-validation  12 tiles, mean predicted road 0.66 km
-test        42 tiles, mean predicted road 0.93 km
-Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_3_Paris/rc_uniform_bpp0.10/samroad
-all          n= 54  APLS 0.342  broken 0.698  shortcut 0.007
-validation   n= 12  APLS 0.364  broken 0.675  shortcut 0.006
-test         n= 42  APLS 0.336  broken 0.704  shortcut 0.007
-Saved results/full/AOI_3_Paris/rc_uniform_bpp0.10/apls.csv
-mask n=54  IoU 0.269  relaxed F1 0.641  clDice 0.475  (tol 10px)  -> results/full/AOI_3_Paris/rc_uniform_bpp0.10/mask.csv
+54 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_3_Paris/decoded/rc_uniform/bpp0.05
+  10/54  (0.80 s/tile)
+  20/54  (0.76 s/tile)
+  30/54  (0.73 s/tile)
+  40/54  (0.74 s/tile)
+  50/54  (0.73 s/tile)
+  54/54  (0.73 s/tile)
+validation  12 tiles, mean predicted road 0.56 km
+test        42 tiles, mean predicted road 0.83 km
+Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_3_Paris/rc_uniform_bpp0.05/samroad
+all          n= 54  APLS 0.255  broken 0.801  shortcut 0.002
+validation   n= 12  APLS 0.266  broken 0.785  shortcut 0.005
+test         n= 42  APLS 0.252  broken 0.805  shortcut 0.002
+Saved results/full/AOI_3_Paris/rc_uniform_bpp0.05/apls.csv
+mask n=54  IoU 0.205  relaxed F1 0.519  clDice 0.362  (tol 10px)  -> results/full/AOI_3_Paris/rc_uniform_bpp0.05/mask.csv
 SKIP rc_uniform_bpp0.15: only 0 of 54 tiles
 SKIP rc_uniform_bpp0.20: only 0 of 54 tiles
-SKIP rc_density_bpp0.05: only 0 of 54 tiles
-### rc_density_bpp0.10  16:32
+### rc_density_bpp0.05  01:34
 ###### Matched params ######
 ['image_encoder.pos_embed',
  'image_encoder.patch_embed.proj.weight',
@@ -488,25 +486,24 @@ SKIP rc_density_bpp0.05: only 0 of 54 tiles
  'topo_net.output_proj.weight',
  'topo_net.output_proj.bias']
 Loaded ckpts/spacenet_vitb_256_e10.ckpt
-54 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_3_Paris/decoded/rc_density/bpp0.10
-  10/54  (0.82 s/tile)
-  20/54  (0.79 s/tile)
-  30/54  (0.75 s/tile)
-  40/54  (0.76 s/tile)
-  50/54  (0.75 s/tile)
-  54/54  (0.75 s/tile)
-validation  12 tiles, mean predicted road 0.67 km
-test        42 tiles, mean predicted road 0.91 km
-Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_3_Paris/rc_density_bpp0.10/samroad
-all          n= 54  APLS 0.324  broken 0.722  shortcut 0.004
-validation   n= 12  APLS 0.351  broken 0.690  shortcut 0.004
-test         n= 42  APLS 0.316  broken 0.731  shortcut 0.004
-Saved results/full/AOI_3_Paris/rc_density_bpp0.10/apls.csv
-mask n=54  IoU 0.266  relaxed F1 0.643  clDice 0.470  (tol 10px)  -> results/full/AOI_3_Paris/rc_density_bpp0.10/mask.csv
+54 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_3_Paris/decoded/rc_density/bpp0.05
+  10/54  (0.80 s/tile)
+  20/54  (0.75 s/tile)
+  30/54  (0.72 s/tile)
+  40/54  (0.73 s/tile)
+  50/54  (0.72 s/tile)
+  54/54  (0.73 s/tile)
+validation  12 tiles, mean predicted road 0.55 km
+test        42 tiles, mean predicted road 0.82 km
+Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_3_Paris/rc_density_bpp0.05/samroad
+all          n= 54  APLS 0.246  broken 0.810  shortcut 0.002
+validation   n= 12  APLS 0.263  broken 0.790  shortcut 0.004
+test         n= 42  APLS 0.241  broken 0.816  shortcut 0.002
+Saved results/full/AOI_3_Paris/rc_density_bpp0.05/apls.csv
+mask n=54  IoU 0.203  relaxed F1 0.515  clDice 0.359  (tol 10px)  -> results/full/AOI_3_Paris/rc_density_bpp0.05/mask.csv
 SKIP rc_density_bpp0.15: only 0 of 54 tiles
 SKIP rc_density_bpp0.20: only 0 of 54 tiles
-SKIP rc_disagreement_bpp0.05: only 0 of 54 tiles
-### rc_disagreement_bpp0.10  16:33
+### rc_disagreement_bpp0.05  01:35
 ###### Matched params ######
 ['image_encoder.pos_embed',
  'image_encoder.patch_embed.proj.weight',
@@ -741,25 +738,24 @@ SKIP rc_disagreement_bpp0.05: only 0 of 54 tiles
  'topo_net.output_proj.weight',
  'topo_net.output_proj.bias']
 Loaded ckpts/spacenet_vitb_256_e10.ckpt
-54 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_3_Paris/decoded/rc_disagreement/bpp0.10
-  10/54  (0.82 s/tile)
-  20/54  (0.79 s/tile)
-  30/54  (0.75 s/tile)
-  40/54  (0.76 s/tile)
-  50/54  (0.75 s/tile)
-  54/54  (0.75 s/tile)
-validation  12 tiles, mean predicted road 0.60 km
-test        42 tiles, mean predicted road 0.91 km
-Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_3_Paris/rc_disagreement_bpp0.10/samroad
-all          n= 54  APLS 0.337  broken 0.710  shortcut 0.006
-validation   n= 12  APLS 0.338  broken 0.711  shortcut 0.005
-test         n= 42  APLS 0.337  broken 0.710  shortcut 0.006
-Saved results/full/AOI_3_Paris/rc_disagreement_bpp0.10/apls.csv
-mask n=54  IoU 0.268  relaxed F1 0.638  clDice 0.471  (tol 10px)  -> results/full/AOI_3_Paris/rc_disagreement_bpp0.10/mask.csv
+54 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_3_Paris/decoded/rc_disagreement/bpp0.05
+  10/54  (0.79 s/tile)
+  20/54  (0.75 s/tile)
+  30/54  (0.71 s/tile)
+  40/54  (0.73 s/tile)
+  50/54  (0.72 s/tile)
+  54/54  (0.72 s/tile)
+validation  12 tiles, mean predicted road 0.55 km
+test        42 tiles, mean predicted road 0.82 km
+Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_3_Paris/rc_disagreement_bpp0.05/samroad
+all          n= 54  APLS 0.247  broken 0.810  shortcut 0.002
+validation   n= 12  APLS 0.263  broken 0.790  shortcut 0.004
+test         n= 42  APLS 0.243  broken 0.816  shortcut 0.002
+Saved results/full/AOI_3_Paris/rc_disagreement_bpp0.05/apls.csv
+mask n=54  IoU 0.202  relaxed F1 0.516  clDice 0.359  (tol 10px)  -> results/full/AOI_3_Paris/rc_disagreement_bpp0.05/mask.csv
 SKIP rc_disagreement_bpp0.15: only 0 of 54 tiles
 SKIP rc_disagreement_bpp0.20: only 0 of 54 tiles
-SKIP rc_route_bpp0.05: only 0 of 54 tiles
-### rc_route_bpp0.10  16:34
+### rc_route_bpp0.05  01:36
 ###### Matched params ######
 ['image_encoder.pos_embed',
  'image_encoder.patch_embed.proj.weight',
@@ -994,21 +990,21 @@ SKIP rc_route_bpp0.05: only 0 of 54 tiles
  'topo_net.output_proj.weight',
  'topo_net.output_proj.bias']
 Loaded ckpts/spacenet_vitb_256_e10.ckpt
-54 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_3_Paris/decoded/rc_route/bpp0.10
-  10/54  (0.82 s/tile)
-  20/54  (0.79 s/tile)
-  30/54  (0.75 s/tile)
-  40/54  (0.77 s/tile)
-  50/54  (0.76 s/tile)
-  54/54  (0.76 s/tile)
-validation  12 tiles, mean predicted road 0.62 km
-test        42 tiles, mean predicted road 0.91 km
-Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_3_Paris/rc_route_bpp0.10/samroad
-all          n= 54  APLS 0.357  broken 0.704  shortcut 0.005
-validation   n= 12  APLS 0.381  broken 0.673  shortcut 0.005
-test         n= 42  APLS 0.351  broken 0.712  shortcut 0.006
-Saved results/full/AOI_3_Paris/rc_route_bpp0.10/apls.csv
-mask n=54  IoU 0.275  relaxed F1 0.649  clDice 0.482  (tol 10px)  -> results/full/AOI_3_Paris/rc_route_bpp0.10/mask.csv
+54 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_3_Paris/decoded/rc_route/bpp0.05
+  10/54  (0.81 s/tile)
+  20/54  (0.76 s/tile)
+  30/54  (0.72 s/tile)
+  40/54  (0.73 s/tile)
+  50/54  (0.73 s/tile)
+  54/54  (0.73 s/tile)
+validation  12 tiles, mean predicted road 0.55 km
+test        42 tiles, mean predicted road 0.82 km
+Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_3_Paris/rc_route_bpp0.05/samroad
+all          n= 54  APLS 0.243  broken 0.812  shortcut 0.003
+validation   n= 12  APLS 0.263  broken 0.790  shortcut 0.004
+test         n= 42  APLS 0.237  broken 0.819  shortcut 0.002
+Saved results/full/AOI_3_Paris/rc_route_bpp0.05/apls.csv
+mask n=54  IoU 0.205  relaxed F1 0.515  clDice 0.363  (tol 10px)  -> results/full/AOI_3_Paris/rc_route_bpp0.05/mask.csv
 SKIP rc_route_bpp0.15: only 0 of 54 tiles
 SKIP rc_route_bpp0.20: only 0 of 54 tiles
-JUDGE2_DONE AOI_3_Paris 16:35
+JUDGE2_DONE AOI_3_Paris 01:37
