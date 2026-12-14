@@ -210,3 +210,96 @@ croi                      0.2    49   0.118 21.182    49/49                     
 qmap                      0.2    49   0.168 27.212    49/49                     0.074   0.23   0.171  ok
 
 Saved /home/labuser-AI-27/roadconnect/results/full/all_runs.csv and summary_<dataset>.csv
+committed bfaaac1 routecodec runs at 0.05 bpp (rate sweep)
+pushed
+== 0.05 bpp DONE  14 Dec 05:40
+### AOI_2_Vegas  0.15 bpp  encode  05:40
+report: /home/labuser-AI-27/roadconnect/data/full/AOI_2_Vegas/streams/rc_report_bpp0.15.csv
+policy         tiles  mean bpp mean pkts mean proxy  s/tile
+uniform          196    0.1489      0.00     0.8038     2.9
+density          196    0.1455      0.47     0.8188    11.0
+disagreement     196    0.1448      0.52     0.8170    12.7
+route            196    0.1412      0.81     0.8329    66.4
+RC_DONE
+### AOI_2_Vegas  0.15 bpp  judge  10:48
+JUDGE2_DONE AOI_2_Vegas 11:05
+### AOI_3_Paris  0.15 bpp  encode  11:05
+report: /home/labuser-AI-27/roadconnect/data/full/AOI_3_Paris/streams/rc_report_bpp0.15.csv
+policy         tiles  mean bpp mean pkts mean proxy  s/tile
+uniform           54    0.1494      0.00     0.6156     1.9
+density           54    0.1450      1.13     0.6608     6.7
+disagreement      54    0.1456      1.17     0.6713     7.6
+route             54    0.1387      1.48     0.7129    44.8
+RC_DONE
+### AOI_3_Paris  0.15 bpp  judge  12:01
+JUDGE2_DONE AOI_3_Paris 12:04
+### AOI_4_Shanghai  0.15 bpp  encode  12:04
+report: /home/labuser-AI-27/roadconnect/data/full/AOI_4_Shanghai/streams/rc_report_bpp0.15.csv
+policy         tiles  mean bpp mean pkts mean proxy  s/tile
+uniform          197    0.1483      0.00     0.7390     2.0
+density          197    0.1447      0.47     0.7502     7.2
+disagreement     197    0.1446      0.56     0.7554     8.2
+route            197    0.1396      0.91     0.7760    43.5
+RC_DONE
+### AOI_4_Shanghai  0.15 bpp  judge  15:26
+JUDGE2_DONE AOI_4_Shanghai 15:41
+### AOI_5_Khartoum  0.15 bpp  encode  15:41
+report: /home/labuser-AI-27/roadconnect/data/full/AOI_5_Khartoum/streams/rc_report_bpp0.15.csv
+policy         tiles  mean bpp mean pkts mean proxy  s/tile
+uniform           62    0.1494      0.00     0.7649     2.1
+density           62    0.1453      0.58     0.7789     7.6
+disagreement      62    0.1455      0.50     0.7785     8.6
+route             62    0.1391      0.94     0.7983    46.7
+RC_DONE
+### AOI_5_Khartoum  0.15 bpp  judge  16:50
+JUDGE2_DONE AOI_5_Khartoum 16:55
+### AOI_8_Mumbai  0.15 bpp  encode  16:55
+report: /home/labuser-AI-27/roadconnect/data/full/AOI_8_Mumbai/streams/rc_report_bpp0.15.csv
+policy         tiles  mean bpp mean pkts mean proxy  s/tile
+uniform          100    0.1494      0.00     0.4638     2.3
+density          100    0.1473      0.30     0.4823     7.9
+disagreement     100    0.1463      0.38     0.4900     8.9
+route            100    0.1433      0.85     0.5140    38.9
+RC_DONE
+### AOI_8_Mumbai  0.15 bpp  judge  18:33
+JUDGE2_DONE AOI_8_Mumbai 18:38
+### MASS  0.15 bpp  encode  18:38
+report: /home/labuser-AI-27/roadconnect/data/full/MASS/streams/rc_report_bpp0.15.csv
+policy         tiles  mean bpp mean pkts mean proxy  s/tile
+uniform           49    0.1495      0.00     0.0412     5.2
+density           49    0.1439      2.29     0.0686    16.8
+disagreement      49    0.1438      2.29     0.0661    17.8
+route             49    0.1280      1.73     0.0882    57.1
+RC_DONE
+### MASS  0.15 bpp  judge  19:58
+JUDGE2_DONE MASS 20:02
+cheng2020-attn           0.05    49   0.043 25.307    49/49                      0.03  0.118   0.068  ok
+cheng2020-attn            0.1    49   0.088 26.345    49/49                     0.068  0.221   0.148  ok
+cheng2020-attn           0.15    49   0.133 27.006    49/49                     0.095  0.288   0.204  ok
+cheng2020-attn            0.2    49   0.173 27.459    49/49                     0.121  0.344   0.255  ok
+afp                      0.05    49   0.047 23.468    49/49                     0.007  0.028   0.015  ok
+afp                       0.1    49   0.089 24.512    49/49                     0.018  0.073   0.043  ok
+afp                      0.15    49    0.12 24.961    49/49                     0.033  0.123   0.079  ok
+afp                       0.2    49   0.177 25.457    49/49                     0.053  0.187   0.126  ok
+rc_uniform               0.05    49    0.05 25.147    49/49                     0.017  0.073   0.041  ok
+rc_uniform                0.1    49     0.1 26.146    49/49                     0.037  0.137    0.09  ok
+rc_uniform               0.15    49   0.149 26.794    49/49                     0.058  0.197   0.137  ok
+rc_density               0.05    49   0.042 24.575    49/49                     0.011   0.05   0.027  ok
+rc_density                0.1    49   0.092 25.591    49/49                     0.029   0.11   0.071  ok
+rc_density               0.15    49   0.144 26.314    49/49                     0.046  0.162    0.11  ok
+rc_disagreement          0.05    49   0.042 24.575    49/49                     0.011  0.051   0.027  ok
+rc_disagreement           0.1    49   0.092 25.577    49/49                     0.029  0.109    0.07  ok
+rc_disagreement          0.15    49   0.144 26.319    49/49                     0.046   0.16   0.109  ok
+rc_route                 0.05    49   0.036 24.428    49/49                     0.011  0.047   0.025  ok
+rc_route                  0.1    49   0.077 25.451    49/49                     0.027  0.101   0.065  ok
+rc_route                 0.15    49   0.128 26.191    49/49                     0.045  0.158   0.109  ok
+croi                     0.05    49    0.04 19.309    49/49                     0.051  0.166   0.122  ok
+qmap                     0.05    49   0.045 25.176    49/49                     0.027  0.105   0.062  ok
+croi                      0.1    49   0.072 20.083    49/49                     0.047  0.163   0.123  ok
+qmap                      0.1    49   0.087 26.063    49/49                     0.049  0.167   0.113  ok
+croi                     0.15    49   0.098  20.58    49/49                     0.054  0.176   0.138  ok
+qmap                     0.15    49   0.128 26.709    49/49                     0.062  0.202   0.145  ok
+croi                      0.2    49   0.118 21.182    49/49                     0.056  0.183   0.143  ok
+qmap                      0.2    49   0.168 27.212    49/49                     0.074   0.23   0.171  ok
+
+Saved /home/labuser-AI-27/roadconnect/results/full/all_runs.csv and summary_<dataset>.csv

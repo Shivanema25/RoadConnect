@@ -1,5 +1,5 @@
 city AOI_4_Shanghai base data/full/AOI_4_Shanghai out results/full/AOI_4_Shanghai tiles 197 graphs 197 sam_size 400 gsd 0.3
-### rc_uniform_bpp0.05  03:05
+### rc_uniform_bpp0.15  15:26
 ###### Matched params ######
 ['image_encoder.pos_embed',
  'image_encoder.patch_embed.proj.weight',
@@ -234,38 +234,37 @@ city AOI_4_Shanghai base data/full/AOI_4_Shanghai out results/full/AOI_4_Shangha
  'topo_net.output_proj.weight',
  'topo_net.output_proj.bias']
 Loaded ckpts/spacenet_vitb_256_e10.ckpt
-197 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_4_Shanghai/decoded/rc_uniform/bpp0.05
-  10/197  (1.06 s/tile)
-  20/197  (1.04 s/tile)
-  30/197  (1.00 s/tile)
-  40/197  (1.00 s/tile)
-  50/197  (1.01 s/tile)
-  60/197  (0.98 s/tile)
-  70/197  (0.98 s/tile)
-  80/197  (0.96 s/tile)
-  90/197  (0.95 s/tile)
-  100/197  (0.95 s/tile)
-  110/197  (0.94 s/tile)
-  120/197  (0.93 s/tile)
-  130/197  (0.94 s/tile)
-  140/197  (0.93 s/tile)
-  150/197  (0.92 s/tile)
-  160/197  (0.92 s/tile)
-  170/197  (0.93 s/tile)
-  180/197  (0.93 s/tile)
-  190/197  (0.94 s/tile)
-  197/197  (0.93 s/tile)
-validation  43 tiles, mean predicted road 2.10 km
-test       154 tiles, mean predicted road 1.80 km
-Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_4_Shanghai/rc_uniform_bpp0.05/samroad
-all          n=197  APLS 0.397  broken 0.637  shortcut 0.010
-validation   n= 43  APLS 0.482  broken 0.560  shortcut 0.005
-test         n=154  APLS 0.373  broken 0.659  shortcut 0.011
-Saved results/full/AOI_4_Shanghai/rc_uniform_bpp0.05/apls.csv
-mask n=197  IoU 0.309  relaxed F1 0.726  clDice 0.544  (tol 10px)  -> results/full/AOI_4_Shanghai/rc_uniform_bpp0.05/mask.csv
-SKIP rc_uniform_bpp0.15: only 0 of 197 tiles
+197 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_4_Shanghai/decoded/rc_uniform/bpp0.15
+  10/197  (1.20 s/tile)
+  20/197  (1.14 s/tile)
+  30/197  (1.09 s/tile)
+  40/197  (1.09 s/tile)
+  50/197  (1.10 s/tile)
+  60/197  (1.07 s/tile)
+  70/197  (1.07 s/tile)
+  80/197  (1.06 s/tile)
+  90/197  (1.05 s/tile)
+  100/197  (1.04 s/tile)
+  110/197  (1.02 s/tile)
+  120/197  (1.02 s/tile)
+  130/197  (1.03 s/tile)
+  140/197  (1.02 s/tile)
+  150/197  (1.01 s/tile)
+  160/197  (1.01 s/tile)
+  170/197  (1.02 s/tile)
+  180/197  (1.02 s/tile)
+  190/197  (1.03 s/tile)
+  197/197  (1.03 s/tile)
+validation  43 tiles, mean predicted road 2.30 km
+test       154 tiles, mean predicted road 1.95 km
+Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_4_Shanghai/rc_uniform_bpp0.15/samroad
+all          n=197  APLS 0.475  broken 0.554  shortcut 0.009
+validation   n= 43  APLS 0.625  broken 0.405  shortcut 0.007
+test         n=154  APLS 0.433  broken 0.595  shortcut 0.010
+Saved results/full/AOI_4_Shanghai/rc_uniform_bpp0.15/apls.csv
+mask n=197  IoU 0.355  relaxed F1 0.794  clDice 0.622  (tol 10px)  -> results/full/AOI_4_Shanghai/rc_uniform_bpp0.15/mask.csv
 SKIP rc_uniform_bpp0.20: only 0 of 197 tiles
-### rc_density_bpp0.05  03:08
+### rc_density_bpp0.15  15:30
 ###### Matched params ######
 ['image_encoder.pos_embed',
  'image_encoder.patch_embed.proj.weight',
@@ -500,38 +499,37 @@ SKIP rc_uniform_bpp0.20: only 0 of 197 tiles
  'topo_net.output_proj.weight',
  'topo_net.output_proj.bias']
 Loaded ckpts/spacenet_vitb_256_e10.ckpt
-197 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_4_Shanghai/decoded/rc_density/bpp0.05
-  10/197  (1.06 s/tile)
-  20/197  (1.04 s/tile)
-  30/197  (0.99 s/tile)
-  40/197  (0.99 s/tile)
-  50/197  (1.00 s/tile)
-  60/197  (0.97 s/tile)
-  70/197  (0.97 s/tile)
-  80/197  (0.96 s/tile)
-  90/197  (0.95 s/tile)
-  100/197  (0.95 s/tile)
-  110/197  (0.93 s/tile)
-  120/197  (0.93 s/tile)
-  130/197  (0.93 s/tile)
-  140/197  (0.92 s/tile)
-  150/197  (0.92 s/tile)
-  160/197  (0.92 s/tile)
-  170/197  (0.92 s/tile)
-  180/197  (0.93 s/tile)
-  190/197  (0.93 s/tile)
-  197/197  (0.93 s/tile)
-validation  43 tiles, mean predicted road 2.10 km
-test       154 tiles, mean predicted road 1.78 km
-Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_4_Shanghai/rc_density_bpp0.05/samroad
-all          n=197  APLS 0.388  broken 0.647  shortcut 0.008
-validation   n= 43  APLS 0.478  broken 0.563  shortcut 0.005
-test         n=154  APLS 0.363  broken 0.670  shortcut 0.009
-Saved results/full/AOI_4_Shanghai/rc_density_bpp0.05/apls.csv
-mask n=197  IoU 0.307  relaxed F1 0.721  clDice 0.541  (tol 10px)  -> results/full/AOI_4_Shanghai/rc_density_bpp0.05/mask.csv
-SKIP rc_density_bpp0.15: only 0 of 197 tiles
+197 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_4_Shanghai/decoded/rc_density/bpp0.15
+  10/197  (1.23 s/tile)
+  20/197  (1.17 s/tile)
+  30/197  (1.11 s/tile)
+  40/197  (1.11 s/tile)
+  50/197  (1.11 s/tile)
+  60/197  (1.08 s/tile)
+  70/197  (1.07 s/tile)
+  80/197  (1.06 s/tile)
+  90/197  (1.05 s/tile)
+  100/197  (1.05 s/tile)
+  110/197  (1.03 s/tile)
+  120/197  (1.03 s/tile)
+  130/197  (1.03 s/tile)
+  140/197  (1.03 s/tile)
+  150/197  (1.02 s/tile)
+  160/197  (1.02 s/tile)
+  170/197  (1.03 s/tile)
+  180/197  (1.03 s/tile)
+  190/197  (1.04 s/tile)
+  197/197  (1.04 s/tile)
+validation  43 tiles, mean predicted road 2.30 km
+test       154 tiles, mean predicted road 1.94 km
+Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_4_Shanghai/rc_density_bpp0.15/samroad
+all          n=197  APLS 0.471  broken 0.560  shortcut 0.009
+validation   n= 43  APLS 0.627  broken 0.404  shortcut 0.007
+test         n=154  APLS 0.427  broken 0.603  shortcut 0.010
+Saved results/full/AOI_4_Shanghai/rc_density_bpp0.15/apls.csv
+mask n=197  IoU 0.354  relaxed F1 0.792  clDice 0.620  (tol 10px)  -> results/full/AOI_4_Shanghai/rc_density_bpp0.15/mask.csv
 SKIP rc_density_bpp0.20: only 0 of 197 tiles
-### rc_disagreement_bpp0.05  03:12
+### rc_disagreement_bpp0.15  15:34
 ###### Matched params ######
 ['image_encoder.pos_embed',
  'image_encoder.patch_embed.proj.weight',
@@ -766,38 +764,37 @@ SKIP rc_density_bpp0.20: only 0 of 197 tiles
  'topo_net.output_proj.weight',
  'topo_net.output_proj.bias']
 Loaded ckpts/spacenet_vitb_256_e10.ckpt
-197 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_4_Shanghai/decoded/rc_disagreement/bpp0.05
-  10/197  (1.07 s/tile)
-  20/197  (1.05 s/tile)
-  30/197  (1.01 s/tile)
-  40/197  (1.01 s/tile)
-  50/197  (1.02 s/tile)
-  60/197  (0.99 s/tile)
-  70/197  (0.99 s/tile)
-  80/197  (0.97 s/tile)
-  90/197  (0.96 s/tile)
-  100/197  (0.96 s/tile)
-  110/197  (0.95 s/tile)
-  120/197  (0.95 s/tile)
-  130/197  (0.95 s/tile)
-  140/197  (0.94 s/tile)
-  150/197  (0.94 s/tile)
-  160/197  (0.93 s/tile)
-  170/197  (0.94 s/tile)
-  180/197  (0.95 s/tile)
-  190/197  (0.95 s/tile)
-  197/197  (0.95 s/tile)
-validation  43 tiles, mean predicted road 2.09 km
-test       154 tiles, mean predicted road 1.78 km
-Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_4_Shanghai/rc_disagreement_bpp0.05/samroad
-all          n=197  APLS 0.385  broken 0.650  shortcut 0.008
-validation   n= 43  APLS 0.478  broken 0.562  shortcut 0.005
-test         n=154  APLS 0.359  broken 0.674  shortcut 0.009
-Saved results/full/AOI_4_Shanghai/rc_disagreement_bpp0.05/apls.csv
-mask n=197  IoU 0.306  relaxed F1 0.719  clDice 0.539  (tol 10px)  -> results/full/AOI_4_Shanghai/rc_disagreement_bpp0.05/mask.csv
-SKIP rc_disagreement_bpp0.15: only 0 of 197 tiles
+197 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_4_Shanghai/decoded/rc_disagreement/bpp0.15
+  10/197  (1.23 s/tile)
+  20/197  (1.17 s/tile)
+  30/197  (1.13 s/tile)
+  40/197  (1.12 s/tile)
+  50/197  (1.13 s/tile)
+  60/197  (1.09 s/tile)
+  70/197  (1.09 s/tile)
+  80/197  (1.07 s/tile)
+  90/197  (1.05 s/tile)
+  100/197  (1.05 s/tile)
+  110/197  (1.04 s/tile)
+  120/197  (1.03 s/tile)
+  130/197  (1.04 s/tile)
+  140/197  (1.04 s/tile)
+  150/197  (1.03 s/tile)
+  160/197  (1.03 s/tile)
+  170/197  (1.04 s/tile)
+  180/197  (1.04 s/tile)
+  190/197  (1.04 s/tile)
+  197/197  (1.04 s/tile)
+validation  43 tiles, mean predicted road 2.29 km
+test       154 tiles, mean predicted road 1.95 km
+Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_4_Shanghai/rc_disagreement_bpp0.15/samroad
+all          n=197  APLS 0.469  broken 0.560  shortcut 0.009
+validation   n= 43  APLS 0.625  broken 0.407  shortcut 0.007
+test         n=154  APLS 0.426  broken 0.603  shortcut 0.010
+Saved results/full/AOI_4_Shanghai/rc_disagreement_bpp0.15/apls.csv
+mask n=197  IoU 0.354  relaxed F1 0.793  clDice 0.620  (tol 10px)  -> results/full/AOI_4_Shanghai/rc_disagreement_bpp0.15/mask.csv
 SKIP rc_disagreement_bpp0.20: only 0 of 197 tiles
-### rc_route_bpp0.05  03:15
+### rc_route_bpp0.15  15:38
 ###### Matched params ######
 ['image_encoder.pos_embed',
  'image_encoder.patch_embed.proj.weight',
@@ -1032,35 +1029,34 @@ SKIP rc_disagreement_bpp0.20: only 0 of 197 tiles
  'topo_net.output_proj.weight',
  'topo_net.output_proj.bias']
 Loaded ckpts/spacenet_vitb_256_e10.ckpt
-197 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_4_Shanghai/decoded/rc_route/bpp0.05
-  10/197  (1.07 s/tile)
-  20/197  (1.06 s/tile)
-  30/197  (1.01 s/tile)
-  40/197  (1.01 s/tile)
-  50/197  (1.02 s/tile)
-  60/197  (0.99 s/tile)
-  70/197  (0.99 s/tile)
-  80/197  (0.97 s/tile)
-  90/197  (0.96 s/tile)
-  100/197  (0.96 s/tile)
-  110/197  (0.95 s/tile)
-  120/197  (0.95 s/tile)
-  130/197  (0.95 s/tile)
-  140/197  (0.94 s/tile)
-  150/197  (0.94 s/tile)
-  160/197  (0.94 s/tile)
-  170/197  (0.95 s/tile)
-  180/197  (0.95 s/tile)
-  190/197  (0.95 s/tile)
-  197/197  (0.95 s/tile)
-validation  43 tiles, mean predicted road 2.08 km
-test       154 tiles, mean predicted road 1.77 km
-Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_4_Shanghai/rc_route_bpp0.05/samroad
-all          n=197  APLS 0.383  broken 0.654  shortcut 0.008
-validation   n= 43  APLS 0.472  broken 0.569  shortcut 0.005
-test         n=154  APLS 0.358  broken 0.677  shortcut 0.009
-Saved results/full/AOI_4_Shanghai/rc_route_bpp0.05/apls.csv
-mask n=197  IoU 0.305  relaxed F1 0.718  clDice 0.537  (tol 10px)  -> results/full/AOI_4_Shanghai/rc_route_bpp0.05/mask.csv
-SKIP rc_route_bpp0.15: only 0 of 197 tiles
+197 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_4_Shanghai/decoded/rc_route/bpp0.15
+  10/197  (1.21 s/tile)
+  20/197  (1.15 s/tile)
+  30/197  (1.10 s/tile)
+  40/197  (1.10 s/tile)
+  50/197  (1.10 s/tile)
+  60/197  (1.07 s/tile)
+  70/197  (1.07 s/tile)
+  80/197  (1.05 s/tile)
+  90/197  (1.04 s/tile)
+  100/197  (1.04 s/tile)
+  110/197  (1.03 s/tile)
+  120/197  (1.02 s/tile)
+  130/197  (1.03 s/tile)
+  140/197  (1.02 s/tile)
+  150/197  (1.01 s/tile)
+  160/197  (1.01 s/tile)
+  170/197  (1.02 s/tile)
+  180/197  (1.03 s/tile)
+  190/197  (1.03 s/tile)
+  197/197  (1.03 s/tile)
+validation  43 tiles, mean predicted road 2.28 km
+test       154 tiles, mean predicted road 1.94 km
+Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_4_Shanghai/rc_route_bpp0.15/samroad
+all          n=197  APLS 0.463  broken 0.564  shortcut 0.009
+validation   n= 43  APLS 0.603  broken 0.423  shortcut 0.008
+test         n=154  APLS 0.424  broken 0.603  shortcut 0.009
+Saved results/full/AOI_4_Shanghai/rc_route_bpp0.15/apls.csv
+mask n=197  IoU 0.351  relaxed F1 0.789  clDice 0.615  (tol 10px)  -> results/full/AOI_4_Shanghai/rc_route_bpp0.15/mask.csv
 SKIP rc_route_bpp0.20: only 0 of 197 tiles
-JUDGE2_DONE AOI_4_Shanghai 03:19
+JUDGE2_DONE AOI_4_Shanghai 15:41

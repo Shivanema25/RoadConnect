@@ -1,5 +1,5 @@
 city AOI_5_Khartoum base data/full/AOI_5_Khartoum out results/full/AOI_5_Khartoum tiles 62 graphs 62 sam_size 400 gsd 0.3
-### rc_uniform_bpp0.05  03:47
+### rc_uniform_bpp0.15  16:50
 ###### Matched params ######
 ['image_encoder.pos_embed',
  'image_encoder.patch_embed.proj.weight',
@@ -234,25 +234,24 @@ city AOI_5_Khartoum base data/full/AOI_5_Khartoum out results/full/AOI_5_Khartou
  'topo_net.output_proj.weight',
  'topo_net.output_proj.bias']
 Loaded ckpts/spacenet_vitb_256_e10.ckpt
-62 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_5_Khartoum/decoded/rc_uniform/bpp0.05
-  10/62  (1.00 s/tile)
-  20/62  (0.95 s/tile)
-  30/62  (0.94 s/tile)
-  40/62  (0.96 s/tile)
-  50/62  (0.98 s/tile)
-  60/62  (0.97 s/tile)
-  62/62  (0.96 s/tile)
-validation  18 tiles, mean predicted road 1.78 km
-test        44 tiles, mean predicted road 1.92 km
-Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_5_Khartoum/rc_uniform_bpp0.05/samroad
-all          n= 62  APLS 0.421  broken 0.623  shortcut 0.012
-validation   n= 18  APLS 0.507  broken 0.565  shortcut 0.010
-test         n= 44  APLS 0.386  broken 0.646  shortcut 0.013
-Saved results/full/AOI_5_Khartoum/rc_uniform_bpp0.05/apls.csv
-mask n=62  IoU 0.327  relaxed F1 0.754  clDice 0.575  (tol 10px)  -> results/full/AOI_5_Khartoum/rc_uniform_bpp0.05/mask.csv
-SKIP rc_uniform_bpp0.15: only 0 of 62 tiles
+62 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_5_Khartoum/decoded/rc_uniform/bpp0.15
+  10/62  (1.07 s/tile)
+  20/62  (1.03 s/tile)
+  30/62  (1.04 s/tile)
+  40/62  (1.06 s/tile)
+  50/62  (1.09 s/tile)
+  60/62  (1.07 s/tile)
+  62/62  (1.07 s/tile)
+validation  18 tiles, mean predicted road 2.02 km
+test        44 tiles, mean predicted road 2.21 km
+Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_5_Khartoum/rc_uniform_bpp0.15/samroad
+all          n= 62  APLS 0.514  broken 0.519  shortcut 0.019
+validation   n= 18  APLS 0.582  broken 0.455  shortcut 0.015
+test         n= 44  APLS 0.486  broken 0.545  shortcut 0.021
+Saved results/full/AOI_5_Khartoum/rc_uniform_bpp0.15/apls.csv
+mask n=62  IoU 0.383  relaxed F1 0.839  clDice 0.666  (tol 10px)  -> results/full/AOI_5_Khartoum/rc_uniform_bpp0.15/mask.csv
 SKIP rc_uniform_bpp0.20: only 0 of 62 tiles
-### rc_density_bpp0.05  03:48
+### rc_density_bpp0.15  16:51
 ###### Matched params ######
 ['image_encoder.pos_embed',
  'image_encoder.patch_embed.proj.weight',
@@ -487,25 +486,24 @@ SKIP rc_uniform_bpp0.20: only 0 of 62 tiles
  'topo_net.output_proj.weight',
  'topo_net.output_proj.bias']
 Loaded ckpts/spacenet_vitb_256_e10.ckpt
-62 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_5_Khartoum/decoded/rc_density/bpp0.05
-  10/62  (1.00 s/tile)
-  20/62  (0.96 s/tile)
-  30/62  (0.94 s/tile)
-  40/62  (0.96 s/tile)
-  50/62  (0.98 s/tile)
-  60/62  (0.97 s/tile)
-  62/62  (0.97 s/tile)
-validation  18 tiles, mean predicted road 1.74 km
-test        44 tiles, mean predicted road 1.91 km
-Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_5_Khartoum/rc_density_bpp0.05/samroad
-all          n= 62  APLS 0.421  broken 0.626  shortcut 0.012
-validation   n= 18  APLS 0.506  broken 0.570  shortcut 0.009
-test         n= 44  APLS 0.386  broken 0.649  shortcut 0.014
-Saved results/full/AOI_5_Khartoum/rc_density_bpp0.05/apls.csv
-mask n=62  IoU 0.325  relaxed F1 0.749  clDice 0.572  (tol 10px)  -> results/full/AOI_5_Khartoum/rc_density_bpp0.05/mask.csv
-SKIP rc_density_bpp0.15: only 0 of 62 tiles
+62 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_5_Khartoum/decoded/rc_density/bpp0.15
+  10/62  (1.04 s/tile)
+  20/62  (1.01 s/tile)
+  30/62  (1.01 s/tile)
+  40/62  (1.04 s/tile)
+  50/62  (1.06 s/tile)
+  60/62  (1.04 s/tile)
+  62/62  (1.04 s/tile)
+validation  18 tiles, mean predicted road 2.02 km
+test        44 tiles, mean predicted road 2.20 km
+Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_5_Khartoum/rc_density_bpp0.15/samroad
+all          n= 62  APLS 0.510  broken 0.529  shortcut 0.018
+validation   n= 18  APLS 0.572  broken 0.479  shortcut 0.014
+test         n= 44  APLS 0.484  broken 0.550  shortcut 0.020
+Saved results/full/AOI_5_Khartoum/rc_density_bpp0.15/apls.csv
+mask n=62  IoU 0.382  relaxed F1 0.836  clDice 0.664  (tol 10px)  -> results/full/AOI_5_Khartoum/rc_density_bpp0.15/mask.csv
 SKIP rc_density_bpp0.20: only 0 of 62 tiles
-### rc_disagreement_bpp0.05  03:49
+### rc_disagreement_bpp0.15  16:52
 ###### Matched params ######
 ['image_encoder.pos_embed',
  'image_encoder.patch_embed.proj.weight',
@@ -740,25 +738,24 @@ SKIP rc_density_bpp0.20: only 0 of 62 tiles
  'topo_net.output_proj.weight',
  'topo_net.output_proj.bias']
 Loaded ckpts/spacenet_vitb_256_e10.ckpt
-62 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_5_Khartoum/decoded/rc_disagreement/bpp0.05
-  10/62  (0.98 s/tile)
-  20/62  (0.94 s/tile)
-  30/62  (0.92 s/tile)
-  40/62  (0.95 s/tile)
-  50/62  (0.96 s/tile)
-  60/62  (0.95 s/tile)
-  62/62  (0.95 s/tile)
-validation  18 tiles, mean predicted road 1.76 km
-test        44 tiles, mean predicted road 1.91 km
-Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_5_Khartoum/rc_disagreement_bpp0.05/samroad
-all          n= 62  APLS 0.422  broken 0.623  shortcut 0.013
-validation   n= 18  APLS 0.512  broken 0.560  shortcut 0.010
-test         n= 44  APLS 0.386  broken 0.649  shortcut 0.014
-Saved results/full/AOI_5_Khartoum/rc_disagreement_bpp0.05/apls.csv
-mask n=62  IoU 0.326  relaxed F1 0.752  clDice 0.574  (tol 10px)  -> results/full/AOI_5_Khartoum/rc_disagreement_bpp0.05/mask.csv
-SKIP rc_disagreement_bpp0.15: only 0 of 62 tiles
+62 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_5_Khartoum/decoded/rc_disagreement/bpp0.15
+  10/62  (1.07 s/tile)
+  20/62  (1.04 s/tile)
+  30/62  (1.04 s/tile)
+  40/62  (1.06 s/tile)
+  50/62  (1.08 s/tile)
+  60/62  (1.06 s/tile)
+  62/62  (1.06 s/tile)
+validation  18 tiles, mean predicted road 2.01 km
+test        44 tiles, mean predicted road 2.20 km
+Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_5_Khartoum/rc_disagreement_bpp0.15/samroad
+all          n= 62  APLS 0.510  broken 0.522  shortcut 0.019
+validation   n= 18  APLS 0.571  broken 0.469  shortcut 0.015
+test         n= 44  APLS 0.485  broken 0.543  shortcut 0.020
+Saved results/full/AOI_5_Khartoum/rc_disagreement_bpp0.15/apls.csv
+mask n=62  IoU 0.382  relaxed F1 0.837  clDice 0.663  (tol 10px)  -> results/full/AOI_5_Khartoum/rc_disagreement_bpp0.15/mask.csv
 SKIP rc_disagreement_bpp0.20: only 0 of 62 tiles
-### rc_route_bpp0.05  03:51
+### rc_route_bpp0.15  16:54
 ###### Matched params ######
 ['image_encoder.pos_embed',
  'image_encoder.patch_embed.proj.weight',
@@ -993,22 +990,21 @@ SKIP rc_disagreement_bpp0.20: only 0 of 62 tiles
  'topo_net.output_proj.weight',
  'topo_net.output_proj.bias']
 Loaded ckpts/spacenet_vitb_256_e10.ckpt
-62 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_5_Khartoum/decoded/rc_route/bpp0.05
-  10/62  (0.99 s/tile)
-  20/62  (0.95 s/tile)
-  30/62  (0.94 s/tile)
-  40/62  (0.96 s/tile)
-  50/62  (0.98 s/tile)
-  60/62  (0.97 s/tile)
-  62/62  (0.96 s/tile)
-validation  18 tiles, mean predicted road 1.76 km
-test        44 tiles, mean predicted road 1.91 km
-Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_5_Khartoum/rc_route_bpp0.05/samroad
-all          n= 62  APLS 0.422  broken 0.623  shortcut 0.013
-validation   n= 18  APLS 0.512  broken 0.560  shortcut 0.010
-test         n= 44  APLS 0.386  broken 0.649  shortcut 0.014
-Saved results/full/AOI_5_Khartoum/rc_route_bpp0.05/apls.csv
-mask n=62  IoU 0.326  relaxed F1 0.752  clDice 0.574  (tol 10px)  -> results/full/AOI_5_Khartoum/rc_route_bpp0.05/mask.csv
-SKIP rc_route_bpp0.15: only 0 of 62 tiles
+62 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_5_Khartoum/decoded/rc_route/bpp0.15
+  10/62  (1.04 s/tile)
+  20/62  (1.01 s/tile)
+  30/62  (1.01 s/tile)
+  40/62  (1.04 s/tile)
+  50/62  (1.06 s/tile)
+  60/62  (1.04 s/tile)
+  62/62  (1.04 s/tile)
+validation  18 tiles, mean predicted road 2.01 km
+test        44 tiles, mean predicted road 2.19 km
+Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_5_Khartoum/rc_route_bpp0.15/samroad
+all          n= 62  APLS 0.515  broken 0.518  shortcut 0.017
+validation   n= 18  APLS 0.572  broken 0.459  shortcut 0.015
+test         n= 44  APLS 0.492  broken 0.542  shortcut 0.018
+Saved results/full/AOI_5_Khartoum/rc_route_bpp0.15/apls.csv
+mask n=62  IoU 0.380  relaxed F1 0.835  clDice 0.660  (tol 10px)  -> results/full/AOI_5_Khartoum/rc_route_bpp0.15/mask.csv
 SKIP rc_route_bpp0.20: only 0 of 62 tiles
-JUDGE2_DONE AOI_5_Khartoum 03:52
+JUDGE2_DONE AOI_5_Khartoum 16:55

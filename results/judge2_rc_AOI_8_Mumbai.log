@@ -1,5 +1,5 @@
 city AOI_8_Mumbai base data/full/AOI_8_Mumbai out results/full/AOI_8_Mumbai tiles 100 graphs 100 sam_size 400 gsd 0.3
-### rc_uniform_bpp0.05  04:37
+### rc_uniform_bpp0.15  18:33
 ###### Matched params ######
 ['image_encoder.pos_embed',
  'image_encoder.patch_embed.proj.weight',
@@ -234,26 +234,25 @@ city AOI_8_Mumbai base data/full/AOI_8_Mumbai out results/full/AOI_8_Mumbai tile
  'topo_net.output_proj.weight',
  'topo_net.output_proj.bias']
 Loaded ckpts/spacenet_vitb_256_e10.ckpt
-100 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_8_Mumbai/decoded/rc_uniform/bpp0.05
-  10/100  (0.75 s/tile)
-  20/100  (0.73 s/tile)
-  30/100  (0.71 s/tile)
-  40/100  (0.70 s/tile)
-  50/100  (0.70 s/tile)
-  60/100  (0.70 s/tile)
-  70/100  (0.70 s/tile)
-  80/100  (0.71 s/tile)
-  90/100  (0.71 s/tile)
-  100/100  (0.71 s/tile)
-unknown    100 tiles, mean predicted road 0.70 km
-Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_8_Mumbai/rc_uniform_bpp0.05/samroad
-all          n=100  APLS 0.088  broken 0.933  shortcut 0.003
-unknown      n=100  APLS 0.088  broken 0.933  shortcut 0.003
-Saved results/full/AOI_8_Mumbai/rc_uniform_bpp0.05/apls.csv
-mask n=100  IoU 0.075  relaxed F1 0.254  clDice 0.141  (tol 10px)  -> results/full/AOI_8_Mumbai/rc_uniform_bpp0.05/mask.csv
-SKIP rc_uniform_bpp0.15: only 0 of 100 tiles
+100 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_8_Mumbai/decoded/rc_uniform/bpp0.15
+  10/100  (0.82 s/tile)
+  20/100  (0.78 s/tile)
+  30/100  (0.75 s/tile)
+  40/100  (0.74 s/tile)
+  50/100  (0.74 s/tile)
+  60/100  (0.74 s/tile)
+  70/100  (0.75 s/tile)
+  80/100  (0.76 s/tile)
+  90/100  (0.77 s/tile)
+  100/100  (0.77 s/tile)
+unknown    100 tiles, mean predicted road 0.91 km
+Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_8_Mumbai/rc_uniform_bpp0.15/samroad
+all          n=100  APLS 0.138  broken 0.891  shortcut 0.003
+unknown      n=100  APLS 0.138  broken 0.891  shortcut 0.003
+Saved results/full/AOI_8_Mumbai/rc_uniform_bpp0.15/apls.csv
+mask n=100  IoU 0.122  relaxed F1 0.378  clDice 0.224  (tol 10px)  -> results/full/AOI_8_Mumbai/rc_uniform_bpp0.15/mask.csv
 SKIP rc_uniform_bpp0.20: only 0 of 100 tiles
-### rc_density_bpp0.05  04:38
+### rc_density_bpp0.15  18:34
 ###### Matched params ######
 ['image_encoder.pos_embed',
  'image_encoder.patch_embed.proj.weight',
@@ -488,26 +487,25 @@ SKIP rc_uniform_bpp0.20: only 0 of 100 tiles
  'topo_net.output_proj.weight',
  'topo_net.output_proj.bias']
 Loaded ckpts/spacenet_vitb_256_e10.ckpt
-100 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_8_Mumbai/decoded/rc_density/bpp0.05
-  10/100  (0.74 s/tile)
-  20/100  (0.71 s/tile)
-  30/100  (0.68 s/tile)
-  40/100  (0.68 s/tile)
-  50/100  (0.68 s/tile)
-  60/100  (0.67 s/tile)
-  70/100  (0.68 s/tile)
-  80/100  (0.68 s/tile)
-  90/100  (0.69 s/tile)
-  100/100  (0.69 s/tile)
-unknown    100 tiles, mean predicted road 0.65 km
-Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_8_Mumbai/rc_density_bpp0.05/samroad
-all          n=100  APLS 0.085  broken 0.935  shortcut 0.003
-unknown      n=100  APLS 0.085  broken 0.935  shortcut 0.003
-Saved results/full/AOI_8_Mumbai/rc_density_bpp0.05/apls.csv
-mask n=100  IoU 0.071  relaxed F1 0.240  clDice 0.133  (tol 10px)  -> results/full/AOI_8_Mumbai/rc_density_bpp0.05/mask.csv
-SKIP rc_density_bpp0.15: only 0 of 100 tiles
+100 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_8_Mumbai/decoded/rc_density/bpp0.15
+  10/100  (0.83 s/tile)
+  20/100  (0.79 s/tile)
+  30/100  (0.75 s/tile)
+  40/100  (0.74 s/tile)
+  50/100  (0.74 s/tile)
+  60/100  (0.75 s/tile)
+  70/100  (0.75 s/tile)
+  80/100  (0.76 s/tile)
+  90/100  (0.76 s/tile)
+  100/100  (0.76 s/tile)
+unknown    100 tiles, mean predicted road 0.91 km
+Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_8_Mumbai/rc_density_bpp0.15/samroad
+all          n=100  APLS 0.142  broken 0.885  shortcut 0.004
+unknown      n=100  APLS 0.142  broken 0.885  shortcut 0.004
+Saved results/full/AOI_8_Mumbai/rc_density_bpp0.15/apls.csv
+mask n=100  IoU 0.121  relaxed F1 0.376  clDice 0.222  (tol 10px)  -> results/full/AOI_8_Mumbai/rc_density_bpp0.15/mask.csv
 SKIP rc_density_bpp0.20: only 0 of 100 tiles
-### rc_disagreement_bpp0.05  04:39
+### rc_disagreement_bpp0.15  18:36
 ###### Matched params ######
 ['image_encoder.pos_embed',
  'image_encoder.patch_embed.proj.weight',
@@ -742,26 +740,25 @@ SKIP rc_density_bpp0.20: only 0 of 100 tiles
  'topo_net.output_proj.weight',
  'topo_net.output_proj.bias']
 Loaded ckpts/spacenet_vitb_256_e10.ckpt
-100 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_8_Mumbai/decoded/rc_disagreement/bpp0.05
-  10/100  (0.75 s/tile)
-  20/100  (0.72 s/tile)
-  30/100  (0.70 s/tile)
-  40/100  (0.70 s/tile)
-  50/100  (0.70 s/tile)
-  60/100  (0.70 s/tile)
-  70/100  (0.70 s/tile)
-  80/100  (0.71 s/tile)
-  90/100  (0.71 s/tile)
-  100/100  (0.71 s/tile)
-unknown    100 tiles, mean predicted road 0.65 km
-Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_8_Mumbai/rc_disagreement_bpp0.05/samroad
-all          n=100  APLS 0.084  broken 0.936  shortcut 0.003
-unknown      n=100  APLS 0.084  broken 0.936  shortcut 0.003
-Saved results/full/AOI_8_Mumbai/rc_disagreement_bpp0.05/apls.csv
-mask n=100  IoU 0.071  relaxed F1 0.239  clDice 0.133  (tol 10px)  -> results/full/AOI_8_Mumbai/rc_disagreement_bpp0.05/mask.csv
-SKIP rc_disagreement_bpp0.15: only 0 of 100 tiles
+100 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_8_Mumbai/decoded/rc_disagreement/bpp0.15
+  10/100  (0.81 s/tile)
+  20/100  (0.78 s/tile)
+  30/100  (0.75 s/tile)
+  40/100  (0.75 s/tile)
+  50/100  (0.74 s/tile)
+  60/100  (0.75 s/tile)
+  70/100  (0.76 s/tile)
+  80/100  (0.76 s/tile)
+  90/100  (0.77 s/tile)
+  100/100  (0.77 s/tile)
+unknown    100 tiles, mean predicted road 0.91 km
+Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_8_Mumbai/rc_disagreement_bpp0.15/samroad
+all          n=100  APLS 0.140  broken 0.888  shortcut 0.003
+unknown      n=100  APLS 0.140  broken 0.888  shortcut 0.003
+Saved results/full/AOI_8_Mumbai/rc_disagreement_bpp0.15/apls.csv
+mask n=100  IoU 0.123  relaxed F1 0.379  clDice 0.225  (tol 10px)  -> results/full/AOI_8_Mumbai/rc_disagreement_bpp0.15/mask.csv
 SKIP rc_disagreement_bpp0.20: only 0 of 100 tiles
-### rc_route_bpp0.05  04:41
+### rc_route_bpp0.15  18:37
 ###### Matched params ######
 ['image_encoder.pos_embed',
  'image_encoder.patch_embed.proj.weight',
@@ -996,23 +993,22 @@ SKIP rc_disagreement_bpp0.20: only 0 of 100 tiles
  'topo_net.output_proj.weight',
  'topo_net.output_proj.bias']
 Loaded ckpts/spacenet_vitb_256_e10.ckpt
-100 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_8_Mumbai/decoded/rc_route/bpp0.05
-  10/100  (0.73 s/tile)
-  20/100  (0.72 s/tile)
-  30/100  (0.70 s/tile)
-  40/100  (0.69 s/tile)
-  50/100  (0.69 s/tile)
-  60/100  (0.69 s/tile)
-  70/100  (0.69 s/tile)
-  80/100  (0.69 s/tile)
-  90/100  (0.70 s/tile)
-  100/100  (0.70 s/tile)
-unknown    100 tiles, mean predicted road 0.63 km
-Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_8_Mumbai/rc_route_bpp0.05/samroad
-all          n=100  APLS 0.079  broken 0.940  shortcut 0.003
-unknown      n=100  APLS 0.079  broken 0.940  shortcut 0.003
-Saved results/full/AOI_8_Mumbai/rc_route_bpp0.05/apls.csv
-mask n=100  IoU 0.070  relaxed F1 0.235  clDice 0.132  (tol 10px)  -> results/full/AOI_8_Mumbai/rc_route_bpp0.05/mask.csv
-SKIP rc_route_bpp0.15: only 0 of 100 tiles
+100 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_8_Mumbai/decoded/rc_route/bpp0.15
+  10/100  (0.81 s/tile)
+  20/100  (0.78 s/tile)
+  30/100  (0.75 s/tile)
+  40/100  (0.74 s/tile)
+  50/100  (0.74 s/tile)
+  60/100  (0.74 s/tile)
+  70/100  (0.75 s/tile)
+  80/100  (0.76 s/tile)
+  90/100  (0.76 s/tile)
+  100/100  (0.76 s/tile)
+unknown    100 tiles, mean predicted road 0.91 km
+Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_8_Mumbai/rc_route_bpp0.15/samroad
+all          n=100  APLS 0.141  broken 0.891  shortcut 0.003
+unknown      n=100  APLS 0.141  broken 0.891  shortcut 0.003
+Saved results/full/AOI_8_Mumbai/rc_route_bpp0.15/apls.csv
+mask n=100  IoU 0.120  relaxed F1 0.375  clDice 0.219  (tol 10px)  -> results/full/AOI_8_Mumbai/rc_route_bpp0.15/mask.csv
 SKIP rc_route_bpp0.20: only 0 of 100 tiles
-JUDGE2_DONE AOI_8_Mumbai 04:42
+JUDGE2_DONE AOI_8_Mumbai 18:38
