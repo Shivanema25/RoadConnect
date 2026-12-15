@@ -1,5 +1,5 @@
 city AOI_5_Khartoum base data/full/AOI_5_Khartoum out results/full/AOI_5_Khartoum tiles 62 graphs 62 sam_size 400 gsd 0.3
-### rc_uniform_bpp0.15  16:50
+### rc_uniform_bpp0.20  09:21
 ###### Matched params ######
 ['image_encoder.pos_embed',
  'image_encoder.patch_embed.proj.weight',
@@ -234,276 +234,23 @@ city AOI_5_Khartoum base data/full/AOI_5_Khartoum out results/full/AOI_5_Khartou
  'topo_net.output_proj.weight',
  'topo_net.output_proj.bias']
 Loaded ckpts/spacenet_vitb_256_e10.ckpt
-62 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_5_Khartoum/decoded/rc_uniform/bpp0.15
-  10/62  (1.07 s/tile)
-  20/62  (1.03 s/tile)
-  30/62  (1.04 s/tile)
-  40/62  (1.06 s/tile)
-  50/62  (1.09 s/tile)
-  60/62  (1.07 s/tile)
-  62/62  (1.07 s/tile)
-validation  18 tiles, mean predicted road 2.02 km
-test        44 tiles, mean predicted road 2.21 km
-Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_5_Khartoum/rc_uniform_bpp0.15/samroad
-all          n= 62  APLS 0.514  broken 0.519  shortcut 0.019
-validation   n= 18  APLS 0.582  broken 0.455  shortcut 0.015
-test         n= 44  APLS 0.486  broken 0.545  shortcut 0.021
-Saved results/full/AOI_5_Khartoum/rc_uniform_bpp0.15/apls.csv
-mask n=62  IoU 0.383  relaxed F1 0.839  clDice 0.666  (tol 10px)  -> results/full/AOI_5_Khartoum/rc_uniform_bpp0.15/mask.csv
-SKIP rc_uniform_bpp0.20: only 0 of 62 tiles
-### rc_density_bpp0.15  16:51
-###### Matched params ######
-['image_encoder.pos_embed',
- 'image_encoder.patch_embed.proj.weight',
- 'image_encoder.patch_embed.proj.bias',
- 'image_encoder.blocks.0.norm1.weight',
- 'image_encoder.blocks.0.norm1.bias',
- 'image_encoder.blocks.0.attn.rel_pos_h',
- 'image_encoder.blocks.0.attn.rel_pos_w',
- 'image_encoder.blocks.0.attn.qkv.weight',
- 'image_encoder.blocks.0.attn.qkv.bias',
- 'image_encoder.blocks.0.attn.proj.weight',
- 'image_encoder.blocks.0.attn.proj.bias',
- 'image_encoder.blocks.0.norm2.weight',
- 'image_encoder.blocks.0.norm2.bias',
- 'image_encoder.blocks.0.mlp.lin1.weight',
- 'image_encoder.blocks.0.mlp.lin1.bias',
- 'image_encoder.blocks.0.mlp.lin2.weight',
- 'image_encoder.blocks.0.mlp.lin2.bias',
- 'image_encoder.blocks.1.norm1.weight',
- 'image_encoder.blocks.1.norm1.bias',
- 'image_encoder.blocks.1.attn.rel_pos_h',
- 'image_encoder.blocks.1.attn.rel_pos_w',
- 'image_encoder.blocks.1.attn.qkv.weight',
- 'image_encoder.blocks.1.attn.qkv.bias',
- 'image_encoder.blocks.1.attn.proj.weight',
- 'image_encoder.blocks.1.attn.proj.bias',
- 'image_encoder.blocks.1.norm2.weight',
- 'image_encoder.blocks.1.norm2.bias',
- 'image_encoder.blocks.1.mlp.lin1.weight',
- 'image_encoder.blocks.1.mlp.lin1.bias',
- 'image_encoder.blocks.1.mlp.lin2.weight',
- 'image_encoder.blocks.1.mlp.lin2.bias',
- 'image_encoder.blocks.2.norm1.weight',
- 'image_encoder.blocks.2.norm1.bias',
- 'image_encoder.blocks.2.attn.rel_pos_h',
- 'image_encoder.blocks.2.attn.rel_pos_w',
- 'image_encoder.blocks.2.attn.qkv.weight',
- 'image_encoder.blocks.2.attn.qkv.bias',
- 'image_encoder.blocks.2.attn.proj.weight',
- 'image_encoder.blocks.2.attn.proj.bias',
- 'image_encoder.blocks.2.norm2.weight',
- 'image_encoder.blocks.2.norm2.bias',
- 'image_encoder.blocks.2.mlp.lin1.weight',
- 'image_encoder.blocks.2.mlp.lin1.bias',
- 'image_encoder.blocks.2.mlp.lin2.weight',
- 'image_encoder.blocks.2.mlp.lin2.bias',
- 'image_encoder.blocks.3.norm1.weight',
- 'image_encoder.blocks.3.norm1.bias',
- 'image_encoder.blocks.3.attn.rel_pos_h',
- 'image_encoder.blocks.3.attn.rel_pos_w',
- 'image_encoder.blocks.3.attn.qkv.weight',
- 'image_encoder.blocks.3.attn.qkv.bias',
- 'image_encoder.blocks.3.attn.proj.weight',
- 'image_encoder.blocks.3.attn.proj.bias',
- 'image_encoder.blocks.3.norm2.weight',
- 'image_encoder.blocks.3.norm2.bias',
- 'image_encoder.blocks.3.mlp.lin1.weight',
- 'image_encoder.blocks.3.mlp.lin1.bias',
- 'image_encoder.blocks.3.mlp.lin2.weight',
- 'image_encoder.blocks.3.mlp.lin2.bias',
- 'image_encoder.blocks.4.norm1.weight',
- 'image_encoder.blocks.4.norm1.bias',
- 'image_encoder.blocks.4.attn.rel_pos_h',
- 'image_encoder.blocks.4.attn.rel_pos_w',
- 'image_encoder.blocks.4.attn.qkv.weight',
- 'image_encoder.blocks.4.attn.qkv.bias',
- 'image_encoder.blocks.4.attn.proj.weight',
- 'image_encoder.blocks.4.attn.proj.bias',
- 'image_encoder.blocks.4.norm2.weight',
- 'image_encoder.blocks.4.norm2.bias',
- 'image_encoder.blocks.4.mlp.lin1.weight',
- 'image_encoder.blocks.4.mlp.lin1.bias',
- 'image_encoder.blocks.4.mlp.lin2.weight',
- 'image_encoder.blocks.4.mlp.lin2.bias',
- 'image_encoder.blocks.5.norm1.weight',
- 'image_encoder.blocks.5.norm1.bias',
- 'image_encoder.blocks.5.attn.rel_pos_h',
- 'image_encoder.blocks.5.attn.rel_pos_w',
- 'image_encoder.blocks.5.attn.qkv.weight',
- 'image_encoder.blocks.5.attn.qkv.bias',
- 'image_encoder.blocks.5.attn.proj.weight',
- 'image_encoder.blocks.5.attn.proj.bias',
- 'image_encoder.blocks.5.norm2.weight',
- 'image_encoder.blocks.5.norm2.bias',
- 'image_encoder.blocks.5.mlp.lin1.weight',
- 'image_encoder.blocks.5.mlp.lin1.bias',
- 'image_encoder.blocks.5.mlp.lin2.weight',
- 'image_encoder.blocks.5.mlp.lin2.bias',
- 'image_encoder.blocks.6.norm1.weight',
- 'image_encoder.blocks.6.norm1.bias',
- 'image_encoder.blocks.6.attn.rel_pos_h',
- 'image_encoder.blocks.6.attn.rel_pos_w',
- 'image_encoder.blocks.6.attn.qkv.weight',
- 'image_encoder.blocks.6.attn.qkv.bias',
- 'image_encoder.blocks.6.attn.proj.weight',
- 'image_encoder.blocks.6.attn.proj.bias',
- 'image_encoder.blocks.6.norm2.weight',
- 'image_encoder.blocks.6.norm2.bias',
- 'image_encoder.blocks.6.mlp.lin1.weight',
- 'image_encoder.blocks.6.mlp.lin1.bias',
- 'image_encoder.blocks.6.mlp.lin2.weight',
- 'image_encoder.blocks.6.mlp.lin2.bias',
- 'image_encoder.blocks.7.norm1.weight',
- 'image_encoder.blocks.7.norm1.bias',
- 'image_encoder.blocks.7.attn.rel_pos_h',
- 'image_encoder.blocks.7.attn.rel_pos_w',
- 'image_encoder.blocks.7.attn.qkv.weight',
- 'image_encoder.blocks.7.attn.qkv.bias',
- 'image_encoder.blocks.7.attn.proj.weight',
- 'image_encoder.blocks.7.attn.proj.bias',
- 'image_encoder.blocks.7.norm2.weight',
- 'image_encoder.blocks.7.norm2.bias',
- 'image_encoder.blocks.7.mlp.lin1.weight',
- 'image_encoder.blocks.7.mlp.lin1.bias',
- 'image_encoder.blocks.7.mlp.lin2.weight',
- 'image_encoder.blocks.7.mlp.lin2.bias',
- 'image_encoder.blocks.8.norm1.weight',
- 'image_encoder.blocks.8.norm1.bias',
- 'image_encoder.blocks.8.attn.rel_pos_h',
- 'image_encoder.blocks.8.attn.rel_pos_w',
- 'image_encoder.blocks.8.attn.qkv.weight',
- 'image_encoder.blocks.8.attn.qkv.bias',
- 'image_encoder.blocks.8.attn.proj.weight',
- 'image_encoder.blocks.8.attn.proj.bias',
- 'image_encoder.blocks.8.norm2.weight',
- 'image_encoder.blocks.8.norm2.bias',
- 'image_encoder.blocks.8.mlp.lin1.weight',
- 'image_encoder.blocks.8.mlp.lin1.bias',
- 'image_encoder.blocks.8.mlp.lin2.weight',
- 'image_encoder.blocks.8.mlp.lin2.bias',
- 'image_encoder.blocks.9.norm1.weight',
- 'image_encoder.blocks.9.norm1.bias',
- 'image_encoder.blocks.9.attn.rel_pos_h',
- 'image_encoder.blocks.9.attn.rel_pos_w',
- 'image_encoder.blocks.9.attn.qkv.weight',
- 'image_encoder.blocks.9.attn.qkv.bias',
- 'image_encoder.blocks.9.attn.proj.weight',
- 'image_encoder.blocks.9.attn.proj.bias',
- 'image_encoder.blocks.9.norm2.weight',
- 'image_encoder.blocks.9.norm2.bias',
- 'image_encoder.blocks.9.mlp.lin1.weight',
- 'image_encoder.blocks.9.mlp.lin1.bias',
- 'image_encoder.blocks.9.mlp.lin2.weight',
- 'image_encoder.blocks.9.mlp.lin2.bias',
- 'image_encoder.blocks.10.norm1.weight',
- 'image_encoder.blocks.10.norm1.bias',
- 'image_encoder.blocks.10.attn.rel_pos_h',
- 'image_encoder.blocks.10.attn.rel_pos_w',
- 'image_encoder.blocks.10.attn.qkv.weight',
- 'image_encoder.blocks.10.attn.qkv.bias',
- 'image_encoder.blocks.10.attn.proj.weight',
- 'image_encoder.blocks.10.attn.proj.bias',
- 'image_encoder.blocks.10.norm2.weight',
- 'image_encoder.blocks.10.norm2.bias',
- 'image_encoder.blocks.10.mlp.lin1.weight',
- 'image_encoder.blocks.10.mlp.lin1.bias',
- 'image_encoder.blocks.10.mlp.lin2.weight',
- 'image_encoder.blocks.10.mlp.lin2.bias',
- 'image_encoder.blocks.11.norm1.weight',
- 'image_encoder.blocks.11.norm1.bias',
- 'image_encoder.blocks.11.attn.rel_pos_h',
- 'image_encoder.blocks.11.attn.rel_pos_w',
- 'image_encoder.blocks.11.attn.qkv.weight',
- 'image_encoder.blocks.11.attn.qkv.bias',
- 'image_encoder.blocks.11.attn.proj.weight',
- 'image_encoder.blocks.11.attn.proj.bias',
- 'image_encoder.blocks.11.norm2.weight',
- 'image_encoder.blocks.11.norm2.bias',
- 'image_encoder.blocks.11.mlp.lin1.weight',
- 'image_encoder.blocks.11.mlp.lin1.bias',
- 'image_encoder.blocks.11.mlp.lin2.weight',
- 'image_encoder.blocks.11.mlp.lin2.bias',
- 'image_encoder.neck.0.weight',
- 'image_encoder.neck.1.weight',
- 'image_encoder.neck.1.bias',
- 'image_encoder.neck.2.weight',
- 'image_encoder.neck.3.weight',
- 'image_encoder.neck.3.bias']
-###### Mismatched params ######
-['map_decoder.0.weight',
- 'map_decoder.0.bias',
- 'map_decoder.1.weight',
- 'map_decoder.1.bias',
- 'map_decoder.3.weight',
- 'map_decoder.3.bias',
- 'map_decoder.5.weight',
- 'map_decoder.5.bias',
- 'map_decoder.7.weight',
- 'map_decoder.7.bias',
- 'topo_net.feature_proj.weight',
- 'topo_net.feature_proj.bias',
- 'topo_net.pair_proj.weight',
- 'topo_net.pair_proj.bias',
- 'topo_net.transformer_encoder.layers.0.self_attn.in_proj_weight',
- 'topo_net.transformer_encoder.layers.0.self_attn.in_proj_bias',
- 'topo_net.transformer_encoder.layers.0.self_attn.out_proj.weight',
- 'topo_net.transformer_encoder.layers.0.self_attn.out_proj.bias',
- 'topo_net.transformer_encoder.layers.0.linear1.weight',
- 'topo_net.transformer_encoder.layers.0.linear1.bias',
- 'topo_net.transformer_encoder.layers.0.linear2.weight',
- 'topo_net.transformer_encoder.layers.0.linear2.bias',
- 'topo_net.transformer_encoder.layers.0.norm1.weight'/home/labuser-AI-27/roadconnect/venv/lib/python3.12/site-packages/torch/nn/modules/transformer.py:531: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. We recommend specifying layout=torch.jagged when constructing a nested tensor, as this layout receives active development, has better operator coverage, and works with torch.compile. (Triggered internally at /pytorch/aten/src/ATen/NestedTensorImpl.cpp:178.)
-  output = torch._nested_tensor_from_mask(
-,
- 'topo_net.transformer_encoder.layers.0.norm1.bias',
- 'topo_net.transformer_encoder.layers.0.norm2.weight',
- 'topo_net.transformer_encoder.layers.0.norm2.bias',
- 'topo_net.transformer_encoder.layers.1.self_attn.in_proj_weight',
- 'topo_net.transformer_encoder.layers.1.self_attn.in_proj_bias',
- 'topo_net.transformer_encoder.layers.1.self_attn.out_proj.weight',
- 'topo_net.transformer_encoder.layers.1.self_attn.out_proj.bias',
- 'topo_net.transformer_encoder.layers.1.linear1.weight',
- 'topo_net.transformer_encoder.layers.1.linear1.bias',
- 'topo_net.transformer_encoder.layers.1.linear2.weight',
- 'topo_net.transformer_encoder.layers.1.linear2.bias',
- 'topo_net.transformer_encoder.layers.1.norm1.weight',
- 'topo_net.transformer_encoder.layers.1.norm1.bias',
- 'topo_net.transformer_encoder.layers.1.norm2.weight',
- 'topo_net.transformer_encoder.layers.1.norm2.bias',
- 'topo_net.transformer_encoder.layers.2.self_attn.in_proj_weight',
- 'topo_net.transformer_encoder.layers.2.self_attn.in_proj_bias',
- 'topo_net.transformer_encoder.layers.2.self_attn.out_proj.weight',
- 'topo_net.transformer_encoder.layers.2.self_attn.out_proj.bias',
- 'topo_net.transformer_encoder.layers.2.linear1.weight',
- 'topo_net.transformer_encoder.layers.2.linear1.bias',
- 'topo_net.transformer_encoder.layers.2.linear2.weight',
- 'topo_net.transformer_encoder.layers.2.linear2.bias',
- 'topo_net.transformer_encoder.layers.2.norm1.weight',
- 'topo_net.transformer_encoder.layers.2.norm1.bias',
- 'topo_net.transformer_encoder.layers.2.norm2.weight',
- 'topo_net.transformer_encoder.layers.2.norm2.bias',
- 'topo_net.output_proj.weight',
- 'topo_net.output_proj.bias']
-Loaded ckpts/spacenet_vitb_256_e10.ckpt
-62 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_5_Khartoum/decoded/rc_density/bpp0.15
-  10/62  (1.04 s/tile)
-  20/62  (1.01 s/tile)
-  30/62  (1.01 s/tile)
+62 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_5_Khartoum/decoded/rc_uniform/bpp0.20
+  10/62  (1.06 s/tile)
+  20/62  (1.02 s/tile)
+  30/62  (1.02 s/tile)
   40/62  (1.04 s/tile)
-  50/62  (1.06 s/tile)
-  60/62  (1.04 s/tile)
-  62/62  (1.04 s/tile)
-validation  18 tiles, mean predicted road 2.02 km
-test        44 tiles, mean predicted road 2.20 km
-Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_5_Khartoum/rc_density_bpp0.15/samroad
-all          n= 62  APLS 0.510  broken 0.529  shortcut 0.018
-validation   n= 18  APLS 0.572  broken 0.479  shortcut 0.014
-test         n= 44  APLS 0.484  broken 0.550  shortcut 0.020
-Saved results/full/AOI_5_Khartoum/rc_density_bpp0.15/apls.csv
-mask n=62  IoU 0.382  relaxed F1 0.836  clDice 0.664  (tol 10px)  -> results/full/AOI_5_Khartoum/rc_density_bpp0.15/mask.csv
-SKIP rc_density_bpp0.20: only 0 of 62 tiles
-### rc_disagreement_bpp0.15  16:52
+  50/62  (1.07 s/tile)
+  60/62  (1.14 s/tile)
+  62/62  (1.16 s/tile)
+validation  18 tiles, mean predicted road 2.01 km
+test        44 tiles, mean predicted road 2.26 km
+Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_5_Khartoum/rc_uniform_bpp0.20/samroad
+all          n= 62  APLS 0.521  broken 0.502  shortcut 0.019
+validation   n= 18  APLS 0.596  broken 0.428  shortcut 0.013
+test         n= 44  APLS 0.490  broken 0.532  shortcut 0.021
+Saved results/full/AOI_5_Khartoum/rc_uniform_bpp0.20/apls.csv
+mask n=62  IoU 0.387  relaxed F1 0.844  clDice 0.673  (tol 10px)  -> results/full/AOI_5_Khartoum/rc_uniform_bpp0.20/mask.csv
+### rc_density_bpp0.20  09:22
 ###### Matched params ######
 ['image_encoder.pos_embed',
  'image_encoder.patch_embed.proj.weight',
@@ -738,24 +485,23 @@ SKIP rc_density_bpp0.20: only 0 of 62 tiles
  'topo_net.output_proj.weight',
  'topo_net.output_proj.bias']
 Loaded ckpts/spacenet_vitb_256_e10.ckpt
-62 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_5_Khartoum/decoded/rc_disagreement/bpp0.15
-  10/62  (1.07 s/tile)
-  20/62  (1.04 s/tile)
-  30/62  (1.04 s/tile)
-  40/62  (1.06 s/tile)
-  50/62  (1.08 s/tile)
-  60/62  (1.06 s/tile)
-  62/62  (1.06 s/tile)
+62 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_5_Khartoum/decoded/rc_density/bpp0.20
+  10/62  (2.39 s/tile)
+  20/62  (2.13 s/tile)
+  30/62  (2.04 s/tile)
+  40/62  (2.17 s/tile)
+  50/62  (2.25 s/tile)
+  60/62  (2.35 s/tile)
+  62/62  (2.36 s/tile)
 validation  18 tiles, mean predicted road 2.01 km
-test        44 tiles, mean predicted road 2.20 km
-Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_5_Khartoum/rc_disagreement_bpp0.15/samroad
-all          n= 62  APLS 0.510  broken 0.522  shortcut 0.019
-validation   n= 18  APLS 0.571  broken 0.469  shortcut 0.015
-test         n= 44  APLS 0.485  broken 0.543  shortcut 0.020
-Saved results/full/AOI_5_Khartoum/rc_disagreement_bpp0.15/apls.csv
-mask n=62  IoU 0.382  relaxed F1 0.837  clDice 0.663  (tol 10px)  -> results/full/AOI_5_Khartoum/rc_disagreement_bpp0.15/mask.csv
-SKIP rc_disagreement_bpp0.20: only 0 of 62 tiles
-### rc_route_bpp0.15  16:54
+test        44 tiles, mean predicted road 2.25 km
+Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_5_Khartoum/rc_density_bpp0.20/samroad
+all          n= 62  APLS 0.524  broken 0.500  shortcut 0.019
+validation   n= 18  APLS 0.594  broken 0.435  shortcut 0.012
+test         n= 44  APLS 0.496  broken 0.527  shortcut 0.022
+Saved results/full/AOI_5_Khartoum/rc_density_bpp0.20/apls.csv
+mask n=62  IoU 0.387  relaxed F1 0.844  clDice 0.672  (tol 10px)  -> results/full/AOI_5_Khartoum/rc_density_bpp0.20/mask.csv
+### rc_disagreement_bpp0.20  09:25
 ###### Matched params ######
 ['image_encoder.pos_embed',
  'image_encoder.patch_embed.proj.weight',
@@ -990,21 +736,271 @@ SKIP rc_disagreement_bpp0.20: only 0 of 62 tiles
  'topo_net.output_proj.weight',
  'topo_net.output_proj.bias']
 Loaded ckpts/spacenet_vitb_256_e10.ckpt
-62 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_5_Khartoum/decoded/rc_route/bpp0.15
-  10/62  (1.04 s/tile)
-  20/62  (1.01 s/tile)
-  30/62  (1.01 s/tile)
-  40/62  (1.04 s/tile)
-  50/62  (1.06 s/tile)
-  60/62  (1.04 s/tile)
-  62/62  (1.04 s/tile)
+62 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_5_Khartoum/decoded/rc_disagreement/bpp0.20
+  10/62  (3.70 s/tile)
+  20/62  (3.62 s/tile)
+  30/62  (3.46 s/tile)
+  40/62  (3.32 s/tile)
+  50/62  (3.33 s/tile)
+  60/62  (3.36 s/tile)
+  62/62  (3.35 s/tile)
 validation  18 tiles, mean predicted road 2.01 km
-test        44 tiles, mean predicted road 2.19 km
-Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_5_Khartoum/rc_route_bpp0.15/samroad
-all          n= 62  APLS 0.515  broken 0.518  shortcut 0.017
-validation   n= 18  APLS 0.572  broken 0.459  shortcut 0.015
-test         n= 44  APLS 0.492  broken 0.542  shortcut 0.018
-Saved results/full/AOI_5_Khartoum/rc_route_bpp0.15/apls.csv
-mask n=62  IoU 0.380  relaxed F1 0.835  clDice 0.660  (tol 10px)  -> results/full/AOI_5_Khartoum/rc_route_bpp0.15/mask.csv
-SKIP rc_route_bpp0.20: only 0 of 62 tiles
-JUDGE2_DONE AOI_5_Khartoum 16:55
+test        44 tiles, mean predicted road 2.25 km
+Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_5_Khartoum/rc_disagreement_bpp0.20/samroad
+all          n= 62  APLS 0.526  broken 0.495  shortcut 0.019
+validation   n= 18  APLS 0.615  broken 0.412  shortcut 0.012
+test         n= 44  APLS 0.490  broken 0.529  shortcut 0.022
+Saved results/full/AOI_5_Khartoum/rc_disagreement_bpp0.20/apls.csv
+mask n=62  IoU 0.387  relaxed F1 0.844  clDice 0.672  (tol 10px)  -> results/full/AOI_5_Khartoum/rc_disagreement_bpp0.20/mask.csv
+### rc_route_bpp0.20  09:28
+###### Matched params ######
+['image_encoder.pos_embed',
+ 'image_encoder.patch_embed.proj.weight',
+ 'image_encoder.patch_embed.proj.bias',
+ 'image_encoder.blocks.0.norm1.weight',
+ 'image_encoder.blocks.0.norm1.bias',
+ 'image_encoder.blocks.0.attn.rel_pos_h',
+ 'image_encoder.blocks.0.attn.rel_pos_w',
+ 'image_encoder.blocks.0.attn.qkv.weight',
+ 'image_encoder.blocks.0.attn.qkv.bias',
+ 'image_encoder.blocks.0.attn.proj.weight',
+ 'image_encoder.blocks.0.attn.proj.bias',
+ 'image_encoder.blocks.0.norm2.weight',
+ 'image_encoder.blocks.0.norm2.bias',
+ 'image_encoder.blocks.0.mlp.lin1.weight',
+ 'image_encoder.blocks.0.mlp.lin1.bias',
+ 'image_encoder.blocks.0.mlp.lin2.weight',
+ 'image_encoder.blocks.0.mlp.lin2.bias',
+ 'image_encoder.blocks.1.norm1.weight',
+ 'image_encoder.blocks.1.norm1.bias',
+ 'image_encoder.blocks.1.attn.rel_pos_h',
+ 'image_encoder.blocks.1.attn.rel_pos_w',
+ 'image_encoder.blocks.1.attn.qkv.weight',
+ 'image_encoder.blocks.1.attn.qkv.bias',
+ 'image_encoder.blocks.1.attn.proj.weight',
+ 'image_encoder.blocks.1.attn.proj.bias',
+ 'image_encoder.blocks.1.norm2.weight',
+ 'image_encoder.blocks.1.norm2.bias',
+ 'image_encoder.blocks.1.mlp.lin1.weight',
+ 'image_encoder.blocks.1.mlp.lin1.bias',
+ 'image_encoder.blocks.1.mlp.lin2.weight',
+ 'image_encoder.blocks.1.mlp.lin2.bias',
+ 'image_encoder.blocks.2.norm1.weight',
+ 'image_encoder.blocks.2.norm1.bias',
+ 'image_encoder.blocks.2.attn.rel_pos_h',
+ 'image_encoder.blocks.2.attn.rel_pos_w',
+ 'image_encoder.blocks.2.attn.qkv.weight',
+ 'image_encoder.blocks.2.attn.qkv.bias',
+ 'image_encoder.blocks.2.attn.proj.weight',
+ 'image_encoder.blocks.2.attn.proj.bias',
+ 'image_encoder.blocks.2.norm2.weight',
+ 'image_encoder.blocks.2.norm2.bias',
+ 'image_encoder.blocks.2.mlp.lin1.weight',
+ 'image_encoder.blocks.2.mlp.lin1.bias',
+ 'image_encoder.blocks.2.mlp.lin2.weight',
+ 'image_encoder.blocks.2.mlp.lin2.bias',
+ 'image_encoder.blocks.3.norm1.weight',
+ 'image_encoder.blocks.3.norm1.bias',
+ 'image_encoder.blocks.3.attn.rel_pos_h',
+ 'image_encoder.blocks.3.attn.rel_pos_w',
+ 'image_encoder.blocks.3.attn.qkv.weight',
+ 'image_encoder.blocks.3.attn.qkv.bias',
+ 'image_encoder.blocks.3.attn.proj.weight',
+ 'image_encoder.blocks.3.attn.proj.bias',
+ 'image_encoder.blocks.3.norm2.weight',
+ 'image_encoder.blocks.3.norm2.bias',
+ 'image_encoder.blocks.3.mlp.lin1.weight',
+ 'image_encoder.blocks.3.mlp.lin1.bias',
+ 'image_encoder.blocks.3.mlp.lin2.weight',
+ 'image_encoder.blocks.3.mlp.lin2.bias',
+ 'image_encoder.blocks.4.norm1.weight',
+ 'image_encoder.blocks.4.norm1.bias',
+ 'image_encoder.blocks.4.attn.rel_pos_h',
+ 'image_encoder.blocks.4.attn.rel_pos_w',
+ 'image_encoder.blocks.4.attn.qkv.weight',
+ 'image_encoder.blocks.4.attn.qkv.bias',
+ 'image_encoder.blocks.4.attn.proj.weight',
+ 'image_encoder.blocks.4.attn.proj.bias',
+ 'image_encoder.blocks.4.norm2.weight',
+ 'image_encoder.blocks.4.norm2.bias',
+ 'image_encoder.blocks.4.mlp.lin1.weight',
+ 'image_encoder.blocks.4.mlp.lin1.bias',
+ 'image_encoder.blocks.4.mlp.lin2.weight',
+ 'image_encoder.blocks.4.mlp.lin2.bias',
+ 'image_encoder.blocks.5.norm1.weight',
+ 'image_encoder.blocks.5.norm1.bias',
+ 'image_encoder.blocks.5.attn.rel_pos_h',
+ 'image_encoder.blocks.5.attn.rel_pos_w',
+ 'image_encoder.blocks.5.attn.qkv.weight',
+ 'image_encoder.blocks.5.attn.qkv.bias',
+ 'image_encoder.blocks.5.attn.proj.weight',
+ 'image_encoder.blocks.5.attn.proj.bias',
+ 'image_encoder.blocks.5.norm2.weight',
+ 'image_encoder.blocks.5.norm2.bias',
+ 'image_encoder.blocks.5.mlp.lin1.weight',
+ 'image_encoder.blocks.5.mlp.lin1.bias',
+ 'image_encoder.blocks.5.mlp.lin2.weight',
+ 'image_encoder.blocks.5.mlp.lin2.bias',
+ 'image_encoder.blocks.6.norm1.weight',
+ 'image_encoder.blocks.6.norm1.bias',
+ 'image_encoder.blocks.6.attn.rel_pos_h',
+ 'image_encoder.blocks.6.attn.rel_pos_w',
+ 'image_encoder.blocks.6.attn.qkv.weight',
+ 'image_encoder.blocks.6.attn.qkv.bias',
+ 'image_encoder.blocks.6.attn.proj.weight',
+ 'image_encoder.blocks.6.attn.proj.bias',
+ 'image_encoder.blocks.6.norm2.weight',
+ 'image_encoder.blocks.6.norm2.bias',
+ 'image_encoder.blocks.6.mlp.lin1.weight',
+ 'image_encoder.blocks.6.mlp.lin1.bias',
+ 'image_encoder.blocks.6.mlp.lin2.weight',
+ 'image_encoder.blocks.6.mlp.lin2.bias',
+ 'image_encoder.blocks.7.norm1.weight',
+ 'image_encoder.blocks.7.norm1.bias',
+ 'image_encoder.blocks.7.attn.rel_pos_h',
+ 'image_encoder.blocks.7.attn.rel_pos_w',
+ 'image_encoder.blocks.7.attn.qkv.weight',
+ 'image_encoder.blocks.7.attn.qkv.bias',
+ 'image_encoder.blocks.7.attn.proj.weight',
+ 'image_encoder.blocks.7.attn.proj.bias',
+ 'image_encoder.blocks.7.norm2.weight',
+ 'image_encoder.blocks.7.norm2.bias',
+ 'image_encoder.blocks.7.mlp.lin1.weight',
+ 'image_encoder.blocks.7.mlp.lin1.bias',
+ 'image_encoder.blocks.7.mlp.lin2.weight',
+ 'image_encoder.blocks.7.mlp.lin2.bias',
+ 'image_encoder.blocks.8.norm1.weight',
+ 'image_encoder.blocks.8.norm1.bias',
+ 'image_encoder.blocks.8.attn.rel_pos_h',
+ 'image_encoder.blocks.8.attn.rel_pos_w',
+ 'image_encoder.blocks.8.attn.qkv.weight',
+ 'image_encoder.blocks.8.attn.qkv.bias',
+ 'image_encoder.blocks.8.attn.proj.weight',
+ 'image_encoder.blocks.8.attn.proj.bias',
+ 'image_encoder.blocks.8.norm2.weight',
+ 'image_encoder.blocks.8.norm2.bias',
+ 'image_encoder.blocks.8.mlp.lin1.weight',
+ 'image_encoder.blocks.8.mlp.lin1.bias',
+ 'image_encoder.blocks.8.mlp.lin2.weight',
+ 'image_encoder.blocks.8.mlp.lin2.bias',
+ 'image_encoder.blocks.9.norm1.weight',
+ 'image_encoder.blocks.9.norm1.bias',
+ 'image_encoder.blocks.9.attn.rel_pos_h',
+ 'image_encoder.blocks.9.attn.rel_pos_w',
+ 'image_encoder.blocks.9.attn.qkv.weight',
+ 'image_encoder.blocks.9.attn.qkv.bias',
+ 'image_encoder.blocks.9.attn.proj.weight',
+ 'image_encoder.blocks.9.attn.proj.bias',
+ 'image_encoder.blocks.9.norm2.weight',
+ 'image_encoder.blocks.9.norm2.bias',
+ 'image_encoder.blocks.9.mlp.lin1.weight',
+ 'image_encoder.blocks.9.mlp.lin1.bias',
+ 'image_encoder.blocks.9.mlp.lin2.weight',
+ 'image_encoder.blocks.9.mlp.lin2.bias',
+ 'image_encoder.blocks.10.norm1.weight',
+ 'image_encoder.blocks.10.norm1.bias',
+ 'image_encoder.blocks.10.attn.rel_pos_h',
+ 'image_encoder.blocks.10.attn.rel_pos_w',
+ 'image_encoder.blocks.10.attn.qkv.weight',
+ 'image_encoder.blocks.10.attn.qkv.bias',
+ 'image_encoder.blocks.10.attn.proj.weight',
+ 'image_encoder.blocks.10.attn.proj.bias',
+ 'image_encoder.blocks.10.norm2.weight',
+ 'image_encoder.blocks.10.norm2.bias',
+ 'image_encoder.blocks.10.mlp.lin1.weight',
+ 'image_encoder.blocks.10.mlp.lin1.bias',
+ 'image_encoder.blocks.10.mlp.lin2.weight',
+ 'image_encoder.blocks.10.mlp.lin2.bias',
+ 'image_encoder.blocks.11.norm1.weight',
+ 'image_encoder.blocks.11.norm1.bias',
+ 'image_encoder.blocks.11.attn.rel_pos_h',
+ 'image_encoder.blocks.11.attn.rel_pos_w',
+ 'image_encoder.blocks.11.attn.qkv.weight',
+ 'image_encoder.blocks.11.attn.qkv.bias',
+ 'image_encoder.blocks.11.attn.proj.weight',
+ 'image_encoder.blocks.11.attn.proj.bias',
+ 'image_encoder.blocks.11.norm2.weight',
+ 'image_encoder.blocks.11.norm2.bias',
+ 'image_encoder.blocks.11.mlp.lin1.weight',
+ 'image_encoder.blocks.11.mlp.lin1.bias',
+ 'image_encoder.blocks.11.mlp.lin2.weight',
+ 'image_encoder.blocks.11.mlp.lin2.bias',
+ 'image_encoder.neck.0.weight',
+ 'image_encoder.neck.1.weight',
+ 'image_encoder.neck.1.bias',
+ 'image_encoder.neck.2.weight',
+ 'image_encoder.neck.3.weight',
+ 'image_encoder.neck.3.bias']
+###### Mismatched params ######
+['map_decoder.0.weight',
+ 'map_decoder.0.bias',
+ 'map_decoder.1.weight',
+ 'map_decoder.1.bias',
+ 'map_decoder.3.weight',
+ 'map_decoder.3.bias',
+ 'map_decoder.5.weight',
+ 'map_decoder.5.bias',
+ 'map_decoder.7.weight',
+ 'map_decoder.7.bias',
+ 'topo_net.feature_proj.weight',
+ 'topo_net.feature_proj.bias',
+ 'topo_net.pair_proj.weight',
+ 'topo_net.pair_proj.bias',
+ 'topo_net.transformer_encoder.layers.0.self_attn.in_proj_weight',
+ 'topo_net.transformer_encoder.layers.0.self_attn.in_proj_bias',
+ 'topo_net.transformer_encoder.layers.0.self_attn.out_proj.weight',
+ 'topo_net.transformer_encoder.layers.0.self_attn.out_proj.bias',
+ 'topo_net.transformer_encoder.layers.0.linear1.weight',
+ 'topo_net.transformer_encoder.layers.0.linear1.bias',
+ 'topo_net.transformer_encoder.layers.0.linear2.weight',
+ 'topo_net.transformer_encoder.layers.0.linear2.bias',
+ 'topo_net.transformer_encoder.layers.0.norm1.weight'/home/labuser-AI-27/roadconnect/venv/lib/python3.12/site-packages/torch/nn/modules/transformer.py:531: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. We recommend specifying layout=torch.jagged when constructing a nested tensor, as this layout receives active development, has better operator coverage, and works with torch.compile. (Triggered internally at /pytorch/aten/src/ATen/NestedTensorImpl.cpp:178.)
+  output = torch._nested_tensor_from_mask(
+,
+ 'topo_net.transformer_encoder.layers.0.norm1.bias',
+ 'topo_net.transformer_encoder.layers.0.norm2.weight',
+ 'topo_net.transformer_encoder.layers.0.norm2.bias',
+ 'topo_net.transformer_encoder.layers.1.self_attn.in_proj_weight',
+ 'topo_net.transformer_encoder.layers.1.self_attn.in_proj_bias',
+ 'topo_net.transformer_encoder.layers.1.self_attn.out_proj.weight',
+ 'topo_net.transformer_encoder.layers.1.self_attn.out_proj.bias',
+ 'topo_net.transformer_encoder.layers.1.linear1.weight',
+ 'topo_net.transformer_encoder.layers.1.linear1.bias',
+ 'topo_net.transformer_encoder.layers.1.linear2.weight',
+ 'topo_net.transformer_encoder.layers.1.linear2.bias',
+ 'topo_net.transformer_encoder.layers.1.norm1.weight',
+ 'topo_net.transformer_encoder.layers.1.norm1.bias',
+ 'topo_net.transformer_encoder.layers.1.norm2.weight',
+ 'topo_net.transformer_encoder.layers.1.norm2.bias',
+ 'topo_net.transformer_encoder.layers.2.self_attn.in_proj_weight',
+ 'topo_net.transformer_encoder.layers.2.self_attn.in_proj_bias',
+ 'topo_net.transformer_encoder.layers.2.self_attn.out_proj.weight',
+ 'topo_net.transformer_encoder.layers.2.self_attn.out_proj.bias',
+ 'topo_net.transformer_encoder.layers.2.linear1.weight',
+ 'topo_net.transformer_encoder.layers.2.linear1.bias',
+ 'topo_net.transformer_encoder.layers.2.linear2.weight',
+ 'topo_net.transformer_encoder.layers.2.linear2.bias',
+ 'topo_net.transformer_encoder.layers.2.norm1.weight',
+ 'topo_net.transformer_encoder.layers.2.norm1.bias',
+ 'topo_net.transformer_encoder.layers.2.norm2.weight',
+ 'topo_net.transformer_encoder.layers.2.norm2.bias',
+ 'topo_net.output_proj.weight',
+ 'topo_net.output_proj.bias']
+Loaded ckpts/spacenet_vitb_256_e10.ckpt
+62 tiles in /home/labuser-AI-27/roadconnect/data/full/AOI_5_Khartoum/decoded/rc_route/bpp0.20
+  10/62  (2.78 s/tile)
+  20/62  (2.59 s/tile)
+  30/62  (2.59 s/tile)
+  40/62  (2.75 s/tile)
+  50/62  (2.86 s/tile)
+  60/62  (2.90 s/tile)
+  62/62  (2.91 s/tile)
+validation  18 tiles, mean predicted road 2.01 km
+test        44 tiles, mean predicted road 2.23 km
+Saved to /home/labuser-AI-27/roadconnect/results/full/AOI_5_Khartoum/rc_route_bpp0.20/samroad
+all          n= 62  APLS 0.511  broken 0.512  shortcut 0.020
+validation   n= 18  APLS 0.563  broken 0.477  shortcut 0.015
+test         n= 44  APLS 0.489  broken 0.526  shortcut 0.021
+Saved results/full/AOI_5_Khartoum/rc_route_bpp0.20/apls.csv
+mask n=62  IoU 0.386  relaxed F1 0.842  clDice 0.671  (tol 10px)  -> results/full/AOI_5_Khartoum/rc_route_bpp0.20/mask.csv
+JUDGE2_DONE AOI_5_Khartoum 09:32

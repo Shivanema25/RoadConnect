@@ -1,0 +1,437 @@
+###### Matched params ######
+['image_encoder.pos_embed',
+ 'image_encoder.patch_embed.proj.weight',
+ 'image_encoder.patch_embed.proj.bias',
+ 'image_encoder.blocks.0.norm1.weight',
+ 'image_encoder.blocks.0.norm1.bias',
+ 'image_encoder.blocks.0.attn.rel_pos_h',
+ 'image_encoder.blocks.0.attn.rel_pos_w',
+ 'image_encoder.blocks.0.attn.qkv.weight',
+ 'image_encoder.blocks.0.attn.qkv.bias',
+ 'image_encoder.blocks.0.attn.proj.weight',
+ 'image_encoder.blocks.0.attn.proj.bias',
+ 'image_encoder.blocks.0.norm2.weight',
+ 'image_encoder.blocks.0.norm2.bias',
+ 'image_encoder.blocks.0.mlp.lin1.weight',
+ 'image_encoder.blocks.0.mlp.lin1.bias',
+ 'image_encoder.blocks.0.mlp.lin2.weight',
+ 'image_encoder.blocks.0.mlp.lin2.bias',
+ 'image_encoder.blocks.1.norm1.weight',
+ 'image_encoder.blocks.1.norm1.bias',
+ 'image_encoder.blocks.1.attn.rel_pos_h',
+ 'image_encoder.blocks.1.attn.rel_pos_w',
+ 'image_encoder.blocks.1.attn.qkv.weight',
+ 'image_encoder.blocks.1.attn.qkv.bias',
+ 'image_encoder.blocks.1.attn.proj.weight',
+ 'image_encoder.blocks.1.attn.proj.bias',
+ 'image_encoder.blocks.1.norm2.weight',
+ 'image_encoder.blocks.1.norm2.bias',
+ 'image_encoder.blocks.1.mlp.lin1.weight',
+ 'image_encoder.blocks.1.mlp.lin1.bias',
+ 'image_encoder.blocks.1.mlp.lin2.weight',
+ 'image_encoder.blocks.1.mlp.lin2.bias',
+ 'image_encoder.blocks.2.norm1.weight',
+ 'image_encoder.blocks.2.norm1.bias',
+ 'image_encoder.blocks.2.attn.rel_pos_h',
+ 'image_encoder.blocks.2.attn.rel_pos_w',
+ 'image_encoder.blocks.2.attn.qkv.weight',
+ 'image_encoder.blocks.2.attn.qkv.bias',
+ 'image_encoder.blocks.2.attn.proj.weight',
+ 'image_encoder.blocks.2.attn.proj.bias',
+ 'image_encoder.blocks.2.norm2.weight',
+ 'image_encoder.blocks.2.norm2.bias',
+ 'image_encoder.blocks.2.mlp.lin1.weight',
+ 'image_encoder.blocks.2.mlp.lin1.bias',
+ 'image_encoder.blocks.2.mlp.lin2.weight',
+ 'image_encoder.blocks.2.mlp.lin2.bias',
+ 'image_encoder.blocks.3.norm1.weight',
+ 'image_encoder.blocks.3.norm1.bias',
+ 'image_encoder.blocks.3.attn.rel_pos_h',
+ 'image_encoder.blocks.3.attn.rel_pos_w',
+ 'image_encoder.blocks.3.attn.qkv.weight',
+ 'image_encoder.blocks.3.attn.qkv.bias',
+ 'image_encoder.blocks.3.attn.proj.weight',
+ 'image_encoder.blocks.3.attn.proj.bias',
+ 'image_encoder.blocks.3.norm2.weight',
+ 'image_encoder.blocks.3.norm2.bias',
+ 'image_encoder.blocks.3.mlp.lin1.weight',
+ 'image_encoder.blocks.3.mlp.lin1.bias',
+ 'image_encoder.blocks.3.mlp.lin2.weight',
+ 'image_encoder.blocks.3.mlp.lin2.bias',
+ 'image_encoder.blocks.4.norm1.weight',
+ 'image_encoder.blocks.4.norm1.bias',
+ 'image_encoder.blocks.4.attn.rel_pos_h',
+ 'image_encoder.blocks.4.attn.rel_pos_w',
+ 'image_encoder.blocks.4.attn.qkv.weight',
+ 'image_encoder.blocks.4.attn.qkv.bias',
+ 'image_encoder.blocks.4.attn.proj.weight',
+ 'image_encoder.blocks.4.attn.proj.bias',
+ 'image_encoder.blocks.4.norm2.weight',
+ 'image_encoder.blocks.4.norm2.bias',
+ 'image_encoder.blocks.4.mlp.lin1.weight',
+ 'image_encoder.blocks.4.mlp.lin1.bias',
+ 'image_encoder.blocks.4.mlp.lin2.weight',
+ 'image_encoder.blocks.4.mlp.lin2.bias',
+ 'image_encoder.blocks.5.norm1.weight',
+ 'image_encoder.blocks.5.norm1.bias',
+ 'image_encoder.blocks.5.attn.rel_pos_h',
+ 'image_encoder.blocks.5.attn.rel_pos_w',
+ 'image_encoder.blocks.5.attn.qkv.weight',
+ 'image_encoder.blocks.5.attn.qkv.bias',
+ 'image_encoder.blocks.5.attn.proj.weight',
+ 'image_encoder.blocks.5.attn.proj.bias',
+ 'image_encoder.blocks.5.norm2.weight',
+ 'image_encoder.blocks.5.norm2.bias',
+ 'image_encoder.blocks.5.mlp.lin1.weight',
+ 'image_encoder.blocks.5.mlp.lin1.bias',
+ 'image_encoder.blocks.5.mlp.lin2.weight',
+ 'image_encoder.blocks.5.mlp.lin2.bias',
+ 'image_encoder.blocks.6.norm1.weight',
+ 'image_encoder.blocks.6.norm1.bias',
+ 'image_encoder.blocks.6.attn.rel_pos_h',
+ 'image_encoder.blocks.6.attn.rel_pos_w',
+ 'image_encoder.blocks.6.attn.qkv.weight',
+ 'image_encoder.blocks.6.attn.qkv.bias',
+ 'image_encoder.blocks.6.attn.proj.weight',
+ 'image_encoder.blocks.6.attn.proj.bias',
+ 'image_encoder.blocks.6.norm2.weight',
+ 'image_encoder.blocks.6.norm2.bias',
+ 'image_encoder.blocks.6.mlp.lin1.weight',
+ 'image_encoder.blocks.6.mlp.lin1.bias',
+ 'image_encoder.blocks.6.mlp.lin2.weight',
+ 'image_encoder.blocks.6.mlp.lin2.bias',
+ 'image_encoder.blocks.7.norm1.weight',
+ 'image_encoder.blocks.7.norm1.bias',
+ 'image_encoder.blocks.7.attn.rel_pos_h',
+ 'image_encoder.blocks.7.attn.rel_pos_w',
+ 'image_encoder.blocks.7.attn.qkv.weight',
+ 'image_encoder.blocks.7.attn.qkv.bias',
+ 'image_encoder.blocks.7.attn.proj.weight',
+ 'image_encoder.blocks.7.attn.proj.bias',
+ 'image_encoder.blocks.7.norm2.weight',
+ 'image_encoder.blocks.7.norm2.bias',
+ 'image_encoder.blocks.7.mlp.lin1.weight',
+ 'image_encoder.blocks.7.mlp.lin1.bias',
+ 'image_encoder.blocks.7.mlp.lin2.weight',
+ 'image_encoder.blocks.7.mlp.lin2.bias',
+ 'image_encoder.blocks.8.norm1.weight',
+ 'image_encoder.blocks.8.norm1.bias',
+ 'image_encoder.blocks.8.attn.rel_pos_h',
+ 'image_encoder.blocks.8.attn.rel_pos_w',
+ 'image_encoder.blocks.8.attn.qkv.weight',
+ 'image_encoder.blocks.8.attn.qkv.bias',
+ 'image_encoder.blocks.8.attn.proj.weight',
+ 'image_encoder.blocks.8.attn.proj.bias',
+ 'image_encoder.blocks.8.norm2.weight',
+ 'image_encoder.blocks.8.norm2.bias',
+ 'image_encoder.blocks.8.mlp.lin1.weight',
+ 'image_encoder.blocks.8.mlp.lin1.bias',
+ 'image_encoder.blocks.8.mlp.lin2.weight',
+ 'image_encoder.blocks.8.mlp.lin2.bias',
+ 'image_encoder.blocks.9.norm1.weight',
+ 'image_encoder.blocks.9.norm1.bias',
+ 'image_encoder.blocks.9.attn.rel_pos_h',
+ 'image_encoder.blocks.9.attn.rel_pos_w',
+ 'image_encoder.blocks.9.attn.qkv.weight',
+ 'image_encoder.blocks.9.attn.qkv.bias',
+ 'image_encoder.blocks.9.attn.proj.weight',
+ 'image_encoder.blocks.9.attn.proj.bias',
+ 'image_encoder.blocks.9.norm2.weight',
+ 'image_encoder.blocks.9.norm2.bias',
+ 'image_encoder.blocks.9.mlp.lin1.weight',
+ 'image_encoder.blocks.9.mlp.lin1.bias',
+ 'image_encoder.blocks.9.mlp.lin2.weight',
+ 'image_encoder.blocks.9.mlp.lin2.bias',
+ 'image_encoder.blocks.10.norm1.weight',
+ 'image_encoder.blocks.10.norm1.bias',
+ 'image_encoder.blocks.10.attn.rel_pos_h',
+ 'image_encoder.blocks.10.attn.rel_pos_w',
+ 'image_encoder.blocks.10.attn.qkv.weight',
+ 'image_encoder.blocks.10.attn.qkv.bias',
+ 'image_encoder.blocks.10.attn.proj.weight',
+ 'image_encoder.blocks.10.attn.proj.bias',
+ 'image_encoder.blocks.10.norm2.weight',
+ 'image_encoder.blocks.10.norm2.bias',
+ 'image_encoder.blocks.10.mlp.lin1.weight',
+ 'image_encoder.blocks.10.mlp.lin1.bias',
+ 'image_encoder.blocks.10.mlp.lin2.weight',
+ 'image_encoder.blocks.10.mlp.lin2.bias',
+ 'image_encoder.blocks.11.norm1.weight',
+ 'image_encoder.blocks.11.norm1.bias',
+ 'image_encoder.blocks.11.attn.rel_pos_h',
+ 'image_encoder.blocks.11.attn.rel_pos_w',
+ 'image_encoder.blocks.11.attn.qkv.weight',
+ 'image_encoder.blocks.11.attn.qkv.bias',
+ 'image_encoder.blocks.11.attn.proj.weight',
+ 'image_encoder.blocks.11.attn.proj.bias',
+ 'image_encoder.blocks.11.norm2.weight',
+ 'image_encoder.blocks.11.norm2.bias',
+ 'image_encoder.blocks.11.mlp.lin1.weight',
+ 'image_encoder.blocks.11.mlp.lin1.bias',
+ 'image_encoder.blocks.11.mlp.lin2.weight',
+ 'image_encoder.blocks.11.mlp.lin2.bias',
+ 'image_encoder.neck.0.weight',
+ 'image_encoder.neck.1.weight',
+ 'image_encoder.neck.1.bias',
+ 'image_encoder.neck.2.weight',
+ 'image_encoder.neck.3.weight',
+ 'image_encoder.neck.3.bias']
+###### Mismatched params ######
+['map_decoder.0.weight',
+ 'map_decoder.0.bias',
+ 'map_decoder.1.weight',
+ 'map_decoder.1.bias',
+ 'map_decoder.3.weight',
+ 'map_decoder.3.bias',
+ 'map_decoder.5.weight',
+ 'map_decoder.5.bias',
+ 'map_decoder.7.weight',
+ 'map_decoder.7.bias',
+ 'topo_net.feature_proj.weight',
+ 'topo_net.feature_proj.bias',
+ 'topo_net.pair_proj.weight',
+ 'topo_net.pair_proj.bias',
+ 'topo_net.transformer_encoder.layers.0.self_attn.in_proj_weight',
+ 'topo_net.transformer_encoder.layers.0.self_attn.in_proj_bias',
+ 'topo_net.transformer_encoder.layers.0.self_attn.out_proj.weight',
+ 'topo_net.transformer_encoder.layers.0.self_attn.out_proj.bias',
+ 'topo_net.transformer_encoder.layers.0.linear1.weight',
+ 'topo_net.transformer_encoder.layers.0.linear1.bias',
+ 'topo_net.transformer_encoder.layers.0.linear2.weight',
+ 'topo_net.transformer_encoder.layers.0.linear2.bias',
+ 'topo_net.transformer_encoder.layers.0.norm1.weight',
+ 'topo_net.transformer_encoder.layers.0.norm1.bias',
+ 'topo_net.transformer_encoder.layers.0.norm2.weight',
+ 'topo_net.transformer_encoder.layers.0.norm2.bias',
+ 'topo_net.transformer_encoder.layers.1.self_attn.in_proj_weight',
+ 'topo_net.transformer_encoder.layers.1.self_attn.in_proj_bias',
+ 'topo_net.transformer_encoder.layers.1.self_attn.out_proj.weight',
+ 'topo_net.transformer_encoder.layers.1.self_attn.out_proj.bias',
+ 'topo_net.transformer_encoder.layers.1.linear1.weight',
+ 'topo_net.transformer_encoder.layers.1.linear1.bias',
+ 'topo_net.transformer_encoder.layers.1.linear2.weight',
+ 'topo_net.transformer_encoder.layers.1.linear2.bias',
+ 'topo_net.transformer_encoder.layers.1.norm1.weight',
+ 'topo_net.transformer_encoder.layers.1.norm1.bias',
+ 'topo_net.transformer_encoder.layers.1.norm2.weight',
+ 'topo_net.transformer_encoder.layers.1.norm2.bias',
+ 'topo_net.transformer_encoder.layers.2.self_attn.in_proj_weight',
+ 'topo_net.transformer_encoder.layers.2.self_attn.in_proj_bias',
+ 'topo_net.transformer_encoder.layers.2.self_attn.out_proj.weight',
+ 'topo_net.transformer_encoder.layers.2.self_attn.out_proj.bias',
+ 'topo_net.transformer_encoder.layers.2.linear1.weight',
+ 'topo_net.transformer_encoder.layers.2.linear1.bias',
+ 'topo_net.transformer_encoder.layers.2.linear2.weight',
+ 'topo_net.transformer_encoder.layers.2.linear2.bias',
+ 'topo_net.transformer_encoder.layers.2.norm1.weight',
+ 'topo_net.transformer_encoder.layers.2.norm1.bias',
+ 'topo_net.transformer_encoder.layers.2.norm2.weight',
+ 'topo_net.transformer_encoder.layers.2.norm2.bias',
+ 'topo_net.output_proj.weight',
+ 'topo_net.output_proj.bias']
+197 tiles, policies ['uniform', 'density', 'disagreement', 'route'], target 0.2 bpp
+  1/197 img1001  (109.8 s/tile so far)
+  2/197 img1026  (98.0 s/tile so far)
+  3/197 img103  (92.5 s/tile so far)
+  4/197 img1039  (92.4 s/tile so far)
+  5/197 img105  (92.4 s/tile so far)
+  6/197 img106  (90.9 s/tile so far)
+  7/197 img1061  (89.6 s/tile so far)
+  8/197 img1068  (90.5 s/tile so far)
+  9/197 img1074  (91.4 s/tile so far)
+  10/197 img1086  (90.8 s/tile so far)
+  11/197 img1088  (91.5 s/tile so far)
+  12/197 img1089  (90.1 s/tile so far)
+  13/197 img1095  (89.2 s/tile so far)
+  14/197 img113  (89.2 s/tile so far)
+  15/197 img1138  (88.0 s/tile so far)
+  16/197 img1139  (89.6 s/tile so far)
+  17/197 img1156  (88.6 s/tile so far)
+  18/197 img116  (88.5 s/tile so far)
+  19/197 img1161  (88.4 s/tile so far)
+  20/197 img1166  (88.3 s/tile so far)
+  21/197 img1169  (87.9 s/tile so far)
+  22/197 img1177  (87.7 s/tile so far)
+  23/197 img1178  (84.0 s/tile so far)
+  24/197 img1190  (84.3 s/tile so far)
+  25/197 img1209  (85.0 s/tile so far)
+  26/197 img1212  (84.9 s/tile so far)
+  27/197 img1218  (85.1 s/tile so far)
+  28/197 img1231  (85.0 s/tile so far)
+  29/197 img1234  (84.9 s/tile so far)
+  30/197 img1244  (84.9 s/tile so far)
+  31/197 img1245  (84.8 s/tile so far)
+  32/197 img1252  (84.9 s/tile so far)
+  33/197 img1269  (84.7 s/tile so far)
+  34/197 img1282  (85.1 s/tile so far)
+  35/197 img1297  (85.2 s/tile so far)
+  36/197 img1300  (84.8 s/tile so far)
+  37/197 img1301  (84.7 s/tile so far)
+  38/197 img1305  (84.7 s/tile so far)
+  39/197 img1307  (84.9 s/tile so far)
+  40/197 img1318  (85.0 s/tile so far)
+  41/197 img1335  (85.0 s/tile so far)
+  42/197 img1356  (84.8 s/tile so far)
+  43/197 img1358  (84.7 s/tile so far)
+  44/197 img1393  (84.6 s/tile so far)
+  45/197 img1397  (84.9 s/tile so far)
+  46/197 img1405  (84.7 s/tile so far)
+  47/197 img1407  (85.1 s/tile so far)
+  48/197 img1410  (85.0 s/tile so far)
+  49/197 img1423  (85.4 s/tile so far)
+  50/197 img143  (85.2 s/tile so far)
+  51/197 img1437  (85.1 s/tile so far)
+  52/197 img1442  (85.3 s/tile so far)
+  53/197 img1455  (85.3 s/tile so far)
+  54/197 img1472  (85.3 s/tile so far)
+  55/197 img1488  (85.2 s/tile so far)
+  56/197 img1493  (85.2 s/tile so far)
+  57/197 img1509  (85.5 s/tile so far)
+  58/197 img152  (85.7 s/tile so far)
+  59/197 img1522  (85.6 s/tile so far)
+  60/197 img1528  (85.6 s/tile so far)
+  61/197 img153  (85.7 s/tile so far)
+  62/197 img1537  (85.6 s/tile so far)
+  63/197 img154  (85.5 s/tile so far)
+  64/197 img1551  (84.2 s/tile so far)
+  65/197 img1556  (84.3 s/tile so far)
+  66/197 img1558  (84.4 s/tile so far)
+  67/197 img156  (84.4 s/tile so far)
+  68/197 img1568  (84.3 s/tile so far)
+  69/197 img1581  (84.3 s/tile so far)
+  70/197 img1597  (83.1 s/tile so far)
+  71/197 img1603  (82.9 s/tile so far)
+  72/197 img1611  (83.0 s/tile so far)
+  73/197 img1622  (82.9 s/tile so far)
+  74/197 img1628  (82.9 s/tile so far)
+  75/197 img1647  (83.3 s/tile so far)
+  76/197 img1651  (83.3 s/tile so far)
+  77/197 img1657  (82.3 s/tile so far)
+  78/197 img1661  (82.5 s/tile so far)
+  79/197 img1664  (82.5 s/tile so far)
+  80/197 img167  (82.5 s/tile so far)
+  81/197 img1673  (82.6 s/tile so far)
+  82/197 img1691  (82.6 s/tile so far)
+  83/197 img1697  (82.4 s/tile so far)
+  84/197 img1708  (82.5 s/tile so far)
+  85/197 img1716  (82.5 s/tile so far)
+  86/197 img1720  (82.4 s/tile so far)
+  87/197 img1722  (82.1 s/tile so far)
+  88/197 img173  (82.1 s/tile so far)
+  89/197 img1732  (82.3 s/tile so far)
+  90/197 img1737  (82.3 s/tile so far)
+  91/197 img1754  (82.4 s/tile so far)
+  92/197 img1758  (82.2 s/tile so far)
+  93/197 img1769  (82.1 s/tile so far)
+  94/197 img1796  (82.2 s/tile so far)
+  95/197 img1799  (82.3 s/tile so far)
+  96/197 img1806  (82.2 s/tile so far)
+  97/197 img1808  (81.4 s/tile so far)
+  98/197 img1816  (81.5 s/tile so far)
+  99/197 img184  (81.4 s/tile so far)
+  100/197 img1842  (81.5 s/tile so far)
+  101/197 img1847  (81.5 s/tile so far)
+  102/197 img1874  (81.5 s/tile so far)
+  103/197 img1877  (81.6 s/tile so far)
+  104/197 img1884  (81.7 s/tile so far)
+  105/197 img1888  (81.8 s/tile so far)
+  106/197 img1893  (81.7 s/tile so far)
+  107/197 img1897  (81.6 s/tile so far)
+  108/197 img1917  (81.7 s/tile so far)
+  109/197 img1939  (82.0 s/tile so far)
+  110/197 img1941  (81.9 s/tile so far)
+  111/197 img1976  (81.2 s/tile so far)
+  112/197 img2  (81.3 s/tile so far)
+  113/197 img212  (81.5 s/tile so far)
+  114/197 img213  (81.5 s/tile so far)
+  115/197 img246  (81.6 s/tile so far)
+  116/197 img281  (81.6 s/tile so far)
+  117/197 img286  (81.8 s/tile so far)
+  118/197 img288  (81.9 s/tile so far)
+  119/197 img30  (82.0 s/tile so far)
+  120/197 img305  (81.9 s/tile so far)
+  121/197 img32  (81.8 s/tile so far)
+  122/197 img321  (81.7 s/tile so far)
+  123/197 img328  (81.9 s/tile so far)
+  124/197 img33  (81.9 s/tile so far)
+  125/197 img339  (81.9 s/tile so far)
+  126/197 img360  (82.1 s/tile so far)
+  127/197 img372  (82.0 s/tile so far)
+  128/197 img38  (81.9 s/tile so far)
+  129/197 img400  (81.9 s/tile so far)
+  130/197 img401  (82.0 s/tile so far)
+  131/197 img402  (82.1 s/tile so far)
+  132/197 img406  (82.1 s/tile so far)
+  133/197 img417  (82.1 s/tile so far)
+  134/197 img434  (82.1 s/tile so far)
+  135/197 img448  (82.1 s/tile so far)
+  136/197 img460  (82.0 s/tile so far)
+  137/197 img485  (81.9 s/tile so far)
+  138/197 img492  (81.9 s/tile so far)
+  139/197 img496  (82.0 s/tile so far)
+  140/197 img497  (82.0 s/tile so far)
+  141/197 img536  (82.1 s/tile so far)
+  142/197 img550  (82.2 s/tile so far)
+  143/197 img590  (82.2 s/tile so far)
+  144/197 img607  (82.3 s/tile so far)
+  145/197 img608  (82.3 s/tile so far)
+  146/197 img611  (82.3 s/tile so far)
+  147/197 img624  (82.3 s/tile so far)
+  148/197 img629  (82.5 s/tile so far)
+  149/197 img635  (82.5 s/tile so far)
+  150/197 img645  (82.4 s/tile so far)
+  151/197 img648  (82.5 s/tile so far)
+  152/197 img665  (82.5 s/tile so far)
+  153/197 img680  (82.5 s/tile so far)
+  154/197 img696  (82.6 s/tile so far)
+  155/197 img721  (82.6 s/tile so far)
+  156/197 img723  (82.6 s/tile so far)
+  157/197 img725  (82.6 s/tile so far)
+  158/197 img728  (82.7 s/tile so far)
+  159/197 img729  (82.2 s/tile so far)
+  160/197 img73  (82.4 s/tile so far)
+  161/197 img731  (82.3 s/tile so far)
+  162/197 img734  (82.3 s/tile so far)
+  163/197 img746  (82.3 s/tile so far)
+  164/197 img749  (82.3 s/tile so far)
+  165/197 img755  (82.5 s/tile so far)
+  166/197 img790  (82.4 s/tile so far)
+  167/197 img792  (82.7 s/tile so far)
+  168/197 img807  (83.2 s/tile so far)
+  169/197 img818  (83.9 s/tile so far)
+  170/197 img838  (84.1 s/tile so far)
+  171/197 img846  (84.4 s/tile so far)
+  172/197 img852  (84.7 s/tile so far)
+  173/197 img853  (85.2 s/tile so far)
+  174/197 img854  (85.4 s/tile so far)
+  175/197 img859  (85.6 s/tile so far)
+  176/197 img866  (85.7 s/tile so far)
+  177/197 img87  (85.7 s/tile so far)
+  178/197 img879  (85.7 s/tile so far)
+  179/197 img882  (85.2 s/tile so far)
+  180/197 img887  (85.4 s/tile so far)
+  181/197 img901  (85.6 s/tile so far)
+  182/197 img909  (85.8 s/tile so far)
+  183/197 img919  (85.9 s/tile so far)
+  184/197 img924  (86.1 s/tile so far)
+  185/197 img926  (86.3 s/tile so far)
+  186/197 img934  (86.7 s/tile so far)
+  187/197 img947  (86.9 s/tile so far)
+  188/197 img954  (87.0 s/tile so far)
+  189/197 img970  (87.2 s/tile so far)
+  190/197 img971  (87.3 s/tile so far)
+  191/197 img973  (87.4 s/tile so far)
+  192/197 img983  (87.6 s/tile so far)
+  193/197 img989  (87.9 s/tile so far)
+  194/197 img991  (88.2 s/tile so far)
+  195/197 img994  (88.5 s/tile so far)
+  196/197 img996  (88.8 s/tile so far)
+  197/197 img999  (89.1 s/tile so far)
+
+report: /home/labuser-AI-27/roadconnect/data/full/AOI_4_Shanghai/streams/rc_report_bpp0.20.csv
+policy         tiles  mean bpp mean pkts mean proxy  s/tile
+uniform          197    0.1978      0.00     0.7845     2.0
+density          197    0.1957      0.84     0.8031     7.5
+disagreement     197    0.1960      0.98     0.8053     8.6
+route            197    0.1902      1.74     0.8369    70.1
+RC_DONE

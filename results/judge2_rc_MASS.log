@@ -1,5 +1,5 @@
 city MASS base data/full/MASS out results/full/MASS tiles 49 graphs 0 sam_size 0 gsd 1.0
-### rc_uniform_bpp0.15  19:58
+### rc_uniform_bpp0.20  15:00
 ###### Matched params ######
 ['image_encoder.pos_embed',
  'image_encoder.patch_embed.proj.weight',
@@ -234,17 +234,16 @@ city MASS base data/full/MASS out results/full/MASS tiles 49 graphs 0 sam_size 0
  'topo_net.output_proj.weight',
  'topo_net.output_proj.bias']
 Loaded ckpts/spacenet_vitb_256_e10.ckpt
-49 tiles in /home/labuser-AI-27/roadconnect/data/full/MASS/decoded/rc_uniform/bpp0.15
-  10/49  (0.94 s/tile)
-  20/49  (0.90 s/tile)
-  30/49  (0.99 s/tile)
-  40/49  (1.12 s/tile)
-  49/49  (1.11 s/tile)
-unknown     49 tiles, mean predicted road 4.99 km
-Saved to /home/labuser-AI-27/roadconnect/results/full/MASS/rc_uniform_bpp0.15/samroad
-mask n=49  IoU 0.058  relaxed F1 0.197  clDice 0.137  (tol 3px)  -> results/full/MASS/rc_uniform_bpp0.15/mask.csv
-SKIP rc_uniform_bpp0.20: only 0 of 49 tiles
-### rc_density_bpp0.15  19:59
+49 tiles in /home/labuser-AI-27/roadconnect/data/full/MASS/decoded/rc_uniform/bpp0.20
+  10/49  (1.04 s/tile)
+  20/49  (1.00 s/tile)
+  30/49  (1.12 s/tile)
+  40/49  (1.28 s/tile)
+  49/49  (1.27 s/tile)
+unknown     49 tiles, mean predicted road 5.95 km
+Saved to /home/labuser-AI-27/roadconnect/results/full/MASS/rc_uniform_bpp0.20/samroad
+mask n=49  IoU 0.077  relaxed F1 0.245  clDice 0.176  (tol 3px)  -> results/full/MASS/rc_uniform_bpp0.20/mask.csv
+### rc_density_bpp0.20  15:01
 ###### Matched params ######
 ['image_encoder.pos_embed',
  'image_encoder.patch_embed.proj.weight',
@@ -479,17 +478,16 @@ SKIP rc_uniform_bpp0.20: only 0 of 49 tiles
  'topo_net.output_proj.weight',
  'topo_net.output_proj.bias']
 Loaded ckpts/spacenet_vitb_256_e10.ckpt
-49 tiles in /home/labuser-AI-27/roadconnect/data/full/MASS/decoded/rc_density/bpp0.15
-  10/49  (0.96 s/tile)
-  20/49  (0.91 s/tile)
-  30/49  (0.98 s/tile)
-  40/49  (1.09 s/tile)
-  49/49  (1.09 s/tile)
-unknown     49 tiles, mean predicted road 4.45 km
-Saved to /home/labuser-AI-27/roadconnect/results/full/MASS/rc_density_bpp0.15/samroad
-mask n=49  IoU 0.046  relaxed F1 0.162  clDice 0.110  (tol 3px)  -> results/full/MASS/rc_density_bpp0.15/mask.csv
-SKIP rc_density_bpp0.20: only 0 of 49 tiles
-### rc_disagreement_bpp0.15  20:00
+49 tiles in /home/labuser-AI-27/roadconnect/data/full/MASS/decoded/rc_density/bpp0.20
+  10/49  (1.02 s/tile)
+  20/49  (1.00 s/tile)
+  30/49  (1.09 s/tile)
+  40/49  (1.24 s/tile)
+  49/49  (1.23 s/tile)
+unknown     49 tiles, mean predicted road 5.64 km
+Saved to /home/labuser-AI-27/roadconnect/results/full/MASS/rc_density_bpp0.20/samroad
+mask n=49  IoU 0.070  relaxed F1 0.226  clDice 0.162  (tol 3px)  -> results/full/MASS/rc_density_bpp0.20/mask.csv
+### rc_disagreement_bpp0.20  15:02
 ###### Matched params ######
 ['image_encoder.pos_embed',
  'image_encoder.patch_embed.proj.weight',
@@ -724,17 +722,16 @@ SKIP rc_density_bpp0.20: only 0 of 49 tiles
  'topo_net.output_proj.weight',
  'topo_net.output_proj.bias']
 Loaded ckpts/spacenet_vitb_256_e10.ckpt
-49 tiles in /home/labuser-AI-27/roadconnect/data/full/MASS/decoded/rc_disagreement/bpp0.15
-  10/49  (0.92 s/tile)
-  20/49  (0.88 s/tile)
-  30/49  (0.94 s/tile)
-  40/49  (1.07 s/tile)
-  49/49  (1.07 s/tile)
-unknown     49 tiles, mean predicted road 4.41 km
-Saved to /home/labuser-AI-27/roadconnect/results/full/MASS/rc_disagreement_bpp0.15/samroad
-mask n=49  IoU 0.046  relaxed F1 0.160  clDice 0.109  (tol 3px)  -> results/full/MASS/rc_disagreement_bpp0.15/mask.csv
-SKIP rc_disagreement_bpp0.20: only 0 of 49 tiles
-### rc_route_bpp0.15  20:01
+49 tiles in /home/labuser-AI-27/roadconnect/data/full/MASS/decoded/rc_disagreement/bpp0.20
+  10/49  (1.02 s/tile)
+  20/49  (0.99 s/tile)
+  30/49  (1.08 s/tile)
+  40/49  (1.24 s/tile)
+  49/49  (1.23 s/tile)
+unknown     49 tiles, mean predicted road 5.54 km
+Saved to /home/labuser-AI-27/roadconnect/results/full/MASS/rc_disagreement_bpp0.20/samroad
+mask n=49  IoU 0.069  relaxed F1 0.223  clDice 0.160  (tol 3px)  -> results/full/MASS/rc_disagreement_bpp0.20/mask.csv
+### rc_route_bpp0.20  15:03
 ###### Matched params ######
 ['image_encoder.pos_embed',
  'image_encoder.patch_embed.proj.weight',
@@ -969,14 +966,13 @@ SKIP rc_disagreement_bpp0.20: only 0 of 49 tiles
  'topo_net.output_proj.weight',
  'topo_net.output_proj.bias']
 Loaded ckpts/spacenet_vitb_256_e10.ckpt
-49 tiles in /home/labuser-AI-27/roadconnect/data/full/MASS/decoded/rc_route/bpp0.15
-  10/49  (0.95 s/tile)
-  20/49  (0.90 s/tile)
-  30/49  (0.96 s/tile)
-  40/49  (1.08 s/tile)
-  49/49  (1.08 s/tile)
-unknown     49 tiles, mean predicted road 4.38 km
-Saved to /home/labuser-AI-27/roadconnect/results/full/MASS/rc_route_bpp0.15/samroad
-mask n=49  IoU 0.045  relaxed F1 0.158  clDice 0.109  (tol 3px)  -> results/full/MASS/rc_route_bpp0.15/mask.csv
-SKIP rc_route_bpp0.20: only 0 of 49 tiles
-JUDGE2_DONE MASS 20:02
+49 tiles in /home/labuser-AI-27/roadconnect/data/full/MASS/decoded/rc_route/bpp0.20
+  10/49  (1.03 s/tile)
+  20/49  (1.00 s/tile)
+  30/49  (1.09 s/tile)
+  40/49  (1.23 s/tile)
+  49/49  (1.22 s/tile)
+unknown     49 tiles, mean predicted road 5.44 km
+Saved to /home/labuser-AI-27/roadconnect/results/full/MASS/rc_route_bpp0.20/samroad
+mask n=49  IoU 0.066  relaxed F1 0.216  clDice 0.155  (tol 3px)  -> results/full/MASS/rc_route_bpp0.20/mask.csv
+JUDGE2_DONE MASS 15:04
