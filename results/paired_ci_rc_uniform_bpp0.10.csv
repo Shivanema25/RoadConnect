@@ -1,0 +1,64 @@
+city,metric,method,ref,bpp,n,delta,ci_low,ci_high,wins,losses,significant
+AOI_2_Vegas,APLS,jp2,rc_uniform,0.1,142,-0.0596,-0.0762,-0.043,35,105,"yes, worse"
+AOI_2_Vegas,APLS,mbt2018,rc_uniform,0.1,142,-0.0178,-0.0329,-0.0027,61,79,"yes, worse"
+AOI_2_Vegas,APLS,cheng2020-attn,rc_uniform,0.1,142,-0.0142,-0.0273,-0.0016,65,75,"yes, worse"
+AOI_2_Vegas,APLS,afp,rc_uniform,0.1,142,-0.041,-0.0574,-0.0242,45,95,"yes, worse"
+AOI_2_Vegas,APLS,rc_density,rc_uniform,0.1,142,-0.0052,-0.012,0.0006,16,19,no
+AOI_2_Vegas,APLS,rc_disagreement,rc_uniform,0.1,142,-0.0045,-0.0112,0.0012,17,19,no
+AOI_2_Vegas,APLS,qmap,rc_uniform,0.1,142,0.0005,-0.0136,0.0149,70,70,no
+AOI_2_Vegas,APLS,croi,rc_uniform,0.1,142,-0.3244,-0.3751,-0.2735,22,118,"yes, worse"
+AOI_2_Vegas,APLS,rc_route,rc_uniform,0.1,142,-0.0023,-0.0096,0.0049,29,31,no
+AOI_3_Paris,APLS,jp2,rc_uniform,0.1,42,-0.0181,-0.0592,0.0233,15,22,no
+AOI_3_Paris,APLS,mbt2018,rc_uniform,0.1,42,0.0135,-0.0236,0.0511,21,16,no
+AOI_3_Paris,APLS,cheng2020-attn,rc_uniform,0.1,42,-0.0221,-0.0743,0.0242,23,14,no
+AOI_3_Paris,APLS,afp,rc_uniform,0.1,42,-0.2057,-0.2674,-0.1508,0,37,"yes, worse"
+AOI_3_Paris,APLS,rc_density,rc_uniform,0.1,42,-0.0195,-0.0396,-0.0016,3,11,"yes, worse"
+AOI_3_Paris,APLS,rc_disagreement,rc_uniform,0.1,42,0.0016,-0.0227,0.0296,6,9,no
+AOI_3_Paris,APLS,qmap,rc_uniform,0.1,42,0.0009,-0.0653,0.0608,19,18,no
+AOI_3_Paris,APLS,croi,rc_uniform,0.1,42,-0.2763,-0.3417,-0.2148,1,36,"yes, worse"
+AOI_3_Paris,APLS,rc_route,rc_uniform,0.1,42,0.0149,-0.0229,0.0517,15,11,no
+AOI_4_Shanghai,APLS,jp2,rc_uniform,0.1,154,-0.0218,-0.0371,-0.0064,54,93,"yes, worse"
+AOI_4_Shanghai,APLS,mbt2018,rc_uniform,0.1,154,-0.0022,-0.0166,0.0118,70,75,no
+AOI_4_Shanghai,APLS,cheng2020-attn,rc_uniform,0.1,154,-0.0037,-0.0219,0.0155,66,81,no
+AOI_4_Shanghai,APLS,afp,rc_uniform,0.1,154,-0.1734,-0.2022,-0.1425,18,129,"yes, worse"
+AOI_4_Shanghai,APLS,rc_density,rc_uniform,0.1,154,-0.0036,-0.0101,0.0024,20,20,no
+AOI_4_Shanghai,APLS,rc_disagreement,rc_uniform,0.1,154,-0.0055,-0.0153,0.0032,19,22,no
+AOI_4_Shanghai,APLS,qmap,rc_uniform,0.1,154,-0.0384,-0.0558,-0.0217,49,97,"yes, worse"
+AOI_4_Shanghai,APLS,croi,rc_uniform,0.1,154,-0.1127,-0.1405,-0.0871,35,112,"yes, worse"
+AOI_4_Shanghai,APLS,rc_route,rc_uniform,0.1,154,-0.0102,-0.0212,0.0001,37,45,no
+AOI_5_Khartoum,APLS,jp2,rc_uniform,0.1,44,-0.0765,-0.1067,-0.0459,9,35,"yes, worse"
+AOI_5_Khartoum,APLS,mbt2018,rc_uniform,0.1,44,-0.0265,-0.0471,-0.0058,13,31,"yes, worse"
+AOI_5_Khartoum,APLS,cheng2020-attn,rc_uniform,0.1,44,-0.0271,-0.0538,-0.003,19,25,"yes, worse"
+AOI_5_Khartoum,APLS,afp,rc_uniform,0.1,44,-0.2221,-0.2592,-0.1861,0,44,"yes, worse"
+AOI_5_Khartoum,APLS,rc_density,rc_uniform,0.1,44,-0.016,-0.0309,-0.0047,3,9,"yes, worse"
+AOI_5_Khartoum,APLS,rc_disagreement,rc_uniform,0.1,44,-0.0199,-0.037,-0.0058,4,9,"yes, worse"
+AOI_5_Khartoum,APLS,qmap,rc_uniform,0.1,44,-0.0412,-0.07,-0.0144,12,32,"yes, worse"
+AOI_5_Khartoum,APLS,croi,rc_uniform,0.1,44,-0.0546,-0.083,-0.0282,14,30,"yes, worse"
+AOI_5_Khartoum,APLS,rc_route,rc_uniform,0.1,44,-0.0164,-0.0376,0.0031,9,14,no
+AOI_8_Mumbai,APLS,jp2,rc_uniform,0.1,100,-0.0417,-0.0624,-0.0228,21,69,"yes, worse"
+AOI_8_Mumbai,APLS,mbt2018,rc_uniform,0.1,100,-0.0023,-0.0191,0.0143,44,44,no
+AOI_8_Mumbai,APLS,cheng2020-attn,rc_uniform,0.1,100,0.0045,-0.0156,0.024,52,39,no
+AOI_8_Mumbai,APLS,afp,rc_uniform,0.1,100,-0.0393,-0.0585,-0.022,23,65,"yes, worse"
+AOI_8_Mumbai,APLS,rc_density,rc_uniform,0.1,100,-0.006,-0.0113,-0.0006,9,19,"yes, worse"
+AOI_8_Mumbai,APLS,rc_disagreement,rc_uniform,0.1,100,-0.0052,-0.0112,0.0002,10,19,no
+AOI_8_Mumbai,APLS,qmap,rc_uniform,0.1,100,-0.0224,-0.0414,-0.0049,25,62,"yes, worse"
+AOI_8_Mumbai,APLS,croi,rc_uniform,0.1,100,-0.087,-0.1138,-0.064,5,83,"yes, worse"
+AOI_8_Mumbai,APLS,rc_route,rc_uniform,0.1,100,-0.0077,-0.0148,-0.0011,13,28,"yes, worse"
+MASS,clDice,jp2,rc_uniform,0.1,49,-0.0886,-0.1145,-0.0653,0,45,"yes, worse"
+MASS,clDice,mbt2018,rc_uniform,0.1,49,0.0469,0.0316,0.0629,39,8,"yes, better"
+MASS,clDice,cheng2020-attn,rc_uniform,0.1,49,0.0587,0.0397,0.0776,39,8,"yes, better"
+MASS,clDice,afp,rc_uniform,0.1,49,-0.0466,-0.0702,-0.0246,14,32,"yes, worse"
+MASS,clDice,rc_density,rc_uniform,0.1,49,-0.0188,-0.0325,-0.0055,12,24,"yes, worse"
+MASS,clDice,rc_disagreement,rc_uniform,0.1,49,-0.0197,-0.0314,-0.009,12,26,"yes, worse"
+MASS,clDice,qmap,rc_uniform,0.1,49,0.0232,0.0045,0.0411,30,16,"yes, better"
+MASS,clDice,croi,rc_uniform,0.1,49,0.0334,0.0089,0.059,27,19,"yes, better"
+MASS,clDice,rc_route,rc_uniform,0.1,49,-0.0248,-0.0379,-0.0125,14,29,"yes, worse"
+SN3_pooled,APLS,jp2,rc_uniform,0.1,382,-0.0418,-0.0526,-0.0311,113,255,"yes, worse"
+SN3_pooled,APLS,mbt2018,rc_uniform,0.1,382,-0.0091,-0.0185,0.0004,165,201,no
+SN3_pooled,APLS,cheng2020-attn,rc_uniform,0.1,382,-0.0123,-0.0231,-0.0016,173,195,"yes, worse"
+SN3_pooled,APLS,afp,rc_uniform,0.1,382,-0.1334,-0.1511,-0.1161,63,305,"yes, worse"
+SN3_pooled,APLS,rc_density,rc_uniform,0.1,382,-0.0074,-0.0118,-0.0031,42,59,"yes, worse"
+SN3_pooled,APLS,rc_disagreement,rc_uniform,0.1,382,-0.006,-0.0116,-0.0005,46,59,"yes, worse"
+SN3_pooled,APLS,qmap,rc_uniform,0.1,382,-0.02,-0.0316,-0.0081,150,217,"yes, worse"
+SN3_pooled,APLS,croi,rc_uniform,0.1,382,-0.2027,-0.2285,-0.178,72,296,"yes, worse"
+SN3_pooled,APLS,rc_route,rc_uniform,0.1,382,-0.0052,-0.0124,0.002,90,101,no

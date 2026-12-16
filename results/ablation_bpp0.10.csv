@@ -1,0 +1,12 @@
+table,step,variant,codec,apls,delta_prev,delta_uniform,packets,fallback,seconds
+incremental,I0,Uniform JPEG 2000 (no modules),rc_uniform,0.4861,–,–,0.00,0%,2.2
+incremental,I1,+ M1 damage-guided packets,rc_disagreement,0.4801,"-0.006 [-0.012, -0.000]*","-0.006 [-0.012, -0.000]*",0.43,70%,9.2
+incremental,I2,+ M2 route scoring (with M5 re-scoring),rc_abl_nocost_nopair,0.4788,"-0.001 [-0.008, +0.005]","-0.007 [-0.014, -0.001]*",0.63,46%,39.4
+incremental,I3,+ M3 cost awareness (gain per byte),rc_abl_nopair,0.4806,"+0.002 [-0.000, +0.004]","-0.005 [-0.013, +0.002]",0.64,46%,39.8
+incremental,I4,+ M4 pair lookahead (= full model),rc_route,0.4809,"+0.000 [-0.000, +0.001]","-0.005 [-0.012, +0.002]",0.64,46%,34.2
+leave_one_out,Full,Full model (M1-M5),rc_route,0.4809,–,,0.64,46%,34.2
+leave_one_out,-M1,without M1 damage shortlist (density instead),rc_abl_densitylist,0.4855,"+0.005 [+0.001, +0.008]*",,0.61,48%,41.4
+leave_one_out,-M2,without M2 route scoring (= damage priority only),rc_disagreement,0.4801,"-0.001 [-0.007, +0.005]",,0.43,70%,9.2
+leave_one_out,-M3,without M3 cost awareness,rc_abl_nocost,0.4785,"-0.002 [-0.005, -0.000]*",,0.63,46%,40.3
+leave_one_out,-M4,without M4 pair lookahead,rc_abl_nopair,0.4806,"-0.000 [-0.001, +0.000]",,0.64,46%,39.8
+leave_one_out,-M5,without M5 re-scoring,rc_abl_static,0.4814,"+0.001 [-0.002, +0.003]",,0.61,47%,38.0

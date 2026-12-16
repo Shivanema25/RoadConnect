@@ -1,0 +1,65 @@
+nohup: ignoring input
+ablation_queue already### AOI_2_Vegas ablation encode  06:27
+### AOI_4_Shanghai ablation encode  06:27
+report: /home/labuser-AI-27/roadconnect/data/full/AOI_4_Shanghai/streams/rc_ablation_report_bpp0.10.csv
+policy         tiles  mean bpp mean pkts mean proxy  s/tile
+abl_nocost_nopair   197    0.0971      0.64     0.6883    38.3
+abl_nopair       197    0.0970      0.65     0.6892    38.7
+abl_nocost       197    0.0971      0.65     0.6886    39.6
+abl_static       197    0.0969      0.59     0.6877    36.9
+abl_densitylist   197    0.0969      0.61     0.6905    40.3
+RC_DONE
+### AOI_5_Khartoum ablation encode  17:06
+report: /home/labuser-AI-27/roadconnect/data/full/AOI_2_Vegas/streams/rc_ablation_report_bpp0.10.csv
+policy         tiles  mean bpp mean pkts mean proxy  s/tile
+abl_nocost_nopair   196    0.0978      0.55     0.7346    40.9
+abl_nopair       196    0.0977      0.54     0.7344    41.1
+abl_nocost       196    0.0979      0.55     0.7347    41.9
+abl_static       196    0.0979      0.51     0.7339    39.9
+abl_densitylist   196    0.0970      0.52     0.7322    42.1
+RC_DONE
+### AOI_3_Paris ablation encode  17:43
+report: /home/labuser-AI-27/roadconnect/data/full/AOI_3_Paris/streams/rc_ablation_report_bpp0.10.csv
+policy         tiles  mean bpp mean pkts mean proxy  s/tile
+abl_nocost_nopair    54    0.0960      0.94     0.5860    37.3
+abl_nopair        54    0.0957      0.98     0.5823    38.1
+abl_nocost        54    0.0965      0.91     0.5815    37.1
+abl_static        54    0.0959      0.96     0.5785    34.8
+abl_densitylist    54    0.0964      1.00     0.5764    41.5
+RC_DONE
+report: /home/labuser-AI-27/roadconnect/data/full/AOI_5_Khartoum/streams/rc_ablation_report_bpp0.10.csv
+policy         tiles  mean bpp mean pkts mean proxy  s/tile
+abl_nocost_nopair    62    0.0978      0.61     0.7117    39.8
+abl_nopair        62    0.0981      0.66     0.7117    40.5
+abl_nocost        62    0.0976      0.60     0.7109    40.2
+abl_static        62    0.0981      0.63     0.7103    38.9
+abl_densitylist    62    0.0970      0.60     0.7083    42.6
+RC_DONE
+### AOI_2_Vegas judge  20:36
+JUDGE2_DONE AOI_2_Vegas 20:57
+### AOI_3_Paris judge  20:57
+JUDGE2_DONE AOI_3_Paris 21:01
+### AOI_4_Shanghai judge  21:01
+JUDGE2_DONE AOI_4_Shanghai 21:19
+### AOI_5_Khartoum judge  21:19
+JUDGE2_DONE AOI_5_Khartoum 21:25
+
+=== Incremental ablation, SpaceNet 3 (4 cities, test tiles), 0.10 bpp
+step variant                                      APLS  Δ vs previous step [95% CI]     Δ vs uniform [95% CI]             pkts fallback s/tile
+I0   Uniform JPEG 2000 (no modules)              0.486  –                               –                                 0.00       0%    2.2
+I1   + M1 damage-guided packets                  0.480  -0.006 [-0.012, -0.000]*        -0.006 [-0.012, -0.000]*          0.43      70%    9.2
+I2   + M2 route scoring (with M5 re-scoring)     0.479  -0.001 [-0.008, +0.005]         -0.007 [-0.014, -0.001]*          0.63      46%   39.4
+I3   + M3 cost awareness (gain per byte)         0.481  +0.002 [-0.000, +0.004]         -0.005 [-0.013, +0.002]           0.64      46%   39.8
+I4   + M4 pair lookahead (= full model)          0.481  +0.000 [-0.000, +0.001]         -0.005 [-0.012, +0.002]           0.64      46%   34.2
+
+=== Leave-one-out ablation, SpaceNet 3 (4 cities, test tiles), 0.10 bpp
+id   variant                                              APLS  Δ vs full [95% CI]                pkts fallback s/tile
+Full Full model (M1-M5)                                  0.481  –                                 0.64      46%   34.2
+-M1  without M1 damage shortlist (density instead)       0.485  +0.005 [+0.001, +0.008]*          0.61      48%   41.4
+-M2  without M2 route scoring (= damage priority only)   0.480  -0.001 [-0.007, +0.005]           0.43      70%    9.2
+-M3  without M3 cost awareness                           0.479  -0.002 [-0.005, -0.000]*          0.63      46%   40.3
+-M4  without M4 pair lookahead                           0.481  -0.000 [-0.001, +0.000]           0.64      46%   39.8
+-M5  without M5 re-scoring                               0.481  +0.001 [-0.002, +0.003]           0.61      47%   38.0
+
+* = 95% CI excludes 0 (real difference). fallback = % tiles where plain JPEG 2000 was sent.
+saved results/ablation_bpp0.10.csv
