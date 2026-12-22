@@ -17,3 +17,15 @@ __pycache__/
 *.tar.gz
 *.download
 nohup.out
+critstep/models/
+critstep/arms/
+critstep/cache/
+critstep/eval/
+critstep/check/
+critstep/judge/**/samroad/
+*.pt
+*.png
+*.rcn
+*.npy
+*.pkl
+*.tar.gz
